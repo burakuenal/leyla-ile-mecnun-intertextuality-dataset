@@ -1,0 +1,730 @@
+{
+  "metadata": {
+    "proje": "Leyla ile Mecnun Metinlerarası Tarama",
+    "tarama_tarihi": "2026-12-24",
+    "bolum_araligi": "78-86",
+    "yontem": "YouTube tam transkript taraması ve seçili zaman damgalarında görsel kare doğrulaması",
+    "videolar": [
+      {
+        "bolum_no": 78,
+        "youtube_id": "JoQgBT9oeL8",
+        "url": "https://www.youtube.com/watch?v=JoQgBT9oeL8",
+        "baslik": "Leyla ile Mecnun 78. Bölüm",
+        "sure": "1:25:39"
+      },
+      {
+        "bolum_no": 79,
+        "youtube_id": "to_6BzxO40s",
+        "url": "https://www.youtube.com/watch?v=to_6BzxO40s",
+        "baslik": "Leyla ile Mecnun 79. Bölüm",
+        "sure": "1:21:30"
+      },
+      {
+        "bolum_no": 80,
+        "youtube_id": "FTGtlNS1gbs",
+        "url": "https://www.youtube.com/watch?v=FTGtlNS1gbs",
+        "baslik": "Leyla ile Mecnun 80. Bölüm",
+        "sure": "1:23:18"
+      },
+      {
+        "bolum_no": 81,
+        "youtube_id": "jkFiYsvwAfI",
+        "url": "https://www.youtube.com/watch?v=jkFiYsvwAfI",
+        "baslik": "Leyla ile Mecnun 81. Bölüm",
+        "sure": "1:28:33"
+      },
+      {
+        "bolum_no": 82,
+        "youtube_id": "0KbhwjsxGc0",
+        "url": "https://www.youtube.com/watch?v=0KbhwjsxGc0",
+        "baslik": "Leyla ile Mecnun 82. Bölüm",
+        "sure": "1:26:20"
+      },
+      {
+        "bolum_no": 83,
+        "youtube_id": "bhw-x7XQsz4",
+        "url": "https://www.youtube.com/watch?v=bhw-x7XQsz4",
+        "baslik": "Leyla ile Mecnun 83. Bölüm",
+        "sure": "1:25:10"
+      },
+      {
+        "bolum_no": 84,
+        "youtube_id": "r2DuA5zwX8k",
+        "url": "https://www.youtube.com/watch?v=r2DuA5zwX8k",
+        "baslik": "Leyla ile Mecnun 84. Bölüm",
+        "sure": "1:23:05"
+      },
+      {
+        "bolum_no": 85,
+        "youtube_id": "YPne8yNlFgM",
+        "url": "https://www.youtube.com/watch?v=YPne8yNlFgM",
+        "baslik": "Leyla ile Mecnun 85. Bölüm",
+        "sure": "1:22:20"
+      },
+      {
+        "bolum_no": 86,
+        "youtube_id": "d4YGBGlP5PE",
+        "url": "https://www.youtube.com/watch?v=d4YGBGlP5PE",
+        "baslik": "Leyla ile Mecnun 86. Bölüm",
+        "sure": "1:17:28"
+      }
+    ]
+  },
+  "ozetler": {
+    "78": "Mecnun, borçlarını ödemek için Orhan Gencebay konseri ayarlamaya çalışır ama 15 \"Orhan\" bulma şartlı bir korsancı tuzağına düşer. İsmail Abi çocuk bakıcılığına soyunurken Erdal Bakkal kesilen parmağını arar.",
+    "79": "Leyla'nın şirket borcu (142.750 TL) için Mecnun ruhunu şeytana satmaya kalkar ve çalınmış para çantası bulur. Erdal Bakkal e-ticarete atılıp vergi cezası yer, Hidayet Çankırı'daki arsasını satıp dükkânı alır.",
+    "80": "Erdal Bakkal'ın rüyasında gördüğü pençeli adam (Freddy) yüzünü çizip uykusunu kaçırır ve tüm ekip gece kamerası kaydıyla aynı yatakta uyur. Yavuz ile Eylül Testere benzeri bir odada zincirli uyanırken İskender'in 40 yıl önceki kazası ortaya çıkar.",
+    "81": "\"Şirince Kasırgası\" İstanbul'a yaklaşırken Mecnun ve Leyla markette mahsur kalır. İsmail Abi ve Yavuz \"tüm kanalları izleme\" deneyine katılırken Eylül kötü adam Bünyamin'in yanında yer alır.",
+    "82": "Mecnun ve Leyla her gece birbirlerini terk ettikleri kâbuslar görür, İskender ve Ömer onları ayırmaya çalışır. Yavuz hipnozla çocukluğunu hatırlar ve Eylül'e evlenme teklif eder.",
+    "83": "Hidayet, Leyla'yı aynaların arkasındaki dünyaya (Truva, Paris, Orta Çağ Britanyası) kaçırır. Mecnun, İsmail Abi ve Yavuz Kral Arthur'un hazinesindeki özel aynayı bulmak için Yuvarlak Masa Şövalyeleri'ne katılıp Robin Hood ile karşılaşır.",
+    "84": "Azrail/Ölüm mahalleye gelip birini alacağını söyler ama evde kalıp mahalleliyle vakit geçirir; İskender ve Ömer Niğde'ye taşınmaya karar verir. Finalde ekip komşu kadını yangından kurtarınca Ölüm herkesi bağışlar.",
+    "85": "Leyla ve Ömer Niğde'ye taşınır; Mecnun Kırklareli'ye kaçak gitmeye çalışırken Vize bürokrasisine takılır. Erdal Bakkal şirketleşip CEO alır ama sonunda mahalleliye geri dönerken Mecnun astral seyahat dener.",
+    "86": "Erdal Bakkal'ın yeni çırağı Melül dükkânın önünde ölü bulunur; Kaan katil sanılır ve Mecnun, İsmail ve Yavuz cinayeti çözmeye çalışır. Sonunda bunun Melül, Kaan ve Derya'nın kurduğu sahte ölüm planı olduğu anlaşılır."
+  },
+  "kayitlar": [
+    {
+      "Bolum_No": 78,
+      "Zaman_Damgasi": "21:20-23:10",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Dede Korkut Hikâyeleri – Deli Dumrul",
+      "Medya_Turu": "Edebiyat / Destan",
+      "Temas_Turu": "Doğrudan Alıntı / Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Deli Dumrul'a Azrail diyor ki... senin yerine canını verecek birisini bulursan...\" (21:20); \"Dede Korkut Bakkal\" (22:40).",
+      "Kisa_Aciklama": "Deli Dumrul'un can yerine can arama anlatısının mahalle esprisinde yeniden çerçevelenmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 78,
+      "Zaman_Damgasi": "38:07",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT/RTÜK örtmecesi (\"leblebi\")",
+      "Medya_Turu": "Gündelik / TV Sansür",
+      "Temas_Turu": "Sözcük Kullanımı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"leblebi\"",
+      "Kisa_Aciklama": "Genel takip listesindeki \"leblebi\" sözcüğünün gündelik bağlamda geçişi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 78,
+      "Zaman_Damgasi": "38:40 / 41:50-44:00 / 46:30-51:20 / 1:10:00 / 1:17:08",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Orhan Gencebay (ayrıca Kemal Sunal, Orhan Kural, Alex de Souza)",
+      "Medya_Turu": "Müzik / Popüler Kültür",
+      "Temas_Turu": "Ana Konu / Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Orhan Gencebay konseri bölümün ana eksenidir; 47:00'de Kemal Sunal, 51:20'de Orhan Kural, 1:09:11'de Alex adı geçer.",
+      "Kisa_Aciklama": "15 \"Orhan\" bulma tuzağı üzerinden Orhan Gencebay imgesine ve yerli popüler kültür figürlerine yapılan göndermeler.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 78,
+      "Zaman_Damgasi": "1:21:28-1:25:23",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Ferdi Tayfur – \"Huzurum Kalmadı\"",
+      "Medya_Turu": "Müzik / Arabesk",
+      "Temas_Turu": "Doğrudan Alıntı / Müzik Montajı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "1:21:28-1:25:23 final konser montajında \"Huzurum Kalmadı\" seslendirilir; 1:23:50'de doğrudan Ferdi Tayfur adı anılır.",
+      "Kisa_Aciklama": "Orhan Gencebay konseri diye toplanan kalabalığın Ferdi Tayfur şarkısıyla karşılanıp yumurta atması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 79,
+      "Zaman_Damgasi": "02:06-03:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Arabesk / \"Çiçekler Açsın Böcekler Ötsün\" (icracı belirtilmemiş)",
+      "Medya_Turu": "Müzik",
+      "Temas_Turu": "Müzik Montajı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Çiçekler açsın, böcekler ötsün\" nakaratlı açılış montajı.",
+      "Kisa_Aciklama": "Bölüm açılış şarkı montajı; transkriptte icracı bilgisi yer almadığından şüpheli işaretlendi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 79,
+      "Zaman_Damgasi": "09:30",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Lidyalılar (paranın icadı)",
+      "Medya_Turu": "Tarih",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Parayı bulan uygarlık olarak Lidyalıların anılması.",
+      "Kisa_Aciklama": "Bölümün borç ve para eksenine tarihî gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 79,
+      "Zaman_Damgasi": "24:30",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Beşiktaş JK – \"Feda\" kampanyası",
+      "Medya_Turu": "Spor / Güncel Kültür",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"feda demeyeceğiz de ne zaman feda diyeceğiz\"",
+      "Kisa_Aciklama": "Beşiktaş'ın dönemin ünlü \"Feda\" sloganına doğrudan gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 79,
+      "Zaman_Damgasi": "28:40-33:11",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Faust / Şeytana ruhunu satma motifi",
+      "Medya_Turu": "Edebiyat / Mit",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Mecnun'un 142.750 TL borç için ruhunu şeytana satma sözleşmesi imzalamaya kalkması ve arka sayfa tazminat esprisi.",
+      "Kisa_Aciklama": "Klasik Faust sözleşmesinin tüketim/bürokrasi şablonuyla yerlileştirilmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 79,
+      "Zaman_Damgasi": "57:50-59:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "\"Kalenin Bedenleri (Şinanay)\" & albüm üstkurmacası",
+      "Medya_Turu": "Müzik / Türkü",
+      "Temas_Turu": "Müzik Montajı / Üstkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Kalenin Bedenleri (Şinanay)\" şarkı montajı (57:50-59:37); ardından \"Erdal abi çıkardı albümü\" (59:40).",
+      "Kisa_Aciklama": "Türkü montajının hemen ardından karakterin albüm çıkardığına dair üstkurmaca espri.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 79,
+      "Zaman_Damgasi": "1:01:59",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "\"Kar Yağar\" şarkı montajı",
+      "Medya_Turu": "Müzik",
+      "Temas_Turu": "Müzik Montajı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Kar Yağar\" dizeli şarkı kesiti.",
+      "Kisa_Aciklama": "Kesin icracı ve eser adı transkriptte yer almadığından şüpheli işaretlendi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 79,
+      "Zaman_Damgasi": "1:15:30",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Senaryo / Bölüm başı ücret (üstkurmaca)",
+      "Medya_Turu": "TV / Yapım Süreci",
+      "Temas_Turu": "Dördüncü Duvar / Üstkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Yavuz: \"içerde birkaç bölüm birikmiş vardı biraz daha avans istedim 142.750 lirayı toparlamıştım\"",
+      "Kisa_Aciklama": "Dizideki borç tutarının senaryo/bölüm avansı üzerinden çözülmesiyle kurmaca katmanın kırılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 80,
+      "Zaman_Damgasi": "11:12-13:40",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Saw (Testere)",
+      "Medya_Turu": "Film / Korku",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Yavuz ve Eylül'ün bir odada zincirli/kelepçeli uyanıp televizyondan 24 saatlik bağlantı bulmaca anonsu dinlemesi.",
+      "Kisa_Aciklama": "Testere film serisinin açılış/oyun düzeneğinin doğrudan parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 80,
+      "Zaman_Damgasi": "19:13",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Osman Hamdi Bey – Kaplumbağa Terbiyecisi",
+      "Medya_Turu": "Resim / Sanat Tarihi",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"topla şu kaplumbağaları, kaplumbağa terbiyecisi miyim\"",
+      "Kisa_Aciklama": "Osman Hamdi Bey'in ünlü tablosuna gündelik diyalog içinde yapılan gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 80,
+      "Zaman_Damgasi": "33:26-34:03 / 37:42-38:10 / 50:20 / 58:30",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "A Nightmare on Elm Street (Elm Sokağı Kâbusu / Freddy Krueger)",
+      "Medya_Turu": "Film / Korku",
+      "Temas_Turu": "Sahne Parodisi / Görsel Paratext",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Gece karanlık ve ürkütücü köşkün demir kapısı önünde beyaz elbiseli üç küçük kız ip atlayarak sayar; beyaz önlüklü Erdal Bakkal poşetiyle gelip şaşkınlıkla onları izler (33:26-34:03 görsel doğrulama); 37:42: \"demirden pençeleri vardı... uyandığımda baktım yüzüm çizilmiş\".",
+      "Kisa_Aciklama": "Freddy Krueger mitolojisinin ve ip atlayan kızlar tekerlemesinin hem görsel hem sözel olarak mahalle atmosferine uyarlanması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 80,
+      "Zaman_Damgasi": "42:36-43:13 / 45:50-49:00",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Paranormal Activity",
+      "Medya_Turu": "Film / Korku",
+      "Temas_Turu": "Sahne Parodisi / Görsel Paratext",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Sabit gece kamerası açısıyla çekilen yatak odasında Erdal Bakkal (kırmızı örgülü başlıklı bez kuklaya sarılarak), Mecnun, İsmail Abi ve yatağın ayak ucunda çapraz yatan Aksakallı Dede aynı çiçekli yorgan altında uyur; siyah deri ceketli ve kasketli Yavuz başlarında durup konuşur (42:36-43:13 görsel doğrulama).",
+      "Kisa_Aciklama": "Paranormal Activity'nin sabit yatak odası gece kamerası estetiğinin kalabalık mahalle ekibiyle absürt parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 80,
+      "Zaman_Damgasi": "52:40 / 56:15",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "I Know What You Did Last Summer (Geçen Yaz Ne Yaptığını Biliyorum)",
+      "Medya_Turu": "Film / Korku",
+      "Temas_Turu": "Doğrudan Alıntı / Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"40 sene önce ne yaptığını biliyorum\"",
+      "Kisa_Aciklama": "Korku filmi başlığının İskender'in gençlik kazasına uyarlanması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 80,
+      "Zaman_Damgasi": "1:12:20",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Suskunlar (Türk TV dizisi)",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Sessiz sinema oyunu sırasında tahmin edilen cevap: \"Suskunlar\"",
+      "Kisa_Aciklama": "Yerli dizi Suskunlar'ın sessiz sinema oyunu içinde doğrudan anılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 80,
+      "Zaman_Damgasi": "1:22:34",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Burak Aksak (Leyla ile Mecnun senaristi)",
+      "Medya_Turu": "TV / Yapım Ekibi",
+      "Temas_Turu": "Dördüncü Duvar / Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"yazarını gördünüz mü? Burak Aksakallı\"",
+      "Kisa_Aciklama": "Senarist Burak Aksak'ın adının Aksakallı Dede ile birleştirilerek anılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 81,
+      "Zaman_Damgasi": "03:30",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "2012 Maya Kıyameti / Şirince gündemi",
+      "Medya_Turu": "Haber / Popüler Kültür",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Şirince kasırgası hızla şehre doğru yaklaşıyor\"",
+      "Kisa_Aciklama": "21 Aralık 2012 kıyamet ve Şirince efsanesinin meteoroloji parodisiyle işlenmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 81,
+      "Zaman_Damgasi": "05:25",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Hacivat ile Karagöz",
+      "Medya_Turu": "Geleneksel Tiyatro",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Diyalogda Hacivat ve Karagöz adlarının anılması.",
+      "Kisa_Aciklama": "Geleneksel Türk gölge oyunu ikilisine gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 81,
+      "Zaman_Damgasi": "05:40-06:23",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Edip Cansever – \"Manastırlı Hilmi Beye İkinci Mektup\"",
+      "Medya_Turu": "Edebiyat / Şiir",
+      "Temas_Turu": "Doğrudan Alıntı / Görsel Paratext",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Deniz kenarındaki kafede mor koltuklarda oturan Yavuz (siyah deri ceket, kasket, eldiven) önündeki açık şiir kitabından Eylül'e canlı çello/melodika eşliğinde okur (05:40-06:23 görsel doğrulama): \"Ben pencereden bakarken kimseler ölmemişti... gökyüzü gibi bir şey bu çocukluk hiçbir yere gitmiyor... Yeniköy'de bir kahve içer miyiz dedim...\"",
+      "Kisa_Aciklama": "Edip Cansever'in ünlü dizelerinin kitap eşliğinde doğrudan seslendirilmesi ve canlı müzik atmosferiyle sunulması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 81,
+      "Zaman_Damgasi": "15:40 / 16:14",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Pavlov'un Köpeği & Schrödinger'in Kedisi",
+      "Medya_Turu": "Bilim / Psikoloji-Fizik",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Pavlov koşullandırma deneyi göndermesi (15:40); \"kuantum fiziğine göre bu hem ölü hem diri olabilir\" (16:14).",
+      "Kisa_Aciklama": "İki klasik bilim düşünce deneyine art arda yapılan mizahi göndermeler.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 81,
+      "Zaman_Damgasi": "24:10-24:30",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Alexandre Dumas – Monte Kristo Kontu",
+      "Medya_Turu": "Edebiyat / Roman",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Diyalogda Monte Kristo Kontu eserinin doğrudan anılması.",
+      "Kisa_Aciklama": "Klasik Fransız romanına intikam/tutsaklık bağlamında gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 81,
+      "Zaman_Damgasi": "42:20",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Nadya ile İvan (üstkurmaca dizi)",
+      "Medya_Turu": "TV / Üstkurmaca",
+      "Temas_Turu": "Dördüncü Duvar / Üstkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Nadya ile İvan\" üzerinden bütçe şakası.",
+      "Kisa_Aciklama": "Dizi içi parodik rakip dizi evreni \"Nadya ile İvan\"ın anılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 81,
+      "Zaman_Damgasi": "1:23:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Atilla Taş",
+      "Medya_Turu": "Müzik / Popüler Kültür",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"güzel bir albüm yapmışsın, arada hiç beklemediğin anda Atilla Taş çıkar\"",
+      "Kisa_Aciklama": "Dönemin popüler internet/müzik figürü Atilla Taş'a yapılan espri.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 81,
+      "Zaman_Damgasi": "1:25:50",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT/RTÜK örtmecesi (\"tuvalet\" / \"ayak yolu\" / \"WC\")",
+      "Medya_Turu": "TV / Dil",
+      "Temas_Turu": "Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"ayak yolu demedik WC de demedik\"",
+      "Kisa_Aciklama": "Gündelik örtmeci/argo tartışması; doğrudan \"tuvalet terliği\" örtmecesi geçmemektedir.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 82,
+      "Zaman_Damgasi": "08:24-09:00",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Edebiyat alıntısı (muhtemelen Dostoyevski – İnsancıklar)",
+      "Medya_Turu": "Edebiyat / Roman",
+      "Temas_Turu": "Dolaylı Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"yoksul Aydın zengin Aydın'dan çok daha kuvvetli görür...\"",
+      "Kisa_Aciklama": "Kesin eser adı diyalogda geçmediğinden ve ASR bozukluğu nedeniyle şüpheli işaretlendi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 82,
+      "Zaman_Damgasi": "11:34",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Yakup Kadri Karaosmanoğlu – Yaban",
+      "Medya_Turu": "Edebiyat / Roman",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Bu kitap okuyorum biliyor musun, Yaban\"",
+      "Kisa_Aciklama": "Türk edebiyatı klasiği Yaban'ın doğrudan adıyla anılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 82,
+      "Zaman_Damgasi": "1:01:10",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Queen – \"Show Must Go On\" / deyiş",
+      "Medya_Turu": "Müzik / Popüler Kültür",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Show Must Go On\"",
+      "Kisa_Aciklama": "İngilizce gösteri dünyası kalıbı ve Queen şarkı başlığının kullanılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 82,
+      "Zaman_Damgasi": "1:08:50",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Vikipedi (Wikipedia)",
+      "Medya_Turu": "İnternet Kültürü",
+      "Temas_Turu": "Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Diyalogda Vikipedi adı üzerinden yapılan kelime oyunu.",
+      "Kisa_Aciklama": "Dijital ansiklopediye yapılan kısa gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 83,
+      "Zaman_Damgasi": "02:38-04:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "\"Her Gidişin Bir de Dönüşü Varsa\" / \"Madem Dönüyor Dünya\"",
+      "Medya_Turu": "Müzik",
+      "Temas_Turu": "Müzik Montajı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Açılış şarkı montajında \"Her gidişin bir de dönüşü varsa / Madem dönüyor dünya\" dizeleri.",
+      "Kisa_Aciklama": "İcracı adı transkriptte doğrulanamadığından şüpheli işaretlendi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 83,
+      "Zaman_Damgasi": "20:43-20:50",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT/RTÜK örtmecesi (\"meyve suyu\")",
+      "Medya_Turu": "TV / Sansür",
+      "Temas_Turu": "RTÜK Örtmecesi / Üstkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"bir de niye bunu sarıp içiyoruz ki acaba sürekli elimizde gazete kağıdına sarılıp meyve suları\"",
+      "Kisa_Aciklama": "Gazete kâğıdına sarılı alkol şişesi imgesinin ve RTÜK alkol sansürünün doğrudan \"meyve suyu\" örtmecesiyle hicvi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 83,
+      "Zaman_Damgasi": "27:30",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Truva / Truva Atı & bilgisayar virüsü (Trojan)",
+      "Medya_Turu": "Mitoloji / Teknoloji",
+      "Temas_Turu": "Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Truva atı trojen çıkar sistem çöker\"",
+      "Kisa_Aciklama": "Antik Truva efsanesinin modern bilişim terimi \"Trojan\" ile birleştirilmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 83,
+      "Zaman_Damgasi": "29:50 / 1:08:01",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT/RTÜK örtmecesi (\"üzüm\")",
+      "Medya_Turu": "TV / Sansür",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"üzümler üzümler alemler\" (29:50); \"Hancı bize üzüm ve kadın getir!\" (1:08:01).",
+      "Kisa_Aciklama": "İçki/şarap karşılığı kullanılan klasik RTÜK örtmecesi \"üzüm\"ün iki ayrı sahnede tekrarı.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 83,
+      "Zaman_Damgasi": "38:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Yunus Emre, Âşık Veysel & Kadırgalı Seda (Seda Sayan)",
+      "Medya_Turu": "Edebiyat / Müzik / Popüler Kültür",
+      "Temas_Turu": "Doğrudan Alıntı / Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ne olursan ol gel demiş Yunus Emre kim, Aşık Veysel kim, Kadırgalı Seda sen yanlış gelmişsin\"",
+      "Kisa_Aciklama": "Mevlânâ'ya atfedilen sözün Yunus Emre/Âşık Veysel'le karıştırılıp Seda Sayan şakasıyla bozulması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 83,
+      "Zaman_Damgasi": "43:50-44:10 / 55:16 / 56:33-1:01:50 / 1:15:13",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Kral Arthur ve Yuvarlak Masa Şövalyeleri",
+      "Medya_Turu": "Mitoloji / Edebiyat",
+      "Temas_Turu": "Sahne Parodisi / Karakter Transferi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Aynalar dünyasında Yuvarlak Masa Şövalyeleri'ne katılım ve Kral Arthur'un hazinesindeki ayna arayışı (55:16'da Bünyamin/Benjamin adı geçer).",
+      "Kisa_Aciklama": "Orta Çağ Britanya efsanesinin mahalle ekibine entegre edilerek parodileştirilmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 83,
+      "Zaman_Damgasi": "51:07",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "The Karate Kid",
+      "Medya_Turu": "Film",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Hatırladın mı Karate Kid?\"",
+      "Kisa_Aciklama": "Genel takip listesindeki Karate Kid filminin doğrudan adıyla anılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 83,
+      "Zaman_Damgasi": "1:05:20-1:07:20",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Robin Hood & Little John (Küçük John)",
+      "Medya_Turu": "Edebiyat / Halk Anlatısı",
+      "Temas_Turu": "Karakter Transferi / Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Ormanda Robin Hood ve Little John ile karşılaşma sahnesi.",
+      "Kisa_Aciklama": "İngiliz halk kahramanlarının bölümün Orta Çağ anlatısına eklenmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 83,
+      "Zaman_Damgasi": "1:14:50 / 1:21:40",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Stockholm Sendromu",
+      "Medya_Turu": "Psikoloji / Popüler Kültür",
+      "Temas_Turu": "Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"stoker sendromu\" (1:14:50; 1:21:40 tekrar).",
+      "Kisa_Aciklama": "Stockholm sendromunun yanlış telaffuz üzerinden komedi unsuru yapılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 84,
+      "Zaman_Damgasi": "03:08-04:30 / 17:15",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Vampir romanları (muhtemelen Alacakaranlık / Twilight)",
+      "Medya_Turu": "Edebiyat / Film",
+      "Temas_Turu": "Dolaylı Gönderme",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Yavuz'un Eylül'ün okuduğu \"vampir kitabı\" üzerine tartışması.",
+      "Kisa_Aciklama": "Açık eser adı verilmediği için şüpheli olarak işaretlendi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 84,
+      "Zaman_Damgasi": "19:36-24:00 / 27:30 / 51:10 / 55:53-1:19:30",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "İhsan Oktay Anar – Efrasiyab'ın Hikâyeleri (Ölüm/Azrail evde misafir)",
+      "Medya_Turu": "Edebiyat / Roman",
+      "Temas_Turu": "Anlatı Yapısı / Karakter Transferi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Azrail/Ölüm'ün mahalleye gelip birini almak yerine evde misafir olarak kalması ve ekip/İsmail Abi ile zaman geçirmesi.",
+      "Kisa_Aciklama": "İhsan Oktay Anar'ın Efrasiyab'ın Hikâyeleri'ndeki ölümün insanlarla vakit geçirmesi motifinin bölüm omurgasını oluşturması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 84,
+      "Zaman_Damgasi": "29:44-30:52",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Leonardo da Vinci – Son Akşam Yemeği (The Last Supper)",
+      "Medya_Turu": "Resim / Sanat Tarihi",
+      "Temas_Turu": "Canlı Tablo / Görsel Paratext",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Geniş planda tüm karakterler beyaz örtülü uzun masa arkasında tablodaki pozlarda dizilir: ortada kırmızı kareli gömlekli Mecnun, yanında beyaz önlüklü Erdal Bakkal elini yukarı kaldırır, sağda beyaz sarıklı Aksakallı Dede ve İskender, solda kırmızı payetli ceketli İsmail Abi; ön planda taçlı figür ve toprak testiler yer alır (29:44-30:52 görsel doğrulama). Diyalogda: \"Hepimiz sıraya dizdik... kuru kuru ekmek mi yiyeceğiz... belki de yediğin son yemek şu ya\".",
+      "Kisa_Aciklama": "Leonardo da Vinci'nin Son Akşam Yemeği tablosunun birebir kompozisyon parodisiyle canlı tablo (tableau vivant) canlandırması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 84,
+      "Zaman_Damgasi": "33:30",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Lev Tolstoy",
+      "Medya_Turu": "Edebiyat",
+      "Temas_Turu": "Doğrudan Alıntı / Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Tolstoy'un da bir araba markası falan olduğunu zannediyor olabilir\"",
+      "Kisa_Aciklama": "Rus yazar Tolstoy üzerinden yapılan cehalet/kültür esprisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 84,
+      "Zaman_Damgasi": "40:21-41:10",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Lionel Messi & Nadya ile İvan (üstkurmaca dizi)",
+      "Medya_Turu": "Spor / TV",
+      "Temas_Turu": "Haber Parodisi / Üstkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Messi transfer haberi parodisi ve \"Nadya ile İvan berbat bir dizi\" repliği.",
+      "Kisa_Aciklama": "Güncel spor gündemi ile dizi içi parodik yapım eleştirisinin birleşimi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 84,
+      "Zaman_Damgasi": "56:10 / 59:50",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT/RTÜK örtmeceleri (\"erik\", \"incir\", \"üzüm\")",
+      "Medya_Turu": "TV / Sansür",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"eriğe düşeriz incire düşeriz\" (56:10); \"üzüm parası\" (59:50).",
+      "Kisa_Aciklama": "Alkol/keyif verici madde karşılığı kullanılan \"erik\", \"incir\" ve \"üzüm\" RTÜK örtmeceleri.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 84,
+      "Zaman_Damgasi": "1:12:32",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Cemal Süreya – \"Her ölüm erken ölümdür\"",
+      "Medya_Turu": "Edebiyat / Şiir",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Her ölüm erken ölümdür\"",
+      "Kisa_Aciklama": "Genel takip listesindeki Cemal Süreya dizesinin doğrudan kullanımı.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 85,
+      "Zaman_Damgasi": "01:52-04:50",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "\"Hatıralar\" şarkı montajı",
+      "Medya_Turu": "Müzik",
+      "Temas_Turu": "Müzik Montajı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Açılış montajında \"Hatıralar\" nakaratlı şarkı.",
+      "Kisa_Aciklama": "Kesin icracı bilgisi transkriptte yer almadığından şüpheli işaretlendi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 85,
+      "Zaman_Damgasi": "10:20",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "\"Bize Her Yer Trabzon\" (spor/taraftar sloganı)",
+      "Medya_Turu": "Spor / Popüler Kültür",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Bize Her Yer Trabzon\"",
+      "Kisa_Aciklama": "Yaygın Trabzonspor taraftar sloganına gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 85,
+      "Zaman_Damgasi": "19:00-19:20",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Hakan Peker (1989) & Harun Kolçak",
+      "Medya_Turu": "Müzik / Pop",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Hakan Peker'in 1989 yılında çıkardığı...\" ve Harun Kolçak anması.",
+      "Kisa_Aciklama": "Türk pop müziğinin 1989–90'lar dönemine nostaljik gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 85,
+      "Zaman_Damgasi": "1:06:30",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "\"ayak yolu\" (gündelik örtmeci)",
+      "Medya_Turu": "Dil",
+      "Temas_Turu": "Sözcük Kullanımı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"ayak yolu\"",
+      "Kisa_Aciklama": "Tuvalet karşılığı geleneksel örtmeci; RTÜK özel listesinde yok, şüpheli işaretlendi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 86,
+      "Zaman_Damgasi": "26:43-30:40 / 34:10",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Edgar Allan Poe – Morgue Sokağı Cinayetleri",
+      "Medya_Turu": "Edebiyat / Polisiye",
+      "Temas_Turu": "Sahne Parodisi / Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Melül'ün katili gazetede görmüş olduğunuz orangutandır!\"",
+      "Kisa_Aciklama": "Poe'nun ünlü öyküsündeki orangutan katil çözümünün mahalle cinayet soruşturmasına uygulanması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 86,
+      "Zaman_Damgasi": "40:50-41:20",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Fyodor Dostoyevski – Suç ve Ceza",
+      "Medya_Turu": "Edebiyat / Roman",
+      "Temas_Turu": "Doğrudan Alıntı / Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"kendisini öldürüp parasını alacaksın sonra da bu parayı tüm insanlığın yararına harcayacaksın... küçük bir cinayet binlerce güzel işe değmez mi?\"",
+      "Kisa_Aciklama": "Raskolnikov'un tefeci kadını öldürme gerekçesinin parodik olarak tekrarlanması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 86,
+      "Zaman_Damgasi": "43:32-43:50",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT/RTÜK örtmeceleri (\"üzüm\", \"incir\")",
+      "Medya_Turu": "TV / Sansür",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Sizde üzüm var mı... yok mu incir de olur... üzüm parası versene\"",
+      "Kisa_Aciklama": "Alkol karşılığı kullanılan \"üzüm\" ve \"incir\" RTÜK örtmeceleri.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 86,
+      "Zaman_Damgasi": "58:20-58:40",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Hansel ile Gretel",
+      "Medya_Turu": "Masal",
+      "Temas_Turu": "Doğrudan Alıntı / Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"cadıyı yemişler yine doymamışlar!\"",
+      "Kisa_Aciklama": "Hansel ile Gretel masalındaki şekerden ev/cadı motifinin tersine çevrilmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 86,
+      "Zaman_Damgasi": "1:14:00",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "William Shakespeare – Romeo ile Juliet (sahte ölüm planı)",
+      "Medya_Turu": "Edebiyat / Tiyatro",
+      "Temas_Turu": "Dolaylı Gönderme",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Melül'ün Kaan ve Derya ile birlikte kurduğu sahte ölüm/zehir planının açığa çıkması.",
+      "Kisa_Aciklama": "Eser adı doğrudan anılmadığı için şüpheli olarak işaretlendi.",
+      "supheli": true
+    }
+  ],
+  "ozel_sorular_yok": [
+    {
+      "madde": "Martin Luther King Jr. (\"I Have a Dream\" / Metonya / Erdali)",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Çocuklar Duymasın (Havuç)",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Çiçek Abbas",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Zeki Müren",
+      "durum": "YOK"
+    },
+    {
+      "madde": "The Truman Show",
+      "durum": "YOK"
+    },
+    {
+      "madde": "The Lord of the Rings (Yüzüklerin Efendisi)",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Behzat Ç.",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Sezai Karakoç",
+      "durum": "YOK"
+    },
+    {
+      "madde": "TRT/RTÜK örtmeceleri (sakız, mısır, tuvalet terliği, at/kunduz)",
+      "durum": "YOK",
+      "not": "Bu aralıkta \"meyve suyu\" (Ep 83 20:43), \"üzüm\" (Ep 83 29:50 ve 1:08:01; Ep 84 59:50; Ep 86 43:32), \"erik\" (Ep 84 56:10), \"incir\" (Ep 84 56:10; Ep 86 43:32) ve gündelik \"leblebi\" (Ep 78 38:07) tespit edildi."
+    }
+  ]
+}

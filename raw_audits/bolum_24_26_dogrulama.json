@@ -1,0 +1,280 @@
+{
+  "metadata": {
+    "proje": "Leyla ile Mecnun Metinlerarası Tarama",
+    "tarama_tarihi": "2026-12-24",
+    "bolum_araligi": "24-26",
+    "yontem": "YouTube tam transkript taraması ve seçili zaman damgalarında görsel kare doğrulaması",
+    "videolar": [
+      {
+        "bolum_no": 24,
+        "youtube_id": "PlO10FaF2RE",
+        "url": "https://www.youtube.com/watch?v=PlO10FaF2RE",
+        "baslik": "Leyla ile Mecnun 24. Bölüm",
+        "dis_yayin_basligi": "Beyin",
+        "sure": "1:19:38"
+      },
+      {
+        "bolum_no": 25,
+        "youtube_id": "qepSFEtAhvc",
+        "url": "https://www.youtube.com/watch?v=qepSFEtAhvc",
+        "baslik": "Leyla ile Mecnun 25. Bölüm",
+        "dis_yayin_basligi": "Nurten'in Yeğeni",
+        "sure": "1:22:38"
+      },
+      {
+        "bolum_no": 26,
+        "youtube_id": "KP1D88rFkNY",
+        "url": "https://www.youtube.com/watch?v=KP1D88rFkNY",
+        "baslik": "Leyla ile Mecnun 26. Bölüm",
+        "dis_yayin_basligi": "Evlenme",
+        "sure": "1:16:54"
+      }
+    ]
+  },
+  "ozetler": {
+    "24": "Kafasından vurulan Mecnun komaya girer; kurşunu bulamayan doktorun yerine Aksakallı Dede ve mahalleli Mecnun'un bilincini açmaya çalışır. İskender, Mecnun'un çocuklukta takıntı yaptığı Aqua Boss adlı oyuncağı bulmak için 90'lar sığınağına gider ve sonunda Yavuz ile İsmail'in de çabasıyla Mecnun uyanır.",
+    "25": "Kafasında kurşunla iyileşen Mecnun, Leyla'dan vazgeçip Nurten'in Almanya'daki yeğeniyle evlenmeye karar verir ve isteme merasiminde yüzükler takılır. Bu sırada gelecekten gelen Mecnun, düğüne yetişmeye çalışan Mecnun'un karşısına çıkıp bu evliliğin yol ayrımı olduğunu söyler.",
+    "26": "Kaza sonrası Nurten'in yeğeniyle evlenmekten vazgeçmek isteyen Mecnun, Almanya'dan gelen ağabeylerin baskısıyla zor durumda kalır. Aksakallı Dede, klinikteki Leyla'yı kurtarmak için hamle yaparken, düğün masasında gelin evlenmekten vazgeçip kaçar."
+  },
+  "kayitlar": [
+    {
+      "Bolum_No": 24,
+      "Zaman_Damgasi": "19:02-20:05",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Uyuyan Güzel / Kurbağa Prens",
+      "Medya_Turu": "Edebiyat / Masal",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Doktor: \"Acaba siz öpseniz mi bu çocuğu?\" / Arda: \"Kurbağayı öyle öpmene gerek yok, benim daha iyi bir fikrim var.\"",
+      "Kisa_Aciklama": "Komadaki Mecnun'u öperek uyandırma sahnesiyle masal klişesi parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 24,
+      "Zaman_Damgasi": "38:05-39:15",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Atilla Kaya – Neden Dönmez (1986)",
+      "Medya_Turu": "Müzik",
+      "Temas_Turu": "Müzik Montajı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Dönüşü varsa sevdiğim neden dönmesin...\"",
+      "Kisa_Aciklama": "Duygusal geçiş sahnesinde çalan arabesk/fantezi parça.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 24,
+      "Zaman_Damgasi": "44:10",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "The Lion King (Aslan Kral)",
+      "Medya_Turu": "Film / Animasyon",
+      "Temas_Turu": "Görsel Paratext",
+      "Somut_Alinti_veya_Gorsel_Sahne": "90'lar sığınağı rafındaki duvarda asılı Aslan Kral (Simba, Mufasa, Rafiki) posteri",
+      "Kisa_Aciklama": "90'lar tüketim kültürü sığınağında görsel nostalji öğesi olarak yer alan film afişi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 24,
+      "Zaman_Damgasi": "44:35",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "ALF & He-Man (Masters of the Universe)",
+      "Medya_Turu": "Dizi / Çizgi Film",
+      "Temas_Turu": "Görsel Paratext",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Sağ ön planda dev ALF posteri, arka orta duvarda He-Man posteri",
+      "Kisa_Aciklama": "Aqua Boss'un saklandığı 90'lar deposunda üst üste yığılmış popüler kültür afişleri.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 24,
+      "Zaman_Damgasi": "45:00",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "The Matrix (Ajan Smith)",
+      "Medya_Turu": "Film",
+      "Temas_Turu": "Karakter Transferi / Parodi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Siyah takım elbiseli, güneş gözlüklü, şeffaf kulaklıklı ve silahlı ajanların depoyu basması",
+      "Kisa_Aciklama": "Tüketim düzenini koruyan gizli ajan figürleriyle Matrix/Ajan Smith çağrışımı.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 24,
+      "Zaman_Damgasi": "45:50-46:05",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT / RTÜK sansür uygulamaları",
+      "Medya_Turu": "TV / Kamu",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Siz nefes nefese kalmışsınız, demek ki çok sakız çiğniyorsunuz, azaltmanız lazım.\"",
+      "Kisa_Aciklama": "Sigara içmek yerine kullanılan klasik RTÜK/TRT örtmecesi (\"sakız çiğnemek\").",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 24,
+      "Zaman_Damgasi": "1:06:21-1:07:55",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Ferdi Tayfur / Orhan Gencebay / Popstar tarzı yarışmalar",
+      "Medya_Turu": "Müzik / Film / TV",
+      "Temas_Turu": "Sahne Parodisi / Görsel Paratext",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Yarışmacı no 4976 Erdal Bakkal'ın \"Susadım Çeşmeye Gelmez Olaydım\" söylemesi; arkada \"Ferdi Tayfur – Durdurun Dünyayı\" afişi ve siyah-beyaz Ferdi Tayfur portresi; \"Ferdi Tayfur değil mi Orhan Gencebay\" repliği",
+      "Kisa_Aciklama": "Şarkı yarışması/jüri parodisi içinde doğrudan Ferdi Tayfur film afişi ve portresiyle oluşturulan görsel-sözel kolaj.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 25,
+      "Zaman_Damgasi": "10:40-11:05",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Türk Şiiri (\"Zeynep beni bekle\")",
+      "Medya_Turu": "Edebiyat / Şiir",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Yavuz'un bankta şiir kitabı okuyarak: \"Zeynep beni bekle, gece ağaçlarına yağmur çiseliyorum, cam tozu su beyazı...\"",
+      "Kisa_Aciklama": "Görme engelli Zeynep'e okunan şiir (kaynak şair ekranda/kayıtta doğrulanmadığı için kaynak atfı şüpheli).",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 25,
+      "Zaman_Damgasi": "11:10-11:25",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Nâzım Hikmet",
+      "Medya_Turu": "Edebiyat / Şiir",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"En önemlisi: Güzel günler göreceğiz, güneşli günler.\"",
+      "Kisa_Aciklama": "Nâzım Hikmet'in bilinen dizelerinin doğrudan repliğe yedirilmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 25,
+      "Zaman_Damgasi": "24:32-24:50",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Twitter",
+      "Medya_Turu": "Sosyal Medya / Teknoloji",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"O hesap makinesini ne yapıyorsun, kelimelerimi mi sayıyorsun? 140 karakter mi sayacaksın?\"",
+      "Kisa_Aciklama": "Twitter'ın dönemindeki 140 karakter sınırına doğrudan gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 25,
+      "Zaman_Damgasi": "54:40 / 55:40",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Bob Ross (The Joy of Painting / Resim Sevinci)",
+      "Medya_Turu": "TV / Resim",
+      "Temas_Turu": "Görsel Paratext",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ailemdeki tüm erkekler ressamdır\" diyen patronun koltuğunun tam arkasında çerçeveli Bob Ross portresi",
+      "Kisa_Aciklama": "TRT ekranlarında yıllarca yayınlanan ressam Bob Ross'un doğrudan portre parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 25,
+      "Zaman_Damgasi": "55:20",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Vincent van Gogh",
+      "Medya_Turu": "Resim / Sanat Tarihi",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Siyah-beyaz flashback'te kürklü şapkalı ve kulağı sargılı adam; \"eski kulağı kesiklerdense / keseceğim bu kulağı da vereceğim\"",
+      "Kisa_Aciklama": "Van Gogh'un kulağını kesme ve otoportre imgesinin absürt görsel parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 25,
+      "Zaman_Damgasi": "1:13:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT / RTÜK sansür uygulamaları",
+      "Medya_Turu": "TV / Kamu",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Mutluluktan ölebilirim, böyle arka arkaya sakız çiğneyesim geliyor.\"",
+      "Kisa_Aciklama": "\"Arka arkaya sigara yakmak\" deyiminin \"sakız çiğnemek\" ile RTÜK örtmecesi hâline getirilmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 25,
+      "Zaman_Damgasi": "1:18:54-1:21:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Kuğulu Park (Ankara) / Gelecekten gelme motifi",
+      "Medya_Turu": "Mekân / Bilim Kurgu",
+      "Temas_Turu": "Doğrudan Alıntı / Üstkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Yaşlı/gelecekten gelen Mecnun'un 12 yıl sonrasını ve Kuğulu Park'ta kuğuları izleyen Leyla'yı anlatması",
+      "Kisa_Aciklama": "Ankara'nın simge parkı Kuğulu Park'a gönderme ve zaman/alternatif gelecek üstkurmacası.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 26,
+      "Zaman_Damgasi": "44:35",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Gotik karakterler / The Addams Family",
+      "Medya_Turu": "Film / Dizi",
+      "Temas_Turu": "Karakter Transferi / Parodi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Koyu göz makyajlı, siyah rujlu ve siyah gömlekli karakterin bahçede dikilişi",
+      "Kisa_Aciklama": "Gotik/Wednesday Addams benzeri görsel tipoloji çağrışımı.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 26,
+      "Zaman_Damgasi": "45:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT / RTÜK sansür uygulamaları",
+      "Medya_Turu": "TV / Kamu",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ben niye babam dedim ya... bak üzüm de buradaymış zaten.\"",
+      "Kisa_Aciklama": "Kelime doğrudan geçiyor ancak örtmece mi yoksa kahvaltı/sofra bağlamı mı olduğu belirsiz.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 26,
+      "Zaman_Damgasi": "1:04:21",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Cem Karaca / Türkçe deyim",
+      "Medya_Turu": "Müzik / Popüler Kültür",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Bindik bir alamete gidiyoruz keramete.\"",
+      "Kisa_Aciklama": "Türkçe deyimin / Cem Karaca şarkı adının (\"Bindik Bir Alamete\") diyalogda kullanımı.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 26,
+      "Zaman_Damgasi": "1:14:24-1:14:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT / RTÜK sansür uygulamaları",
+      "Medya_Turu": "TV / Kamu",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Tuvalet terliği... plastik, bir tarafı kopmuştur hani, ayak dışarı çıkar, ayazamazsın ya.\"",
+      "Kisa_Aciklama": "Dizideki ikonik \"tuvalet terliği\" küfür/argo ikamesinin (RTÜK örtmecesi) doğrudan kullanıldığı sahne.",
+      "supheli": false
+    }
+  ],
+  "ozel_sorular_yok": [
+    {
+      "madde": "Ep 24 Dr. House göndermesi",
+      "durum": "YOK",
+      "not": "Hastane/doktor sahnelerinde (03:03-04:40, 18:03-19:15, 35:05-35:35) yeşil önlüklü doktor yer alıyor; baston, hap veya Dr. House parodisi yok."
+    },
+    {
+      "madde": "Ep 25 ve Ep 26 Telatabi (Sadi Celil Cengiz)",
+      "durum": "YOK",
+      "not": "İki bölümde de Sadi Celil Cengiz görünmüyor; 26. bölümdeki Almanya'dan gelen ağabeyler farklı oyuncular."
+    },
+    {
+      "madde": "Çocuklar Duymasın (Havuç)",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Uzaylı Zekiye",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Karate Kid",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Çiçek Abbas",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Zeki Müren",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Kayahan",
+      "durum": "YOK"
+    },
+    {
+      "madde": "TRT/RTÜK örtmeceleri (incir, meyve suyu)",
+      "durum": "YOK",
+      "not": "Bu üç bölümde sakız (Ep 24 45:50, Ep 25 1:13:40) ve tuvalet terliği (Ep 26 1:14:24) doğrudan tespit edildi; üzüm (Ep 26 45:40) supheli: true olarak kayda alındı."
+    }
+  ]
+}

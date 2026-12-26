@@ -1,0 +1,454 @@
+{
+  "metadata": {
+    "proje": "Leyla ile Mecnun Metinlerarası Tarama",
+    "tarama_tarihi": "2026-12-24",
+    "bolum_araligi": "21-23",
+    "yontem": "YouTube tam transkript taraması ve seçili zaman damgalarında görsel kare doğrulaması",
+    "videolar": [
+      {
+        "bolum_no": 21,
+        "youtube_id": "PxS2g3AbHps",
+        "url": "https://www.youtube.com/watch?v=PxS2g3AbHps",
+        "baslik": "Leyla ile Mecnun 21. Bölüm",
+        "dis_yayin_basligi": "Ramadan is Coming",
+        "sure": "1:12:14"
+      },
+      {
+        "bolum_no": 22,
+        "youtube_id": "-qQfiuTgK7Y",
+        "url": "https://www.youtube.com/watch?v=-qQfiuTgK7Y",
+        "baslik": "Leyla ile Mecnun 22. Bölüm",
+        "dis_yayin_basligi": "Yozgat",
+        "sure": "1:23:49"
+      },
+      {
+        "bolum_no": 23,
+        "youtube_id": "r6YBpH0fLDs",
+        "url": "https://www.youtube.com/watch?v=r6YBpH0fLDs",
+        "baslik": "Leyla ile Mecnun 23. Bölüm",
+        "dis_yayin_basligi": "Mecnun",
+        "sure": "1:22:30"
+      }
+    ]
+  },
+  "ozetler": {
+    "21": "Ramazan ayında Leyla'nın Arda'yla Amerika'ya gittiğini düşünen Mecnun kabuslar görür ve İsmail Abi'yle birlikte kaçak olarak bir gemiye biner. Geminin batmasıyla ıssız bir adaya ve uçak enkazına düşerler; ancak Mecnun sonunda her şeyin Benjamin'in yarattığı bir rüya olduğunu fark eder.",
+    "22": "Rüyayla gerçeği ayırt etmekte zorlanan Mecnun, kaybolan Aksakallı Dede'yi aramak için İsmail Abi'yle birlikte Yozgat'a gider. Televizyonda Leyla'nın uçağının düştüğü haberini görünce yıkılır; fakat eve döndüğünde mikroçipteki videodan Leyla'nın yaşadığını ve kaçırıldığını öğrenir.",
+    "23": "Mecnun, kaçırılan Leyla'yı kurtarmak için telefonla aldığı gizli talimatları uygulayarak çocuk toplar, kumarhaneden dört elmas çalar ve kafes dövüşüne girer. Tüm bu olayların, Benjamin ile Aksakallı Dede'nin Mecnun'un iyiliğini sınamak için kurduğu bir oyun olduğu ortaya çıkar."
+  },
+  "kayitlar": [
+    {
+      "Bolum_No": 21,
+      "Zaman_Damgasi": "00:20",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Ramazan İmsakiyesi",
+      "Medya_Turu": "Basılı / Grafik",
+      "Temas_Turu": "Görsel Paratext",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Bakkal camında \"ERDAL BAKKAL - RAMAZAN İMSAKİYESİ 2011\" afişi",
+      "Kisa_Aciklama": "Mahalle mekânına ve yayın dönemine (Ramazan 2011) ait gerçeklik dışı promosyon paratext'i.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 21,
+      "Zaman_Damgasi": "04:05-04:20",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Mafya Sineması (The Godfather vb.)",
+      "Medya_Turu": "Film",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Karanlık patron ofisinde takım elbiseliler: \"Yılın ilk 'nerede o eski Ramazanlar' geyiği yapıldı... başlatan kişiyi indirelim mi?\"",
+      "Kisa_Aciklama": "Gündelik Ramazan klişesinin mafya infaz toplantısı estetiğiyle parodileştirilmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 21,
+      "Zaman_Damgasi": "06:22-07:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Ferdi Tayfur – Unutmak İstiyorum (1991)",
+      "Medya_Turu": "Müzik",
+      "Temas_Turu": "Müzik Montajı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Bana onu sormayın, unutmak istiyorum / Artık hatırlatmayın...\"",
+      "Kisa_Aciklama": "Bölüm jeneriği ve karakterlerin geçiş montajına eşlik eden şarkı.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 21,
+      "Zaman_Damgasi": "17:00-17:15",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Külkedisi (Cinderella)",
+      "Medya_Turu": "Edebiyat / Masal",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Sen Külkedisi gibi etrafı sil... belki bir gün biri elinde cam bir kramponla gelir...\"",
+      "Kisa_Aciklama": "Masal motifinin (cam ayakkabı) futbol imgesiyle absürt dönüştürülmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 21,
+      "Zaman_Damgasi": "17:55-18:10",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Dar Alanda Kısa Paslaşmalar (2000)",
+      "Medya_Turu": "Film",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Hayat fena halde futbola benzer Kamil ve bu oyunda kazananlar ve kaybedenler var.\"",
+      "Kisa_Aciklama": "Türk sinemasının bilinen repliğinin doğrudan aktarımı.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 21,
+      "Zaman_Damgasi": "26:11-26:21",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Attila İlhan",
+      "Medya_Turu": "Edebiyat / Şiir",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Bir parça son yalnızlığa öncekiler hazırlıktır, insan sevdiğini bırakmaz, sevmek insanı bırakır.\"",
+      "Kisa_Aciklama": "Banktaki sahnenin devamında okunan şiirsel alıntı (görselde Zeynep'in elinde katlı beyaz kâğıtlar var, kitap kapağı okunmuyor).",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 21,
+      "Zaman_Damgasi": "47:42-47:55",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Issız ada klişesi (Robinson Crusoe çağrışımlı)",
+      "Medya_Turu": "Edebiyat / Popüler Kültür",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"İnşallah bir adaya düşersin... yanına da o üç şeyi almayı inşallah unutursun.\"",
+      "Kisa_Aciklama": "\"Issız adaya düşsen yanına alacağın 3 şey\" popüler kültür klişesine gönderme.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 21,
+      "Zaman_Damgasi": "51:25-51:35 / 53:10",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT / RTÜK sansür uygulamaları",
+      "Medya_Turu": "TV / Kamu",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"At o ağzına sakızı çiğneme...\" repliği ve duvarda \"SAKIZ ÇİĞNEMEK YASAKTIR\" tabelası",
+      "Kisa_Aciklama": "\"Sigara içmek yasaktır\" uyarısının RTÜK sansürüyle alay eden görsel/sözel örtmece parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 21,
+      "Zaman_Damgasi": "52:05-53:20",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "The Legend of 1900 (1900 Efsanesi)",
+      "Medya_Turu": "Film",
+      "Temas_Turu": "Karakter Transferi / Parodi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Beyaz smokinli, gemide org/klavye başında duran, \"62 yılında bulmuşlardı\" diyerek karaya çıkmayan müzisyen",
+      "Kisa_Aciklama": "Okyanus gemisinde doğup büyüyen ve gemiden hiç ayrılmayan piyanist motifinin parodisi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 21,
+      "Zaman_Damgasi": "53:52-54:20",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Titanic",
+      "Medya_Turu": "Film",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Buz dağının görünmeyen tarafı...\" ve gemi sallanırken \"Mümkün değil batması\" repliği",
+      "Kisa_Aciklama": "Batmaz denilen gemi ve buzdağı klişesi üzerinden Titanic göndermesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 21,
+      "Zaman_Damgasi": "57:33-59:00",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Robinson Crusoe / Issız ada anlatıları",
+      "Medya_Turu": "Edebiyat / Film",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Sahile vurma, fıçı enkazı, İsmail Abi'nin kumdan \"Yedikule\" kalesi yapması ve \"Yamyamlar yemesin bizi\" repliği",
+      "Kisa_Aciklama": "Genel ıssız ada ve hayatta kalma anlatı klişesi (doğrudan Cast Away / Wilson nesnesi yok).",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 21,
+      "Zaman_Damgasi": "59:10-59:40",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Lost",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Görsel Paratext",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Uçak enkazı kuyruğunda OCEAN FLIGHT ve 4-8-15-16-23-42 yazısı; \"Uçak düşmüş!\"",
+      "Kisa_Aciklama": "Lost'taki Oceanic Flight 815 ve ünlü sayı dizisinin doğrudan görsel kopyası/parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 21,
+      "Zaman_Damgasi": "1:01:11-1:02:05",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Lost",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Görsel Paratext",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Arda'nın elinde kırmızı-turuncu FLIGHT RECORDER (Kara Kutu) kutusu ve çalıştırma denemeleri",
+      "Kisa_Aciklama": "Uçak kazası sonrası kara kutu arama sekansının parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 21,
+      "Zaman_Damgasi": "1:06:50-1:07:05",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Lost",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Dördüncü Duvar / Üstkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Benjamin (yuvarlak gözlüklü, siyah boğazlı kazaklı, tekerlekli sandalyede): \"Halbuki ben böyle adada 6 sezon devam ederiz diye düşünmüştüm.\"",
+      "Kisa_Aciklama": "Lost'un 6 sezonluk yayın ömrüne ve ada kurgusuna doğrudan üstkurmaca gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 21,
+      "Zaman_Damgasi": "1:07:10-1:07:55 / 1:10:55",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Inception",
+      "Medya_Turu": "Film",
+      "Temas_Turu": "Doğrudan Alıntı / Çağrışım",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Neyin gerçek neyin rüya olduğunu asla bilemeyeceksin\" ve uyanınca \"top mu çaldı sanki\"",
+      "Kisa_Aciklama": "Rüya-gerçeklik sınırının belirsizleşmesi ve olası topaç çağrışımı (ASR \"top\" olarak yazmış).",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 22,
+      "Zaman_Damgasi": "01:47-02:10",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Lost (Benjamin Linus)",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Karakter Transferi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Kötü adamın adının Benjamin olması (Mecnun'un \"Bünyamin\" demesi)",
+      "Kisa_Aciklama": "Lost'taki ana manipülatör karakter Benjamin Linus ile isim/işlev benzerliği.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 22,
+      "Zaman_Damgasi": "12:40-14:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Karagöz ve Hacivat / Tuzsuz Deli Bekir",
+      "Medya_Turu": "Geleneksel Tiyatro",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Erdal Bakkal'ın Karagöz, dükkândaki diğer kişinin Hacivat kostümü giymesi; \"Senin de Tuzsuz Deli Bekir yapalım\" repliği",
+      "Kisa_Aciklama": "Büyük marketlerin Ramazan kampanyalarını eleştiren geleneksel gölge oyunu kostüm parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 22,
+      "Zaman_Damgasi": "40:00-40:10",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "He-Man / Masters of the Universe",
+      "Medya_Turu": "Çizgi Film",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Benjamin'in asayı eline alışı: \"Güç bende artık diye bile bağırabilirim.\"",
+      "Kisa_Aciklama": "He-Man'in ikonik \"I have the power!\" (\"Güç bende artık!\") repliği.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 22,
+      "Zaman_Damgasi": "40:45-40:55",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Harry Potter",
+      "Medya_Turu": "Film / Edebiyat",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Kamil'in asadan sihir beklemesi: \"akran daha az [Avada Kedavra] şekli falan böyle sihir mi?\"",
+      "Kisa_Aciklama": "Harry Potter evrenindeki \"Avada Kedavra\" büyüsünün çarpıtılmış/ASR'ye bozuk yansımış kullanımı.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 22,
+      "Zaman_Damgasi": "57:47-58:15",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Yozgat il tabelası",
+      "Medya_Turu": "Coğrafya / Kamu",
+      "Temas_Turu": "Görsel Paratext",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Yol kenarında YOZGAT / Nüfus: 75000 / Rakım: 1301 tabelası",
+      "Kisa_Aciklama": "Yozgat sekansının açılış göstergesi; ardından \"100 kat > Yozgat\" etimoloji parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 22,
+      "Zaman_Damgasi": "1:02:01-1:05:15",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Yerel / TRT gezi programları",
+      "Medya_Turu": "TV",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Önüm Arkam Sağım Solum Benim Güzel Anadolu\", \"Anadolu Bu Boru Mu\" ekiplerinin peş peşe belirmesi",
+      "Kisa_Aciklama": "Türkiye'deki Anadolu gezi/röportaj programlarının ardışık parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 22,
+      "Zaman_Damgasi": "1:06:06-1:06:18",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Lost",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Kıraathane TV'sinde son dakika haberi: \"Ocean Flight 815 sefer sayılı uçak düştü...\"",
+      "Kisa_Aciklama": "Lost'taki uçak seferinin (Oceanic 815) doğrudan haber bültenine taşınması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 22,
+      "Zaman_Damgasi": "1:06:13",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT / RTÜK sansür uygulamaları",
+      "Medya_Turu": "TV / Kamu",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Kıraathane duvarında \"SAKIZ ÇİĞNEMEK YASAKTIR\" tabelası",
+      "Kisa_Aciklama": "21. bölümdeki sigara yasağı parodisi tabelasının tekrar eden görsel şakası.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 22,
+      "Zaman_Damgasi": "1:14:26-1:15:14",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Ferdi Tayfur – Haram Oldu (1986)",
+      "Medya_Turu": "Müzik",
+      "Temas_Turu": "Müzik Montajı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ölürüm ayrılmam derken...\" / \"Haram oldu\" sözleriyle çalan şarkı",
+      "Kisa_Aciklama": "Mecnun'un baygınlık ve rüya geçişine eşlik eden şarkı montajı.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 23,
+      "Zaman_Damgasi": "11:50-12:15",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Lost",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Sayı Motifi / Paratext",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Telefondaki adamın Mecnun'dan 23 çocuk bulmasını istemesi",
+      "Kisa_Aciklama": "Lost'un 4 8 15 16 23 42 sayı dizisinden ilk kurmaca sayı (23).",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 23,
+      "Zaman_Damgasi": "34:40-34:50",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Lost",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Sayı Motifi / Paratext",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Gizli kumarhane adresinin 42 numara olması (dış kapıda 42 tabelası, 1:14:20)",
+      "Kisa_Aciklama": "Lost'un sayı dizisinden 42.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 23,
+      "Zaman_Damgasi": "40:00-40:30",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Kumarhane / casus filmleri",
+      "Medya_Turu": "Film",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Takım elbiseli Mecnun'un masada eline gelen üç as ve \"Şans acemilere göredir beyefendi, iyilerin şansa ihtiyacı yoktur.\"",
+      "Kisa_Aciklama": "Klasik casino/casus gerilimi diyalog ve mekân parodisi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 23,
+      "Zaman_Damgasi": "52:10-53:40 / 58:44-1:04:00",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Kafes dövüşü filmleri",
+      "Medya_Turu": "Film",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "İsmail Abi'nin kafes dövüşü yerinde temizlikçi olması, Mecnun'un takım elbise ve evrak çantasıyla kafeste dövüşmesi",
+      "Kisa_Aciklama": "Yeraltı dövüş kulübü / kafes dövüşü tür klişelerinin parodisi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 23,
+      "Zaman_Damgasi": "57:02-57:20",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Lost",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Sayı Motifi / Paratext",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Telefondaki görevde 15 numaralı adamla buluşma talimatı",
+      "Kisa_Aciklama": "Lost'un sayı dizisinden 15.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 23,
+      "Zaman_Damgasi": "1:03:13-1:03:20",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Muhammad Ali",
+      "Medya_Turu": "Spor / Popüler Kültür",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Kelebek gibi uç, arı gibi sok.\"",
+      "Kisa_Aciklama": "Boks efsanesi Muhammad Ali'nin ünlü sözüne doğrudan gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 23,
+      "Zaman_Damgasi": "1:10:00-1:11:15",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Casus / kötü adam filmleri",
+      "Medya_Turu": "Film",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Benjamin'in siyah şapka ve Venedik/domino maskesini çıkarınca altından ikinci bir maske çıkması",
+      "Kisa_Aciklama": "\"Maske içinde maske\" klişesinin absürt parodisi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 23,
+      "Zaman_Damgasi": "1:13:52-1:14:48",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Lost",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Doğrudan Alıntı / Üstkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Mecnun'un elindeki 4 elması, 8'i, 15'i, 16'yı, 23'ü ve 42'yi birleştirip \"4 8 16 15 23 48 15 16 23 42\" diye sayması",
+      "Kisa_Aciklama": "Bölüm boyunca dağınık verilen Lost sayılarının finalde doğrudan okunarak çözülmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 23,
+      "Zaman_Damgasi": "1:14:20",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT / RTÜK sansür uygulamaları",
+      "Medya_Turu": "TV / Kamu",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "42 numaralı kapının hemen yanında \"SAKIZ ÇİĞNEMEK YASAKTIR\" tabelası",
+      "Kisa_Aciklama": "Üç bölümde de yinelenen sigara/RTÜK sansürü parodisi.",
+      "supheli": false
+    }
+  ],
+  "ozel_sorular_yok": [
+    {
+      "madde": "Ep 21 Game of Thrones (\"Winter is Coming\" / \"Ramadan is Coming\")",
+      "durum": "YOK",
+      "not": "Videonun YouTube başlığında, bölüm içi diyalogda veya ekranda geçmiyor; yalnızca bölümün dış yayın/ansiklopedi başlığı (paratekst) olarak kullanılmış."
+    },
+    {
+      "madde": "Ep 21 Lost kutup ayısı",
+      "durum": "YOK",
+      "not": "Ne diyalogda ne incelenen ada sahnesi karelerinde kutup ayısına rastlandı."
+    },
+    {
+      "madde": "Ep 21 doğrudan Cast Away (Wilson vb.) sahnesi",
+      "durum": "YOK",
+      "not": "Yalnızca Robinson Crusoe / genel ıssız ada hayatta kalma klişeleri ve Lost parodisi var."
+    },
+    {
+      "madde": "Telatabi (Sadi Celil Cengiz)",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Çocuklar Duymasın (Havuç)",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Uzaylı Zekiye",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Karate Kid",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Çiçek Abbas",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Zeki Müren",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Kayahan",
+      "durum": "YOK"
+    },
+    {
+      "madde": "TRT/RTÜK örtmeceleri (incir, üzüm, meyve suyu, tuvalet terliği)",
+      "durum": "YOK",
+      "not": "Bu üç bölümde tespit edilen tek RTÜK örtmecesi \"sakız\" / \"SAKIZ ÇİĞNEMEK YASAKTIR\" tabelalarıdır."
+    }
+  ]
+}

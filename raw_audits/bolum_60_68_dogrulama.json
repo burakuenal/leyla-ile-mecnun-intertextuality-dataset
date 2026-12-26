@@ -1,0 +1,537 @@
+{
+  "metadata": {
+    "proje": "Leyla ile Mecnun Metinlerarası Tarama",
+    "tarama_tarihi": "2026-12-24",
+    "bolum_araligi": "60-68",
+    "yontem": "YouTube tam transkript taraması ve seçili zaman damgalarında görsel kare doğrulaması",
+    "videolar": [
+      {
+        "bolum_no": 60,
+        "youtube_id": "B4V366fjZDs",
+        "url": "https://www.youtube.com/watch?v=B4V366fjZDs",
+        "baslik": "Leyla ile Mecnun 60. Bölüm",
+        "sure": "1:17:12"
+      },
+      {
+        "bolum_no": 61,
+        "youtube_id": "xqsR0MBU2Ys",
+        "url": "https://www.youtube.com/watch?v=xqsR0MBU2Ys",
+        "baslik": "Leyla ile Mecnun 61. Bölüm",
+        "sure": "1:29:03"
+      },
+      {
+        "bolum_no": 62,
+        "youtube_id": "WBxg8QrrOSw",
+        "url": "https://www.youtube.com/watch?v=WBxg8QrrOSw",
+        "baslik": "Leyla ile Mecnun 62. Bölüm",
+        "sure": "1:21:36"
+      },
+      {
+        "bolum_no": 63,
+        "youtube_id": "aas-lXdxjJ4",
+        "url": "https://www.youtube.com/watch?v=aas-lXdxjJ4",
+        "baslik": "Leyla ile Mecnun 63. Bölüm",
+        "sure": "1:25:45"
+      },
+      {
+        "bolum_no": 64,
+        "youtube_id": "GMHRh0WqZBE",
+        "url": "https://www.youtube.com/watch?v=GMHRh0WqZBE",
+        "baslik": "Leyla ile Mecnun 64. Bölüm",
+        "sure": "1:35:14"
+      },
+      {
+        "bolum_no": 65,
+        "youtube_id": "TvVa4z1nZOg",
+        "url": "https://www.youtube.com/watch?v=TvVa4z1nZOg",
+        "baslik": "Leyla ile Mecnun 65. Bölüm",
+        "sure": "1:32:52"
+      },
+      {
+        "bolum_no": 66,
+        "youtube_id": "OxcFMRtxaXA",
+        "url": "https://www.youtube.com/watch?v=OxcFMRtxaXA",
+        "baslik": "Leyla ile Mecnun 66. Bölüm",
+        "sure": "1:32:34"
+      },
+      {
+        "bolum_no": 67,
+        "youtube_id": "08ptjBrh9Js",
+        "url": "https://www.youtube.com/watch?v=08ptjBrh9Js",
+        "baslik": "Leyla ile Mecnun 67. Bölüm",
+        "sure": "1:23:26"
+      },
+      {
+        "bolum_no": 68,
+        "youtube_id": "SMoWIJ5eKS4",
+        "url": "https://www.youtube.com/watch?v=SMoWIJ5eKS4",
+        "baslik": "Leyla ile Mecnun 68. Bölüm",
+        "sure": "1:28:48"
+      }
+    ]
+  },
+  "ozetler": {
+    "60": "Aksakallı Dede'nin çalınan asasını güneş doğmadan geri almak için mahalleli kâbuslar dünyasına girer; her biri kendi lise sınavı veya terk edilme korkusuyla yüzleşir. Yavuz ise Eylül'ün penceresi önünde Karacaoğlan şiiri ve türküler okuyarak kalbini kazanmaya çalışır.",
+    "61": "İskender, Erdal ve Yavuz \"Umutsuz Ev Adamları\" kulübünü kurarken Erdal tüm birikimini ve bakkalı borsaya yatırıp kaybeder. Eylül'ün ayrılışından sonra mahalleli melankoliye sürüklenir ve bölüm Ezginin Günlüğü'nün \"Eksik Bir Şey Mi Var?\" şarkısıyla kapanır.",
+    "62": "Hastaneden çıkan İskender ve mahalleli, Erdal'ın bakkalının yoga merkezine dönüştüğünü görür ve ekip dükkânı geri almak için Rezervuar Köpekleri parodisiyle toplanır. Yavuz ise İzmir'de Eylül'ü bulur ancak İskender ile Erdal'ın çağrısı üzerine mahalleye döner.",
+    "63": "Erdal bakkalı geri alır ama içi boştur; Mecnun ise \"sıfırdan başlamak\" için üniversite sınavına hazırlanır ve mezun olup iş aramaya başlar. Yavuz, Eylül'e ulaşmaya çalışırken bir davette iş adamlarına karşı ateşli bir konuşma yapar.",
+    "64": "Yaktıkları davet çadırlarının 32.400 TL'lik faturasını ödemek için Mecnun evi Erdal'a satar ve İskender'le birlikte lastikçi Ömer'in yanında çıraklık yapmaya başlar. Mecnun bölüm sonunda Ömer'in kızı Leyla ile sahilde Romeo ve Juliet tiradını doğaçlama oynar.",
+    "65": "Mecnun, İskender ve Erdal arasındaki lastikçi/bakkal gerilimi sürerken şarkıcı Mehmet Erdem'in konseri etrafında bir adam kaçırma karmaşası yaşanır. Erdal bakkalı oto lastikçiye çevirir ve Hidayet yanlışlıkla gözaltına alınır.",
+    "66": "Hidayet'in masumiyetini kanıtlamak için Mecnun ve ekip hukuk kitaplarına dalar ve palyaço kılığına girerek karakoldan kurtarma planı yapar. Erdal ise tapu ve güvenlik kamerası CD'si üzerinden İskender ve Yavuz'la kozlarını paylaşır.",
+    "67": "Leyla'nın okuldaki söyleşisine ünlü bir konuk çağırma görevi Mecnun ile İsmail'i yanlış setlere ve Yılmaz Köksal'a götürür; sonunda Aksakallı Dede'nin de oyuncusu olan Köksal Engür okula getirilir. Erdal ise tapuyu ve parayı kaptırmamak için İskender'le köşe kapmaca oynar.",
+    "68": "İskender'in eski eşi Pakize'nin yıllar sonra çıkagelmesi evdeki dengeleri sarsar; Mecnun ise Leyla'nın küçük mucitler organizasyonunda Hidayet'i sabote etmeye çalışır. Bölüm sonunda İskender Pakize'nin artık başka biri olduğunu fark ederek mahallesinde kalmayı seçer."
+  },
+  "kayitlar": [
+    {
+      "Bolum_No": 60,
+      "Zaman_Damgasi": "01:46-03:50",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Ferdi Tayfur (\"Fadime'nin Düğünü\", Gülhane Parkı konserleri)",
+      "Medya_Turu": "Müzik / Popüler Kültür",
+      "Temas_Turu": "Doğrudan Alıntı / Nostalji",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"İlk albümünden son albüme kadar bütün sıralamayı biliyorum... Bir dönem bütün babalar Ferdi Tayfur'a benziyordu... Gülhane Parkı'nda konser veriyordu.\"",
+      "Kisa_Aciklama": "Ferdi Tayfur diskografisi ve 90'lar Gülhane Parkı konser kültürüne uzun diyalog göndermesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 60,
+      "Zaman_Damgasi": "04:31-05:15",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "RTÜK örtmecesi (\"incir\")",
+      "Medya_Turu": "TV / Sansür",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ne oldu hemen iki incir attın hemen gözler daldı... şurada iki incir yiyeceğiz hemen kafa açma.\"",
+      "Kisa_Aciklama": "Kafa açıcı/uyuşturucu çağrışımlı madde yerine RTÜK uyumlu \"incir\" örtmecesinin kullanılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 60,
+      "Zaman_Damgasi": "07:57-08:05",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "RTÜK örtmecesi (\"sakız\"?)",
+      "Medya_Turu": "TV / Sansür",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Yok sağ ol İskender ben oldum olası ısınamadım sakıza.\"",
+      "Kisa_Aciklama": "Gündelik sakız ikramı olma ihtimali de yüksek olduğundan şüpheli olarak etiketlendi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 60,
+      "Zaman_Damgasi": "10:25-11:50",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Karacaoğlan & Türk halk müziği (\"Değirmenden Gelirim\")",
+      "Medya_Turu": "Edebiyat / Halk Şiiri / Türkü",
+      "Temas_Turu": "Doğrudan Alıntı / Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Bilinmedik illere gitmeyince gönül yardan ayrılmaz... Karacaoğlan...\" ve ardından \"Değirmenden gelirim beygirim yüklü / Şu kızı görenin deli olur aklı.\"",
+      "Kisa_Aciklama": "Yavuz'un pencere önünde serenat parodisi olarak halk şiiri ve türkü seslendirmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 60,
+      "Zaman_Damgasi": "33:00",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Lost",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Doğrudan Alıntı / Sayı Motifi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"4-8-15-16-23-42, bundan sonra başka rakam söyleyemez oldum.\"",
+      "Kisa_Aciklama": "Dizide tekrarlayan Lost sayıları motifinin Aksakallı Dede'nin geçmiş hikâyesine bağlanması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 61,
+      "Zaman_Damgasi": "18:20",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "William Shakespeare",
+      "Medya_Turu": "Edebiyat / Tiyatro",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Yuh ama artık yani koca Şekspir'in torunlarına yaptığına bak!\" [ASR: seks birinin]",
+      "Kisa_Aciklama": "Shakespeare adının gündelik sitem içinde kullanılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 61,
+      "Zaman_Damgasi": "29:20",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "RTÜK örtmecesi (\"üzüm\")",
+      "Medya_Turu": "TV / Sansür",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Acaba ne bileyim işte iki tane top üzüm...\"",
+      "Kisa_Aciklama": "Alkol çağrışımı yerine kullanılan \"üzüm\" örtmecesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 61,
+      "Zaman_Damgasi": "34:44-35:15",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Desperate Housewives (Umutsuz Ev Kadınları)",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Sahne Parodisi / İsim Uyarlaması",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ne yazıyor burada? Umutsuz Ev Adamları!\"",
+      "Kisa_Aciklama": "Amerikan dizisi Desperate Housewives'ın (ve Türkiye uyarlamasının) mahalle erkekleri kulübü olarak parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 61,
+      "Zaman_Damgasi": "1:13:21",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Samed Behrengi – Küçük Kara Balık",
+      "Medya_Turu": "Edebiyat / Çocuk Kitabı",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Leyla'nın küçüklüğü, o zaman da Küçük Kara Balıktı.\"",
+      "Kisa_Aciklama": "Dizi genelinde süren Küçük Kara Balık metaforunun fotoğraf albümü sahnesinde anılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 61,
+      "Zaman_Damgasi": "1:21:49-1:28:55",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Ezginin Günlüğü – \"Eksik Bir Şey Mi Var?\"",
+      "Medya_Turu": "Müzik",
+      "Temas_Turu": "Müzik Montajı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Eksik bir şey mi var hayatımda, gözlerim neden sık sık dalıyor... Atsan atılmaz satsan satılmaz...\"",
+      "Kisa_Aciklama": "Bölüm finalindeki melankolik montajın \"Eksik Bir Şey Mi Var?\" şarkısı eşliğinde kurgulanması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 62,
+      "Zaman_Damgasi": "04:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Sermet Erkin",
+      "Medya_Turu": "Popüler Kültür / Sahne Sanatları",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ya da Sermet Erkin hala şapkadan tavşan...\" [ASR: Servet Erkin]",
+      "Kisa_Aciklama": "Ünlü Türk illüzyonist Sermet Erkin'e doğrudan gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 62,
+      "Zaman_Damgasi": "44:20",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Halis Karataş",
+      "Medya_Turu": "Spor",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Bir günde 7 yarış kazanan Halis Karataş gibi olacak.\"",
+      "Kisa_Aciklama": "Ünlü jokey Halis Karataş'ın rekoruna benzetme yoluyla gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 62,
+      "Zaman_Damgasi": "1:01:32-1:02:24",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Quentin Tarantino – Reservoir Dogs (Rezervuar Köpekleri)",
+      "Medya_Turu": "Film",
+      "Temas_Turu": "Sahne Parodisi / Görsel Paratext",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Siyah takım elbiseli ve ince siyah kravatlı ekip ağır çekim yürürken ekranda sırayla isim kartları belirir: \"Mecnun Ç.\", \"İskender Ç.\", \"İsmail A.\" (yakası payetli), \"Erdal B.\" (güneş gözlüklü), \"H. Yavuz\" (ağzında kürdan/sigara) ve beyaz cübbeli asalı \"ve Aksakallı D.D.\" (1:01:32-1:02:04 görsel doğrulama); ardından 1:02:08-1:02:24'te fantezi kırılır ve günlük mahalle kıyafetlerine dönülür.",
+      "Kisa_Aciklama": "Tarantino'nun Reservoir Dogs açılış yürüyüşünün kostüm, ağır çekim ve ekran jeneriğiyle birebir parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 62,
+      "Zaman_Damgasi": "1:04:02",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "RTÜK örtmecesi (\"üzüm\")",
+      "Medya_Turu": "TV / Sansür",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Üzüm alacağız olmadı 2 lira ver Kadıköy'e gidelim.\"",
+      "Kisa_Aciklama": "Alkol çağrışımı yerine \"üzüm\" örtmecesinin kullanılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 63,
+      "Zaman_Damgasi": "17:37-18:30",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Pisagor (Pythagoras)",
+      "Medya_Turu": "Bilim / Tarih",
+      "Temas_Turu": "Doğrudan Alıntı / Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ben Pisagor'un torunuymuşum... Hocam ne pisagormuşsun ya!\"",
+      "Kisa_Aciklama": "Mecnun'un matematik çalışırken dik üçgen/teorem üzerinden Pisagor'a atıf yapması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 63,
+      "Zaman_Damgasi": "37:50",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Yunus Emre (200 TL banknotu)",
+      "Medya_Turu": "Edebiyat / Gündelik Nesne",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"200 liranın arkasında kimin fotoğrafı var onu bilmez dedin ya.\"",
+      "Kisa_Aciklama": "Banknot üzerindeki Yunus Emre portresine yapılan tekrarlı gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 63,
+      "Zaman_Damgasi": "1:00:21",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "RTÜK örtmecesi (\"üzüm\", \"erik\")",
+      "Medya_Turu": "TV / Sansür",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ya bir şey diyeceğim acaba üzüme mi düşsek, sucuk kapıp geleyim şu an ateş de hazır... erik.\"",
+      "Kisa_Aciklama": "İçki/mangal ortamını anlatmak için RTÜK uyumlu meyve örtmecelerinin kullanılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 63,
+      "Zaman_Damgasi": "1:13:26",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "\"Erik Dalı\" (Ankara oyun havası)",
+      "Medya_Turu": "Müzik / Türkü",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Erik Dalı kese... Erik Dalı.\"",
+      "Kisa_Aciklama": "Davet sahnesindeki eğlence/müzik esprisi içinde \"Erik Dalı\" türküsünün anılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 63,
+      "Zaman_Damgasi": "1:16:32",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Murat Kekilli",
+      "Medya_Turu": "Müzik",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Murat Kekilli.\"",
+      "Kisa_Aciklama": "Diyalogda şarkıcı Murat Kekilli adının doğrudan anılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 64,
+      "Zaman_Damgasi": "09:50",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "RTÜK örtmecesi (\"armut\", \"üzüm\", \"erik\", \"at\")",
+      "Medya_Turu": "TV / Sansür",
+      "Temas_Turu": "RTÜK Örtmecesi / Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Bol bol meyve... hangi meyveyi? Armut mu yiyeyim, üzüm mü yiyeyim, erik mi yiyeyim, at mı yiyeyim?\"",
+      "Kisa_Aciklama": "Meyve örtmecelerinin peş peşe dizilip absürt mizah unsuruna dönüştürülmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 64,
+      "Zaman_Damgasi": "1:28:15-1:31:50",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "William Shakespeare – Romeo ve Juliet (balkon sahnesi)",
+      "Medya_Turu": "Edebiyat / Tiyatro",
+      "Temas_Turu": "Doğrudan Alıntı / Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Neden Romeo'sun sen, inkar et babanı adını yadsı... Şu gülün adı olmasa da kokmaz mı aynı güzellikte... Vazgeçiyorum o zaman, kabul et olmaktan beni... bundan sonra lastikçi Ömer'in kızı Leyla olarak tanı beni.\"",
+      "Kisa_Aciklama": "Romeo ve Juliet balkon sahnesinin Mecnun ve Leyla tarafından doğaçlama Türkçeleştirilerek mahalle kimliğine uyarlanması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 65,
+      "Zaman_Damgasi": "14:11",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Keloğlan",
+      "Medya_Turu": "Masal / Halk Anlatısı",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Keloğlan var, onu da istemiyorsun.\"",
+      "Kisa_Aciklama": "Masal okuma denemesi sırasında Keloğlan'a yapılan gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 65,
+      "Zaman_Damgasi": "17:50-20:25 / 1:25:30-1:29:15",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Mehmet Erdem",
+      "Medya_Turu": "Müzik / Konuk Oyuncu",
+      "Temas_Turu": "Karakter Transferi / Üstkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Şarkıcı Mehmet Erdem bölümde kendisini canlandırır; \"Olur Ya\" şarkısından ve konserinden bahsedilir.",
+      "Kisa_Aciklama": "Gerçek müzisyen Mehmet Erdem'in dizi evrenine doğrudan konuk karakter olarak girmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 65,
+      "Zaman_Damgasi": "25:31-25:40",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Atari / Duck Hunt (ışık tabancası oyunu)",
+      "Medya_Turu": "Video Oyunu",
+      "Temas_Turu": "Doğrudan Alıntı / Nostalji",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"En son ben atari'nin televizyona bağlandığı dönem var ya oradayım... televizyona bağlanan o tabancanın nasıl kuşu vurduğunu benim aklım hala almıyor.\"",
+      "Kisa_Aciklama": "80'ler/90'lar atari ve Duck Hunt ışık tabancası teknolojisine duyulan şaşkınlık üzerinden nostalji mizahı.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 65,
+      "Zaman_Damgasi": "26:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Ekmek Teknesi – Seyyar Tayyar",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Seyyar olacağım yani, seyyar olacağım... Seyyar Tayyar.\" [ASR: Seyyar Taner]",
+      "Kisa_Aciklama": "ASR \"Seyyar Taner\" yazdığı için Ekmek Teknesi'nin Seyyar Tayyar karakteri çağrışımı şüpheli etiketlendi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 65,
+      "Zaman_Damgasi": "1:28:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Neşet Ertaş",
+      "Medya_Turu": "Müzik / Halk Ozanı",
+      "Temas_Turu": "Doğrudan Alıntı / Anma",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ben kaçırsam Mehmet Erdem'i kaçırmam, ben şahsen Neşet Ertaş'ı kaçırırım. Zaten o da kalender adam, rica etsem kendi gelir çalar söyler.\"",
+      "Kisa_Aciklama": "Halk ozanı Neşet Ertaş'a duyulan saygıyı vurgulayan sıcak gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 66,
+      "Zaman_Damgasi": "17:20",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Pepee",
+      "Medya_Turu": "Çizgi Film",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Pepee gibi günaydın!\"",
+      "Kisa_Aciklama": "TRT Çocuk'un popüler çizgi filmi Pepee'ye yapılan gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 66,
+      "Zaman_Damgasi": "32:40-33:30",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Tamagotchi (Sanal Bebek)",
+      "Medya_Turu": "Oyuncak / Popüler Kültür",
+      "Temas_Turu": "Doğrudan Alıntı / Nostalji",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Benim çocukken küçük böyle sanal bebekler vardı, onlara bakıyordum, ben iki günde öldürdüm... sonra gömdüm biliyor musun.\"",
+      "Kisa_Aciklama": "90'ların sanal bebek akımına dair çocukluk anısı.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 66,
+      "Zaman_Damgasi": "58:39",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "William Shakespeare – Julius Caesar (\"Dostlarım, Romalılar\")",
+      "Medya_Turu": "Edebiyat / Tiyatro",
+      "Temas_Turu": "Doğrudan Alıntı / Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Arkadaşlar, basın mensupları, dostlarım, Romalılar!\"",
+      "Kisa_Aciklama": "Karakolda Hidayet'i savunma konuşmasının Julius Caesar'daki Marcus Antonius hitabıyla başlatılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 67,
+      "Zaman_Damgasi": "13:50-14:35",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Tarkan & Mehmet Erdem",
+      "Medya_Turu": "Müzik / Popüler Kültür",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Tarkan nasıl gelsin ki canım... Aslında benim aklımda bir isim var hazırda: Mehmet Erdem!\" / \"Olmaz!\"",
+      "Kisa_Aciklama": "Okula ünlü davet etme toplantısında Tarkan ve önceki bölümün konuğu Mehmet Erdem'in anılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 67,
+      "Zaman_Damgasi": "15:30-15:52",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Red Kit (Lucky Luke) & Köksal Engür (Leyla ile Mecnun)",
+      "Medya_Turu": "Çizgi Film / Seslendirme / Dizi",
+      "Temas_Turu": "Oyuncu Ghosting / Dördüncü Duvar",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Red Kit'i düşünelim değil mi, yani o adamın sesini düşünelim... Köksal Engür! Bir de gençler onun son dizisine bayılıyorlar... Ben son dizisini seyretmedim.\"",
+      "Kisa_Aciklama": "Dizide Aksakallı Dede'yi oynayan Köksal Engür'ün Red Kit seslendirmesine ve \"son dizisine\" (Leyla ile Mecnun) doğrudan üstkurmaca gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 67,
+      "Zaman_Damgasi": "39:12-40:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Ferdi Tayfur, Müslüm Gürses, Orhan Gencebay, Cengiz Kurtoğlu, Serdar Ortaç",
+      "Medya_Turu": "Müzik",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ferdi, Müslüm, Orhan, Cengiz, Serdar... Serdar olmadı, Serdar'ı çıkar.\"",
+      "Kisa_Aciklama": "Arabesk/fantezi müziğin simge isimlerinin listelenip pop şarkıcısı Serdar Ortaç'ın dışarıda bırakılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 67,
+      "Zaman_Damgasi": "48:11-48:20 / 49:20-49:35",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Yılmaz Köksal (Yeşilçam oyuncusu)",
+      "Medya_Turu": "Sinema / Konuk Oyuncu",
+      "Temas_Turu": "Karakter Transferi / Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Yılmaz Köksal'ın adını geleceğe böyle zaferlerle şanlı inşallah aktaracağız.\"",
+      "Kisa_Aciklama": "Mecnun'un yanlış sette Yeşilçam emektarı Yılmaz Köksal ile karşılaşması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 67,
+      "Zaman_Damgasi": "1:10:10-1:10:35",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Keloğlan (seslendirme)",
+      "Medya_Turu": "Çizgi Film / Seslendirme",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Bizim bütün çocukluğumuz onunla geçti yani, Keloğlan! Aynı ses, aynı gülüş.\"",
+      "Kisa_Aciklama": "Köksal Engür'ün seslendirme geçmişine yapılan nostaljik gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 67,
+      "Zaman_Damgasi": "1:17:30-1:19:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Köksal Engür (kendisi / Aksakallı Dede çift rol)",
+      "Medya_Turu": "TV / Yapım İçi",
+      "Temas_Turu": "Dördüncü Duvar / Üstkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Okul sahnesinde siyah takım elbiseli, şapkalı ve gri keçi sakallı Köksal Engür ile beyaz cübbeli, sarıklı ve uzun beyaz sakallı Aksakallı Dede (yine Köksal Engür) yan yana durur (1:18:44-1:19:36 görsel doğrulama); Mecnun onu \"Aksakallı Karabela\" sanır.",
+      "Kisa_Aciklama": "Aynı oyuncunun gerçek kimliği ile dizi karakterinin aynı karede buluşturulmasıyla kurulan güçlü üstkurmaca kırılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 68,
+      "Zaman_Damgasi": "1:04:20-1:04:35",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "RTÜK örtmecesi (\"üzüm\" / \"sakız\"?)",
+      "Medya_Turu": "TV / Sansür",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Yalnızlık... sakız olarak verilen para üstüdür. Yalnızlık buzdolabında birazdan kalma bir üzüm tanesi kadar yalnızım.\"",
+      "Kisa_Aciklama": "Şiirsel yalnızlık metaforu içinde geçen sözcükler gündelik anlam taşıdığından şüpheli işaretlendi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 68,
+      "Zaman_Damgasi": "1:04:50-1:05:10",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Justin Bieber",
+      "Medya_Turu": "Müzik / Popüler Kültür",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Çok tatlısın, çok sevimlisin, gözlüklüsün ama bir Justin Bieber değilsin... Justin Bieber'ı bile tanımıyorsun, bizim kafalarımız uyuşmaz.\"",
+      "Kisa_Aciklama": "Dönemin gençlik pop ikonu Justin Bieber üzerinden kuşak/zevksizlik mizahı.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 68,
+      "Zaman_Damgasi": "1:17:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "İzmir Marşı",
+      "Medya_Turu": "Müzik / Marş",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"İzmir Marşı ile hadi güle güle.\"",
+      "Kisa_Aciklama": "Erdal'ın misafirleri evden kovarken İzmir Marşı'nı anması.",
+      "supheli": false
+    }
+  ],
+  "ozel_sorular_yok": [
+    {
+      "madde": "Ep 63 Desperado (Yavuz'un Mariachi/patlayıcılı yürüyüşü)",
+      "durum": "YOK",
+      "not": "Ep 63 tam transkriptinde Desperado, mariachi veya gitar kutulu patlayıcı sahnesi yer almamaktadır."
+    },
+    {
+      "madde": "Ep 67 Şubat (Eflatun Film kardeş dizisi) açık göndermesi",
+      "durum": "YOK",
+      "not": "Ep 67 tam transkripti ve kontrol edilen okul sahnesi karelerinde \"Şubat\" dizisinin adı doğrudan geçmemektedir; yalnızca Köksal Engür'ün \"son dizisi\"ne (Leyla ile Mecnun) üstkurmaca atıf vardır."
+    },
+    {
+      "madde": "Martin Luther King Jr. (\"I Have a Dream\")",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Çocuklar Duymasın (Havuç / Furkan Kızılay)",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Karate Kid / Çiçek Abbas / Zeki Müren",
+      "durum": "YOK"
+    },
+    {
+      "madde": "The Truman Show / The Lord of the Rings / Behzat Ç. / Telatabi",
+      "durum": "YOK"
+    },
+    {
+      "madde": "TRT/RTÜK örtmeceleri (tuvalet terliği, meyve suyu, leblebi, mısır, kunduz)",
+      "durum": "YOK",
+      "not": "Bu aralıkta \"incir\" (Ep 60 04:31), \"üzüm\" (Ep 61 29:20, Ep 62 1:04:02, Ep 63 1:00:21), \"armut/üzüm/erik/at\" (Ep 64 09:50) tespit edildi."
+    }
+  ]
+}

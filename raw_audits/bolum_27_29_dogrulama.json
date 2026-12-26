@@ -1,0 +1,371 @@
+{
+  "metadata": {
+    "proje": "Leyla ile Mecnun Metinlerarası Tarama",
+    "tarama_tarihi": "2026-12-24",
+    "bolum_araligi": "27-29",
+    "yontem": "YouTube tam transkript taraması ve seçili zaman damgalarında görsel kare doğrulaması",
+    "videolar": [
+      {
+        "bolum_no": 27,
+        "youtube_id": "CfDNS1cIang",
+        "url": "https://www.youtube.com/watch?v=CfDNS1cIang",
+        "baslik": "Leyla ile Mecnun 27. Bölüm",
+        "dis_yayin_basligi": "Uzay",
+        "sure": "1:12:46"
+      },
+      {
+        "bolum_no": 28,
+        "youtube_id": "2ifN45R0zp4",
+        "url": "https://www.youtube.com/watch?v=2ifN45R0zp4",
+        "baslik": "Leyla ile Mecnun 28. Bölüm",
+        "dis_yayin_basligi": "Baz İstasyonu",
+        "sure": "1:15:02"
+      },
+      {
+        "bolum_no": 29,
+        "youtube_id": "-IRKLamoQZM",
+        "url": "https://www.youtube.com/watch?v=-IRKLamoQZM",
+        "baslik": "Leyla ile Mecnun 29. Bölüm",
+        "dis_yayin_basligi": "İllüzyon Nasıl Ki Bir Göz Yanılmasıysa, Aşk da Bir Gönül Yanılmasıdır",
+        "sure": "1:09:11"
+      }
+    ]
+  },
+  "ozetler": {
+    "27": "Ailesi tarafından eve kapatılan Leyla'yı ve Mecnun'u, sevgiyi ve aşkı incelemek isteyen uzaylılar kaçırmaya karar verir; ancak Mecnun'un kafasındaki kurşun yüzünden yalnızca Leyla uzay gemisine götürülür. İsmail, Yavuz ve mahalleli olayların içine çekilirken Mecnun, Leyla'yı kurtarmak için uzaya gitmenin yolunu arar.",
+    "28": "Uzaydan dönen Leyla ve Mecnun, baz istasyonu/gezegen kaymaları yüzünden mahalledeki herkesin kimlik ve aile rollerinin yer değiştirdiğini fark eder. Evlilik kararını korumaya çalışan çift, bir yandan da İsmail Abi ve Aksakallı Dede'yle birlikte dengenin normale dönmesi için uğraşır.",
+    "29": "Öpüşme sonrası araları bir açılıp bir soğuyan Leyla ile Mecnun, birbirlerine duydukları hissin gerçek mi yoksa bir \"illüzyon\" mu olduğunu sorgular. Bu arada Mecnun'un konuşma sırasında kilitlenip donma sorunları, Yavuz-Zeynep gerilimi ve uzaylı Zeki'nin İskender'in evine yerleşmesi mahalleyi karıştırır."
+  },
+  "kayitlar": [
+    {
+      "Bolum_No": 27,
+      "Zaman_Damgasi": "07:22-08:12",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Antoine de Saint-Exupéry – Küçük Prens (Le Petit Prince)",
+      "Medya_Turu": "Edebiyat",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Küçük Prens'i seven sizler için de bir yerlerde hiç görmemiş olduğunuz bir koyun bir gülü yemişse ya da yememişse hiçbir şey eskisi gibi... cam fanus...\"",
+      "Kisa_Aciklama": "Küçük Prens'teki koyun, gül ve cam fanus motiflerinin doğrudan repliğe aktarılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 27,
+      "Zaman_Damgasi": "09:30",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Düş Sokağı Sakinleri",
+      "Medya_Turu": "Müzik",
+      "Temas_Turu": "Doğrudan Alıntı / Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Seni sevmiyor, git düş sokağında sakin sakin yaşa.\"",
+      "Kisa_Aciklama": "Müzik grubu adının (Düş Sokağı Sakinleri) diyalog içinde kelime oyununa dönüştürülmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 27,
+      "Zaman_Damgasi": "11:53-12:35",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "They Live / Uzaylı komplo anlatıları",
+      "Medya_Turu": "Film / Bilimkurgu",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Kot ceketli adam: \"İtaat etmemizi istiyorlar... kötü olanı tüketmeye mecbur bırakıyorlar... onların uzaylılar.\"",
+      "Kisa_Aciklama": "Gizli uzaylıların tüketim üzerinden kontrol kurması temasıyla They Live çağrışımı.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 27,
+      "Zaman_Damgasi": "19:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT / RTÜK sansür uygulamaları",
+      "Medya_Turu": "TV / Kamu",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"O zaman biraz mecburen gideyim biraz üzüme düşeyim diyorum, üzüme vurayım.\"",
+      "Kisa_Aciklama": "\"İçkiye vurayım\" yerine \"üzüme vurayım\" ifadesi; RTÜK alkol örtmecesi olasılığı güçlü.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 27,
+      "Zaman_Damgasi": "21:15-21:52",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Türk ev dekorasyonu / Retro bilimkurgu",
+      "Medya_Turu": "Görsel / Dekor",
+      "Temas_Turu": "Görsel Paratext",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Uzay gemisi kokpitinin duvarında asılı geyikli duvar halısı ve 80'ler tarzı vatkalı sarı-kırmızı kostümler",
+      "Kisa_Aciklama": "Uzay gemisi estetiğinin yerli geyik duvar halısı ve retro kostümlerle mizahi çatışması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 27,
+      "Zaman_Damgasi": "27:30",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Star Wars",
+      "Medya_Turu": "Film",
+      "Temas_Turu": "Sahne Parodisi / Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Yavuz: \"Kızınızın biraz daha dışarıya çıkmasına izin verin... Işık sizinle olsun.\"",
+      "Kisa_Aciklama": "Star Wars'taki \"May the Force be with you\" (\"Güç sizinle olsun\") repliğinin parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 27,
+      "Zaman_Damgasi": "28:18-28:30",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Franz Kafka",
+      "Medya_Turu": "Edebiyat",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Kafka'nın kitapları hiç affetmiyor bence... Kafka zaten sorunlu bir insan.\"",
+      "Kisa_Aciklama": "Dünya edebiyatından doğrudan yazar adı anılarak yapılan espri.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 27,
+      "Zaman_Damgasi": "39:52-40:00",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Teletubbies / TRT 1",
+      "Medya_Turu": "TV / Çocuk Programı",
+      "Temas_Turu": "Dördüncü Duvar / Üstkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Gün batarken ardından tepelerin, veda vakti geldi... TRT 1'in! Kızlar uzaylılar gezegenimizi işgal etmeden gidelim.\"",
+      "Kisa_Aciklama": "Teletubbies kapanış cümlesinin (\"Teletabilerin\") \"TRT 1'in\" olarak değiştirildiği kanal üstkurmacası.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 27,
+      "Zaman_Damgasi": "53:34",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Türkçe deyim / şarkı kalıbı",
+      "Medya_Turu": "Müzik / Popüler Kültür",
+      "Temas_Turu": "Doğrudan Alıntı / Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Tabipler, tabipler, tarafımızı tabipler sarmış bizi.\"",
+      "Kisa_Aciklama": "Şarkı/deyim kalıbı üzerinden yapılan kelime oyunu.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 27,
+      "Zaman_Damgasi": "1:07:55-1:08:30",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Bilimkurgu uzay gemisi isyanı (Star Trek vb.)",
+      "Medya_Turu": "Film / Dizi",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Işın tabancasıyla kaptana isyan: \"An itibariyle geminin yönetimine el koyuyorum, benimle birlikte misiniz?\"",
+      "Kisa_Aciklama": "Klasik uzay gemisi darbe/isyan sahnesi parodisi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 28,
+      "Zaman_Damgasi": "04:19-04:40",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Star Trek (Uzay Yolu) & Anadolu gezi programları",
+      "Medya_Turu": "Dizi / TV",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Bu hafta dolu dolu Uzay Yolu ekibi olarak Neptün'deyiz... Uzayda hayat kalmamış arkadaşlar, hadi Anadolu'ya gidelim!\"",
+      "Kisa_Aciklama": "Star Trek'in Türkçe adı (Uzay Yolu) ile yerel TV gezi programı formatının melez parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 28,
+      "Zaman_Damgasi": "07:48-07:53",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Yeşilçam melodram klişesi",
+      "Medya_Turu": "Film",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Seni yeneceğim İstanbul!\"",
+      "Kisa_Aciklama": "Yeşilçam sinemasıyla özdeşleşen klasik İstanbul'a meydan okuma repliği.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 28,
+      "Zaman_Damgasi": "09:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Kuğulu Park (Ankara)",
+      "Medya_Turu": "Mekân",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Bu akşam buluşuyoruz Kuğulu Park'ta 8'de.\"",
+      "Kisa_Aciklama": "Ankara'nın simge mekânı Kuğulu Park'a yeniden gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 28,
+      "Zaman_Damgasi": "25:20-25:55",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Jean-Paul Sartre",
+      "Medya_Turu": "Edebiyat / Felsefe",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Yavuz'un bankta kalın bir kitaptan okuduğu: \"Eğer dürüstlük ya da içtenlik evrensel bir değerse... insan neyse odur...\"",
+      "Kisa_Aciklama": "Sartre felsefesine (dürüstlük/kendini aldatma ve varoluş) doğrudan metinsel alıntı.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 28,
+      "Zaman_Damgasi": "34:10-34:20",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Kayahan",
+      "Medya_Turu": "Müzik / Popüler Kültür",
+      "Temas_Turu": "Doğrudan Alıntı / Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "TV haber bülteninde: \"Gönül işlerinden sorumlu devlet bakanı Kayahan, gönlü sevgiden geçen herkesin bir gün uzayda buluşacağını söyledi.\"",
+      "Kisa_Aciklama": "Kayahan'ın adının ve romantik söyleminin haber bülteni parodisine doğrudan taşınması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 28,
+      "Zaman_Damgasi": "35:12",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Yılmaz Vural",
+      "Medya_Turu": "Spor / TV",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Haber bülteninde: \"Milli Takımlar teknik direktörü Yılmaz Vural yaptığı açıklamada...\"",
+      "Kisa_Aciklama": "Türk futbol kültürünün bilinen teknik direktörüne güncel gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 28,
+      "Zaman_Damgasi": "35:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Muazzez Ersoy",
+      "Medya_Turu": "Müzik",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Muazzez Ersoy bile bıraktı nostaljiyi, sen de yapmayacaksın.\"",
+      "Kisa_Aciklama": "Muazzez Ersoy'un \"Nostalji\" albüm serisine doğrudan esprili gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 28,
+      "Zaman_Damgasi": "41:10-41:20 / 1:12:18-1:12:25",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Uzaylı Zekiye (1988 TRT dizisi)",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Doğrudan Alıntı / Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Sürekli uzaylı deyip durma... onun bir adı var: Zeki\" ve \"Uzaylı Zekiye! Zekiye mi onlar falan?\"",
+      "Kisa_Aciklama": "TRT'nin klasik yerli bilimkurgu-komedi dizisi Uzaylı Zekiye'ye doğrudan gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 28,
+      "Zaman_Damgasi": "1:01:23",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Sakallı Bebek (80'ler/90'lar Türk basını efsanesi)",
+      "Medya_Turu": "Basın / Popüler Kültür",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Sakallı bebek sen miydin ya? Sakallı bebek vardı, o sen misin?\"",
+      "Kisa_Aciklama": "Dönemin popüler şehir efsanesi \"sakallı bebek\"e doğrudan gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 28,
+      "Zaman_Damgasi": "1:01:30",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT / RTÜK sansür uygulamaları",
+      "Medya_Turu": "TV / Kamu",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ya canımın içi sen bunu al kendine bir sakız al, sakız.\"",
+      "Kisa_Aciklama": "Kelime doğrudan geçiyor ancak RTÜK örtmecesi mi yoksa sıradan çocuk/harçlık şakası mı olduğu belirsiz.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 28,
+      "Zaman_Damgasi": "1:08:40",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Lost",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Doğrudan Alıntı / Sayı Motifi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"8 15 16 23 42\"",
+      "Kisa_Aciklama": "Lost'un ünlü sayı dizisinin tekrarlanan üstkurmaca kullanımı.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 28,
+      "Zaman_Damgasi": "1:09:49-1:10:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Fenerbahçe tribün marşı",
+      "Medya_Turu": "Spor / Müzik",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Yağmurlu bir günde görmüştüm seni, üstümde çubuklu formalar vardı.\"",
+      "Kisa_Aciklama": "Bilinen futbol tribün tezahüratının romantik diyalog içinde parodileştirilmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 29,
+      "Zaman_Damgasi": "02:22-03:10",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Yeşilçam / arabesk melodram klişesi",
+      "Medya_Turu": "Film / Popüler Kültür",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ben senin için bütün şehri yakarım ya!\" / \"Senin için bu şehri yakarım...\"",
+      "Kisa_Aciklama": "Aşk uğruna \"şehri yakma\" melodram klişesinin iki çift arasında aynı anda tekrarlanması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 29,
+      "Zaman_Damgasi": "09:56-10:15",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "İlhami Algör – Fakat Müzeyyen Bu Derin Bir Tutku (1995)",
+      "Medya_Turu": "Edebiyat",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Yavuz'un bankta kitaptan okuduğu: \"bağdaş kurup oturdum, fark ettim ki ilk kez ne bir tarafım ne öbür tarafım... külsüz dumansız yangınım, dört yapraklı yonca, boru otu veya ayçiçeği gibi, tek taştan oyulmuş mücevher gibi yekpare...\"",
+      "Kisa_Aciklama": "Çağdaş Türk edebiyatından (İlhami Algör) doğrudan ve uzun roman alıntısı.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 29,
+      "Zaman_Damgasi": "21:44",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Türkçe atasözü / \"Çin atasözü\" klişesi",
+      "Medya_Turu": "Popüler Kültür",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Boşuna Çinliler söylememişler 'Ne ekersen onu biçersin' diye.\"",
+      "Kisa_Aciklama": "Sözleri \"Çin atasözü\"ne atfetme klişesinin ironik parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 29,
+      "Zaman_Damgasi": "33:03",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT / RTÜK sansür uygulamaları",
+      "Medya_Turu": "TV / Kamu",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Çay da döküldü, ben size yeni çay getireyim\" / \"Bana meyve suyu getir.\"",
+      "Kisa_Aciklama": "Kelime doğrudan geçiyor ancak RTÜK içki örtmecesi mi yoksa sıradan içecek talebi mi olduğu belirsiz.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 29,
+      "Zaman_Damgasi": "41:12-41:30 / 1:06:31-1:06:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Leyla ile Mecnun (Bölüm içi üstkurmaca)",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Dördüncü Duvar / Üstkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Aşık olunca gerçek sandığımız hislerimiz aslında yalnızca birer illüzyondur.\" / Dede: \"Aşk gönül yanılması değildir, tersine aşk gönlün yanmasıdır.\"",
+      "Kisa_Aciklama": "Bölümün dış başlığına (\"İllüzyon Nasıl Ki Bir Göz Yanılmasıysa, Aşk da Bir Gönül Yanılmasıdır\") diyalog içinde kurulan karşıtlıklı üstkurmaca.",
+      "supheli": false
+    }
+  ],
+  "ozel_sorular_yok": [
+    {
+      "madde": "Ep 27 ve Ep 28 yabancı bilimkurgu adları (E.T., X-Files, Men in Black, Freaky Friday)",
+      "durum": "YOK",
+      "not": "Bu adlar doğrudan geçmiyor; tespit edilenler Star Wars (Ep 27 27:30) ve Star Trek / Uzay Yolu (Ep 28 04:19)."
+    },
+    {
+      "madde": "Telatabi (Sadi Celil Cengiz)",
+      "durum": "YOK",
+      "not": "Ep 27 39:52'de Teletubbies kapanış repliği parodisi var ancak Sadi Celil Cengiz / Telatabi karakteri yok."
+    },
+    {
+      "madde": "Çocuklar Duymasın (Havuç)",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Karate Kid",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Çiçek Abbas",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Zeki Müren",
+      "durum": "YOK"
+    },
+    {
+      "madde": "TRT/RTÜK örtmeceleri (incir, tuvalet terliği)",
+      "durum": "YOK",
+      "not": "Üzüm (Ep 27 19:00), sakız (Ep 28 1:01:30) ve meyve suyu (Ep 29 33:03) supheli: true olarak kayitlar listesine eklendi."
+    }
+  ]
+}

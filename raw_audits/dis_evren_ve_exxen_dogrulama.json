@@ -1,0 +1,391 @@
+{
+  "metadata": {
+    "proje": "Leyla ile Mecnun Metinlerarası Tarama – Dış Evren Çaprazlamaları ve Exxen Derlemeleri",
+    "tarama_tarihi": "2026-12-24",
+    "kapsam": "6 dış evren/çaprazlama/oyuncu hayaletlemesi videosu + 3 resmî @EXXEN YouTube derlemesi",
+    "yontem": "YouTube tam transkript taraması ve kritik zaman damgalarında görsel kare/ses doğrulaması",
+    "videolar": [
+      {
+        "video_kodu": "BehzatC_Ep32",
+        "youtube_id": "hVjktCyj1f0",
+        "url": "https://www.youtube.com/watch?v=hVjktCyj1f0",
+        "baslik": "Leyla ile Mecnun Ekibi Behzat Ç.'de - Behzat Ç.",
+        "sure": "1:05:14"
+      },
+      {
+        "video_kodu": "CalgiCengi_BehzatC",
+        "youtube_id": "yci6Wt6MqZE",
+        "url": "https://www.youtube.com/watch?v=yci6Wt6MqZE",
+        "baslik": "Çalgı Çengi Ekibi Behzat Ç.'de - Behzat Ç.",
+        "sure": "45:25"
+      },
+      {
+        "video_kodu": "BenDeOzledim_Ep01",
+        "youtube_id": "6MEJiPSstBY",
+        "url": "https://www.youtube.com/watch?v=6MEJiPSstBY",
+        "baslik": "Leyla ile Mecnun'un Yayınlanmayan Finali - Ben De Özledim 1. Bölüm",
+        "sure": "12:46"
+      },
+      {
+        "video_kodu": "TuzluKahve_Ep10",
+        "youtube_id": "V5uSU3-Kk1w",
+        "url": "https://www.youtube.com/watch?v=V5uSU3-Kk1w",
+        "baslik": "Aybüke'den Ünver'e İnce Gönderme: Tuzluk - Tuzlu Kahve",
+        "sure": "08:20"
+      },
+      {
+        "video_kodu": "HangimizSevmedik",
+        "youtube_id": "V3dFHD-I6vs",
+        "url": "https://www.youtube.com/watch?v=V3dFHD-I6vs",
+        "baslik": "Hangimiz Sevmedik Erdal bakkala gönderme",
+        "sure": "00:44"
+      },
+      {
+        "video_kodu": "IslerGucler",
+        "youtube_id": "pqD3Gbwzin8",
+        "url": "https://www.youtube.com/watch?v=pqD3Gbwzin8",
+        "baslik": "Ahmet Kural Ve Otobüs Şoförü Ahmet Mümtaz Taylan | İşler Güçler",
+        "sure": "05:52"
+      },
+      {
+        "video_kodu": "Exxen_Kirecburnu",
+        "youtube_id": "VE2qvnR8s2k",
+        "url": "https://www.youtube.com/watch?v=VE2qvnR8s2k",
+        "baslik": "Kireçburnu Çakalları - Leyla ile Mecnun | EXXEN",
+        "sure": "35:29"
+      },
+      {
+        "video_kodu": "Exxen_Erdal",
+        "youtube_id": "080jXfET4RI",
+        "url": "https://www.youtube.com/watch?v=080jXfET4RI",
+        "baslik": "Erdal Bakkal Özel | Leyla ile Mecnun",
+        "sure": "12:16"
+      },
+      {
+        "video_kodu": "Exxen_Escobar",
+        "youtube_id": "Jgj2DNPY5yI",
+        "url": "https://www.youtube.com/watch?v=Jgj2DNPY5yI",
+        "baslik": "İsmail Abi'nin Genleri “Hep Escobar'mışız biz!” | Leyla ile Mecnun | Exxen",
+        "sure": "02:04"
+      }
+    ]
+  },
+  "video_ozetleri": {
+    "hVjktCyj1f0": "Ankara'da öldürülen yaşam koçu Ahmet Doğru'nun cebinden Kireçburnu krokisi çıkınca Behzat Ç. ve Harun İstanbul'a gelir. Erdal Bakkal, İskender, Aksakallı Dede, Yavuz, İsmail Abi ve Mecnun Ankara Cinayet Büro'ya götürülüp sorgulanır.",
+    "yci6Wt6MqZE": "Çalgı Çengi filminin düğün müzisyenleri Gürkan (Ahmet Kural) ve Salih (Murat Cemcir) bu kez Behzat Ç. evrenine konuk olur. Düğünden kaçan damat sabah evlerinde ölü bulununca ikili cesedi saklamaya çalışır ve Cinayet Büro'da sorgulanır.",
+    "6MEJiPSstBY": "Ben de Özledim'in ilk bölümünde Leyla ile Mecnun oyuncularının iptal sonrası dağılma süreci anlatılır. Burak Aksak, dizinin yayınlanmayan finalinde Mecnun'un felçli bir çocuk olduğunu ve Erdal Bakkal dâhil tüm mahallenin onun odasındaki nesnelerden türediğini açıklar.",
+    "V5uSU3-Kk1w": "Tuzlu Kahve dizisinin 10. bölümünde Aybüke, patronu Ünver'e (Cengiz Bozkurt) yanlış müzayededen aldığı antika kaşıkla birlikte bir tuzluk hediye eder. Aybüke çıktıktan sonra Ünver tuzluğa bakarak bakkal açıp bıyık bırakma ve tavuk döner satma hayali kurar.",
+    "V3dFHD-I6vs": "Hangimiz Sevmedik dizisinden kısa bu kesitte Şener (Cengiz Bozkurt), sevdiği kadına aslında \"kötü\" biri olduğunu kanıtlamak için yabancı ve yerli kurmaca kötülerin tarafını tuttuğunu sıralar. Listesini Leyla ile Mecnun'dan Erdal Bakkal ile noktalar.",
+    "pqD3Gbwzin8": "İşler Güçler dizisinin üstkurmaca röportaj sekansında Ahmet Kural, otobüs şoförleriyle ilgili dosya için konuk oyuncu Ahmet Mümtaz Taylan'la konuşur. Taylan bu sahnede İskender Baba'ya açık bir gönderme içermeyen adsız bir İETT kaptanını canlandırır.",
+    "VE2qvnR8s2k": "Exxen döneminden 35 dakikalık bu derleme, Kireçburnu ekibinin absürt diyaloglarını, paralel evren/akvaryum anlarını ve edebiyat-kültür göndermelerini bir araya getirir. Kliplerde Gogol'un paltosu, Ayvazovski, Moğollar ve sosyal medya/influencer parodileri öne çıkar.",
+    "080jXfET4RI": "Exxen döneminden Erdal Bakkal odaklı bu derleme, karakterin veresiye tahsilatı, dijital POS kullanımı, kripto para (\"Erdal Bakkal Coin\") ve \"Kireçx\" konuşmacılık parodilerini içerir. Tüm skeçler Erdal Bakkal'ın paragöz esnaf kimliği etrafında döner.",
+    "Jgj2DNPY5yI": "Exxen döneminden kısa kesitte İsmail Abi, soyunun Pablo Escobar'a dayandığını iddia eder. İki ayrı görsel skeçle Pablo Escobar'ın Beyaz Saray önündeki ünlü fotoğrafı ve kızını ısıtmak için para yakma efsanesi canlandırılır."
+  },
+  "kayitlar": [
+    {
+      "Video_Kodu": "BehzatC_Ep32",
+      "YouTube_URL": "https://www.youtube.com/watch?v=hVjktCyj1f0",
+      "Zaman_Damgasi": "17:00-17:20",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Taxi Driver (Taksi Şoförü – Travis Bickle)",
+      "Medya_Turu": "Film",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Bu da işte Travis gibi gitti kurtardı... Travis kim lan? Şey Travis işte dazlak var ya filmi var taksi\"",
+      "Kisa_Aciklama": "Akbaba'nın zorla fuhuş yaptırılan bir kızı kurtarmasının Martin Scorsese'nin Taxi Driver filmine benzetilmesi.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "BehzatC_Ep32",
+      "YouTube_URL": "https://www.youtube.com/watch?v=hVjktCyj1f0",
+      "Zaman_Damgasi": "30:40-32:20",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Leyla ile Mecnun (Erdal Bakkal) & Super Mario",
+      "Medya_Turu": "Dizi / Video Oyunu",
+      "Temas_Turu": "Crossover / Doğrudan Alıntı / Görsel Doğrulama",
+      "Somut_Alinti_veya_Gorsel_Sahne": "06 BG 0912 plakalı gümüş araç Kireçburnu'na gelir; Behzat ve Harun beyaz önlüklü, kırmızı çizgili şapkalı Erdal Bakkal'ın karşısına geçer (30:45-31:15 görsel doğrulama). Harun: \"Aa Super Mario bu ya! ... Hani boru döşemeye çalışıyor karı peşinde koşmaktan boru da döşeyemiyor.\"",
+      "Kisa_Aciklama": "Behzat Ç. ve Harun'un Kireçburnu'na girip Erdal Bakkal'ı Super Mario'ya benzetmeleri ve \"Bakkallar Birliği\" yalanıyla sorgulamaya başlamaları.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "BehzatC_Ep32",
+      "YouTube_URL": "https://www.youtube.com/watch?v=hVjktCyj1f0",
+      "Zaman_Damgasi": "32:31-34:35",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Leyla ile Mecnun (İskender & Aksakallı Dede) & Greenpeace",
+      "Medya_Turu": "Dizi / Kurum",
+      "Temas_Turu": "Crossover / Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Biz Greenpeace'ten geliyoruz... balığın boyunu ölçeceğiz\"; ardından Aksakallı Dede için \"Kodes mi lan bu dede?\" (ASR: kodis).",
+      "Kisa_Aciklama": "İskender'in Greenpeace şakasıyla çevrilmesi ve Aksakallı Dede'nin aynı sorgu paketine dâhil edilmesi.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "BehzatC_Ep32",
+      "YouTube_URL": "https://www.youtube.com/watch?v=hVjktCyj1f0",
+      "Zaman_Damgasi": "34:42-36:15",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Leyla ile Mecnun (Yavuz – hırsız/televizyon motifi)",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Crossover / Karakter İmzası",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Sen ne yapıyorsun lan böyle gündüz vakti televizyon mu çalıyorsun?\" – Yavuz: \"Abi ben öyle bir insan mıyım, bu çok yakıyor tüp taktırmaya gidiyorum.\"",
+      "Kisa_Aciklama": "Yavuz'un kendi evrenindeki hırsızlık bahanesiyle Behzat Ç.'nin polis gerçekçiliğinin çarpışması.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "BehzatC_Ep32",
+      "YouTube_URL": "https://www.youtube.com/watch?v=hVjktCyj1f0",
+      "Zaman_Damgasi": "36:32-39:50",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Leyla ile Mecnun (İsmail Abi & Mecnun) / Ankara-İstanbul dil çatışması",
+      "Medya_Turu": "Dizi / Dil",
+      "Temas_Turu": "Crossover / Dil Çatışması",
+      "Somut_Alinti_veya_Gorsel_Sahne": "İsmail: \"Ben burada gemi bekliyorum... kuru yük gemisi.\" Mecnun'un Behzat'a tepkisi (38:30): \"Oğlum adam 'lan' demiyor 'la la' diyor.\"",
+      "Kisa_Aciklama": "Kireçburnu absürdizmi ile Ankara Cinayet Büro ağzı (\"la\") arasındaki ton farkının doğrudan diyalog konusu yapılması.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "BehzatC_Ep32",
+      "YouTube_URL": "https://www.youtube.com/watch?v=hVjktCyj1f0",
+      "Zaman_Damgasi": "40:42-42:25 / 44:25-44:55 / 47:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Leyla ile Mecnun Ekibi Ankara Cinayet Büro Sorgusu (RTÜK / argo ton çatışması)",
+      "Medya_Turu": "Dizi / TV Sansür",
+      "Temas_Turu": "Crossover / Ton Çatışması / Görsel Doğrulama",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Sorgu odasında Behzat elindeki Kireçburnu krokisini göstererek Erdal Bakkal'a bağırır (44:25-44:55 görsel doğrulama): \"Ama bakkalın adını Erdal koyacak tek [bip] sensin!\" Dede'nin kimliği: \"Dede senin T.C. Kimliği girdikçe sistem kitleniyor\" (41:30). Ayrıca: \"Biz doğma büyüme Avrupa Yakası amirim, İstinye tarafı Kireçburnu'na yakın\" (47:00).",
+      "Kisa_Aciklama": "TRT 1'in temiz/absürt komedi karakterlerinin Star TV'nin sert, küfürlü/bipli polisiyesi içinde sorgulanmasıyla ortaya çıkan keskin kanal/ton çatışması.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "BehzatC_Ep32",
+      "YouTube_URL": "https://www.youtube.com/watch?v=hVjktCyj1f0",
+      "Zaman_Damgasi": "49:00 / 56:10",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "James Bond & \"İbiş\" küfür/argo çatışması",
+      "Medya_Turu": "Film / Dil",
+      "Temas_Turu": "Doğrudan Alıntı / Ton Çatışması",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"James Bond çanta mı nasıl?\" (49:00); \"İbiş mi? İbiş diye küfür mü kaldı Allah aşkına!\" (56:10).",
+      "Kisa_Aciklama": "TRT 1'in masum/yumuşatılmış \"İbiş\" hakaretiyle Behzat Ç.'nin sokak/polis sertliği arasındaki farkın açıkça hicvedilmesi.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "CalgiCengi_BehzatC",
+      "YouTube_URL": "https://www.youtube.com/watch?v=yci6Wt6MqZE",
+      "Zaman_Damgasi": "00:00-02:30 / 16:40 / 36:20-36:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Çalgı Çengi (Gürkan & Salih – Ahmet Kural & Murat Cemcir)",
+      "Medya_Turu": "Film / Dizi",
+      "Temas_Turu": "Kanonik Crossover / Karakter Transferi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Gürkan ve Salih aynı adlarla, Ankara düğün müzisyeni ve pet şişede rakı içen karakterler olarak girerler: \"İstanbul'da mafyadan yeni kaçtık\" (16:40); \"İstanbul'da kaset çıkaramayınca Ankara'mıza geri döndük... düğünlerde organizasyonlarda şarkı türkü söyleriz\" (36:20-36:40).",
+      "Kisa_Aciklama": "Çalgı Çengi (2011) filminin ana ikilisinin kendi kimlikleriyle Behzat Ç. evrenine bağlanması; L&M ile birleştiğinde üçlü kanonik çoklu-evren zinciri kurar.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "CalgiCengi_BehzatC",
+      "YouTube_URL": "https://www.youtube.com/watch?v=yci6Wt6MqZE",
+      "Zaman_Damgasi": "19:30-19:40 / 39:00 / 40:30",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Çalgı Çengi (2011) olay örgüsüne doğrudan gönderme",
+      "Medya_Turu": "Film",
+      "Temas_Turu": "Doğrudan Öz-Gönderme / Kanon Bağı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Gerçi tecrübeliyiz geçen seferden aslında ama o zaman da demiştim oğlum ben hatırla öldürelim demiştim. Bak öldürmedik işte gördün mü Sincan'da tıkılı kaldık\" (19:30-19:40); \"İncesu bebesiyiz, 96'lılar\" (39:00); \"geçen sefer nasıl yırttık yine yırtarız\" (40:30).",
+      "Kisa_Aciklama": "Çalgı Çengi filmindeki cinayet/ceset saklama ve Sincan'da mahsur kalma olaylarının bu bölümde doğrudan yaşanmış geçmiş olarak anılması.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "CalgiCengi_BehzatC",
+      "YouTube_URL": "https://www.youtube.com/watch?v=yci6Wt6MqZE",
+      "Zaman_Damgasi": "43:40",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Dr. Alban",
+      "Medya_Turu": "Müzik / Pop",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Bizim müzikte yelpaze geniş... Dr. Alban'a kadar amirim\"",
+      "Kisa_Aciklama": "90'lar Eurodance sanatçısı Dr. Alban'a yapılan Ankara düğün repertuvarı esprisi.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "BenDeOzledim_Ep01",
+      "YouTube_URL": "https://www.youtube.com/watch?v=6MEJiPSstBY",
+      "Zaman_Damgasi": "08:50-09:39",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Leyla ile Mecnun – Yayınlanmayan Final (Felçli Mecnun & Kaan)",
+      "Medya_Turu": "TV / Üstkurmaca",
+      "Temas_Turu": "Yazar Açıklaması / Final Çözümü / Görsel Doğrulama",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Burak Aksak anlatırken Mecnun'un yatağa bağlı/felçli hâli ve İskender'in onu beslemesi gösterilir (09:20-09:46 görsel doğrulama): \"Bizim Mecnun var ya ilkokuldayken bir kaza geçiriyor ve yatağa bağlı kalıyor... Bizim şimdiye kadar izlediğimiz her şey aslında Mecnun'un kafasından geçen şeyler... Kaan bunun ilkokul arkadaşı, hep önlükle gördük çünkü Mecnun onu öyle hatırlıyor.\"",
+      "Kisa_Aciklama": "TRT 1 finali sonrası rakip kanalda (Star TV) yayımlanan Ben de Özledim'in ilk bölümünde dizinin resmî yayınlanmayan finalinin açıklanması.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "BenDeOzledim_Ep01",
+      "YouTube_URL": "https://www.youtube.com/watch?v=6MEJiPSstBY",
+      "Zaman_Damgasi": "09:40-09:55",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Leyla ile Mecnun – Erdal Bakkal = Tuzluk sırrı",
+      "Medya_Turu": "TV / Üstkurmaca",
+      "Temas_Turu": "Yazar Açıklaması / Görsel Doğrulama",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Ön planda bulanık bir tuzluk görünürken İskender felçli Mecnun'a kaşıkla çorba içirir (09:40-09:46 görsel doğrulama): \"Babası buna yemek yediriyor mesela orada bir tuzluk var, o tuzluğu Erdal'a benzetiyor. Erdal da kim biliyor musun? Babası diyor ki 'Erdal siparişleri getirdi yine' diyor, bakkal. Onu Erdal'a benzetiyor ama Erdal'ı hiç görmemiş.\"",
+      "Kisa_Aciklama": "Daha sonra Tuzlu Kahve ve başka dizilerde oyuncu hayaletlemesine dönüşen \"Erdal Bakkal = tuzluk\" mitinin kanonik kökeni.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "BenDeOzledim_Ep01",
+      "YouTube_URL": "https://www.youtube.com/watch?v=6MEJiPSstBY",
+      "Zaman_Damgasi": "09:59-12:44",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Leyla ile Mecnun – Yavuz, Aksakallı Dede, İsmail Abi, Leyla ve Melül çözümleri",
+      "Medya_Turu": "TV / Üstkurmaca",
+      "Temas_Turu": "Yazar Açıklaması",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Yavuz = pencereden giren ağaç dalının gölgesi (09:59-10:22); Aksakallı Dede = şırınga/aşı ve her yerden çıkan beyaz tekir kedi Hacı (10:25-10:40, 12:00-12:25); İsmail Abi = ilk gün ölen Japon balığı (10:41-11:10); Leyla = televizyondaki kızlar (11:25-11:50); Çiçekçi ve Melül = ayrı ayrı bitkisel hayatta olan hastalar (12:25-12:44).",
+      "Kisa_Aciklama": "Tüm ana karakterlerin Mecnun'un yatak odasındaki nesne, hayvan ve TV görüntülerine bağlanması.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "TuzluKahve_Ep10",
+      "YouTube_URL": "https://www.youtube.com/watch?v=V5uSU3-Kk1w",
+      "Zaman_Damgasi": "01:10-02:10",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Leyla ile Mecnun (Erdal Bakkal) & Ben de Özledim (\"tuzluk\" sırrı)",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Oyuncu Hayaletlemesi (Ghosting) / Görsel Doğrulama",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Aybüke, Ünver'e (Cengiz Bozkurt) kırmızı kapaklı seramik/cam bir tuzluk hediye eder (01:20-01:25 görsel doğrulama): \"Bir de size şöyle bir şey aldım... tuzluk. Görünce aklıma siz geldiniz.\" Aybüke çıkınca Ünver tuzluğa bakarak (01:49-02:05): \"Vallahi dayanamıyorum artık, bırakacağım bu işleri. Gideceğim bakkal açacağım, mahalle bakkalı... böyle anahtar bırakılan mahalle bakkallarından. Bıyık bırakacağım, böyle simsiyah boyayacağım onları, tavuk döner satacağım.\"",
+      "Kisa_Aciklama": "Hem Ben de Özledim'deki \"tuzluk\" sırrına hem de Erdal Bakkal'ın bıyık ve bakkal kimliğine açık, çift katmanlı oyuncu hayaletlemesi.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "HangimizSevmedik",
+      "YouTube_URL": "https://www.youtube.com/watch?v=V3dFHD-I6vs",
+      "Zaman_Damgasi": "00:00-00:44",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Dallas, Ninja Kaplumbağalar, He-Man, Game of Thrones, Tom ve Jerry, Tweety, Rocky IV, Süt Kardeşler, Tosun Paşa & Leyla ile Mecnun (Erdal Bakkal)",
+      "Medya_Turu": "Dizi / Film / Çizgi Film",
+      "Temas_Turu": "Oyuncu Hayaletlemesi (Ghosting) / Ses & Görüntü Doğrulama",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Bak ben Dallas'ta J.R.'ı, Ninja Kaplumbağalar'da Shredder'ı, He-Man'de İskeletor'u, Taht Oyunları'nda Ramsay'nin tarafını tuttum hep usta!\" – \"Tom ve Jerry'de?\" \"Tom.\" – \"Tweety'de?\" \"Sylvester.\" – \"Rocky'de?\" \"Tabii ki Ivan Drago.\" – \"Süt Kardeşler?\" \"Gulyabani.\" – \"Tosun Paşa?\" \"Biraz ayıp olacak söylemek de ama... Tellioğlu Lütfü.\" – \"Leyla ile Mecnun?\" \"Erdal Bakkal.\" (00:35-00:39 ses doğrulama).",
+      "Kisa_Aciklama": "Cengiz Bozkurt'un (Şener) küresel ve yerli \"en kötü karakterler\" listesini kendi ikonik rolü Erdal Bakkal ile tamamlaması.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "IslerGucler",
+      "YouTube_URL": "https://www.youtube.com/watch?v=pqD3Gbwzin8",
+      "Zaman_Damgasi": "01:10-05:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Ahmet Mümtaz Taylan konukluğu (Adsız İETT Otobüs Şoförü)",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Oyuncu Konukluğu (Cameo) / Görsel Doğrulama",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Ahmet Kural, \"Kaptan\" şoför gömleğiyle direksiyonda oturan Ahmet Mümtaz Taylan'la otobüs içinde röportaj yapar (01:20-01:30 görsel doğrulama); 05:20'de \"şoför amca kafam kapıya sıkıştı\" klişesi geçer.",
+      "Kisa_Aciklama": "Açık bir Leyla ile Mecnun veya İskender Baba göndermesi bulunmamaktadır; yalnızca oyuncu konukluğudur.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "Exxen_Kirecburnu",
+      "YouTube_URL": "https://www.youtube.com/watch?v=VE2qvnR8s2k",
+      "Zaman_Damgasi": "15:50-16:45",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Paralel evren / akvaryum (Ben de Özledim final öz-göndermesi)",
+      "Medya_Turu": "Dizi / Üstkurmaca",
+      "Temas_Turu": "Öz-Gönderme",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Bu paralel evren seni biraz etkilemiş gibi... ama akvaryumun içindeymiş yani Mecnun.\"",
+      "Kisa_Aciklama": "Exxen döneminde İsmail Abi'nin balık/akvaryum imgesine ve paralel evren anlatısına yapılan öz-gönderme.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "Exxen_Kirecburnu",
+      "YouTube_URL": "https://www.youtube.com/watch?v=VE2qvnR8s2k",
+      "Zaman_Damgasi": "19:14-19:25",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Moğollar",
+      "Medya_Turu": "Tarih / Müzik",
+      "Temas_Turu": "Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Yalnız değiliz biz, Moğollar da bizimle.\"",
+      "Kisa_Aciklama": "Tarihî Moğollar (ve muhtemel müzik grubu çağrışımı) üzerinden kısa espri.",
+      "supheli": true
+    },
+    {
+      "Video_Kodu": "Exxen_Kirecburnu",
+      "YouTube_URL": "https://www.youtube.com/watch?v=VE2qvnR8s2k",
+      "Zaman_Damgasi": "24:50 / 28:02-28:10",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Sosyal medya kültürü (Twitter bölüm sonu tweet'leri & Instagram influencer parodisi)",
+      "Medya_Turu": "İnternet / TV",
+      "Temas_Turu": "Üstkurmaca / Tür Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"tweet'leri atıyor... bölüm sonu tweet'lerini\" (24:50); \"Arkadaşlar üstündekini çok sormuşsunuz, linkini aşağıya bırakıyorum\" (28:02-28:10).",
+      "Kisa_Aciklama": "Exxen döneminde güncellenen dijital kültür ve sosyal medya/influencer dili parodisi.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "Exxen_Kirecburnu",
+      "YouTube_URL": "https://www.youtube.com/watch?v=VE2qvnR8s2k",
+      "Zaman_Damgasi": "31:30-32:10",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "İvan Ayvazovski & Nikolay Gogol – Palto (\"Hepimiz Gogol'un paltosundan çıktık\")",
+      "Medya_Turu": "Resim / Edebiyat",
+      "Temas_Turu": "Doğrudan Alıntı / Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Ayvazovski anması (31:30); \"Hepimiz Gogol'un paltosundan çıktık\" (ASR: \"Google paltosundan\", 32:00).",
+      "Kisa_Aciklama": "Rus ressam Ayvazovski ve Dostoyevski'ye atfedilen ünlü Gogol sözünün Exxen döneminde de devam eden edebiyat çizgisi.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "Exxen_Erdal",
+      "YouTube_URL": "https://www.youtube.com/watch?v=080jXfET4RI",
+      "Zaman_Damgasi": "06:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Yeşilçam klişesi (\"Para dediğin nedir ki\")",
+      "Medya_Turu": "Sinema / Deyiş",
+      "Temas_Turu": "Parodi / Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ne parası Erdal, para dediğin nedir ya?\"",
+      "Kisa_Aciklama": "Klasik Yeşilçam zenginlik/aşk repliğinin Erdal Bakkal'ın açgözlülüğüyle tersine çevrilmesi.",
+      "supheli": true
+    },
+    {
+      "Video_Kodu": "Exxen_Erdal",
+      "YouTube_URL": "https://www.youtube.com/watch?v=080jXfET4RI",
+      "Zaman_Damgasi": "08:00-10:35",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Kripto para / Bitcoin parodisi (\"Erdal Bakkal Coin\")",
+      "Medya_Turu": "Teknoloji / Ekonomi",
+      "Temas_Turu": "Tür Parodisi / Yerlileştirme",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Kendi coin'ini bile üretebilirsin... Erdal Bakkal Coin! ... İnanmayacaksın ama şu an sen çok zengin birisin... Ben paraları elime almak isterim.\"",
+      "Kisa_Aciklama": "Exxen döneminin güncel kripto para çılgınlığının mahalle bakkalı mantığıyla hicvedilmesi.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "Exxen_Erdal",
+      "YouTube_URL": "https://www.youtube.com/watch?v=080jXfET4RI",
+      "Zaman_Damgasi": "10:40-11:50",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "TEDx Konferansları (\"Kireçx\")",
+      "Medya_Turu": "Dijital Kültür / Konferans",
+      "Temas_Turu": "Kelime Oyunu / Parodi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Bu yüzden size Kireçx etkinliğimizde konuşmacı olarak ağırlamak istiyoruz... Kireçburnu konferansları.\"",
+      "Kisa_Aciklama": "TEDx konuşma formatının \"Kireçx\" adıyla yerlileştirilmiş parodisi.",
+      "supheli": false
+    },
+    {
+      "Video_Kodu": "Exxen_Escobar",
+      "YouTube_URL": "https://www.youtube.com/watch?v=Jgj2DNPY5yI",
+      "Zaman_Damgasi": "00:25-01:05",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Narcos / Pablo Escobar biyografisi (Beyaz Saray fotoğrafı & para yakma efsanesi)",
+      "Medya_Turu": "Dizi / Tarih / Popüler Kültür",
+      "Temas_Turu": "Görsel Parodi / Fotoğraf Canlandırması / Doğrulama",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Mor payetli ceketli İsmail Abi (00:25-00:30): \"Benim mesela eniştemin kardeşinin ikinci eşinin kardeşi... hep Escobar'mışız biz!\" Ardından bıyıklı Pablo Escobar benzeri beyaz gömleği ve oğluyla Beyaz Saray demir parmaklıkları önünde ünlü fotoğrafı canlandırır (00:35-00:50 görsel doğrulama); 00:55-01:00'da ise ahşap kulübede sobanın yanında masa üstünde para desteleriyle kızını ısıtmak için para yakma sahnesi parodileştirilir.",
+      "Kisa_Aciklama": "Exxen döneminin küresel platform (Netflix/Narcos) referanslarını doğrudan görsel ikonik kare canlandırmalarıyla yerlileştirmesinin çarpıcı örneği.",
+      "supheli": false
+    }
+  ],
+  "ozel_sorular_yok": [
+    {
+      "madde": "IslerGucler – Leyla ile Mecnun / İskender Baba açık göndermesi (ghosting)",
+      "durum": "YOK",
+      "not": "Ahmet Mümtaz Taylan yalnızca adsız İETT otobüs şoförü (\"Kaptan\") olarak konuk olur; transkriptte veya görsel karelerde Leyla ile Mecnun ya da İskender Baba'ya açık bir gönderme yoktur."
+    },
+    {
+      "madde": "Exxen derlemeleri (7–9) – Acun Ilıcalı / Exxen abonelik üstkurmacası",
+      "durum": "YOK",
+      "not": "Seçilen üç @EXXEN derlemesinin tam transkriptinde Acun, Exxen veya abonelik ücreti üstkurmacası geçmemektedir."
+    },
+    {
+      "madde": "Exxen derlemeleri (7–9) – TRT/RTÜK örtmeceleri (incir, üzüm, sakız, meyve suyu, tuvalet terliği)",
+      "durum": "YOK",
+      "not": "Bu üç resmî Exxen derlemesinin tam transkriptinde ilgili TRT/RTÜK örtmecelerinden hiçbiri tespit edilmemiştir."
+    }
+  ]
+}

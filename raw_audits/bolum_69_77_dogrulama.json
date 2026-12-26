@@ -1,0 +1,766 @@
+{
+  "metadata": {
+    "proje": "Leyla ile Mecnun Metinlerarası Tarama",
+    "tarama_tarihi": "2026-12-24",
+    "bolum_araligi": "69-77",
+    "yontem": "Resmi YouTube bolumlerinin tam Turkce transkript taramasi (Ep 69-77) ve kritik sahnelerde dogrudan kare/gorsel inceleme (Ep 71 Sait Faik, Ep 75 Bob Ross, Ep 76 Dostoyevski ve Third Man/Arabesk siginagi).",
+    "videolar": [
+      {
+        "Bolum_No": 69,
+        "sure": "1:27:36",
+        "url": "https://www.youtube.com/watch?v=_zjFcJNcwhA"
+      },
+      {
+        "Bolum_No": 70,
+        "sure": "1:25:18",
+        "url": "https://www.youtube.com/watch?v=hS6kZqhH1cI"
+      },
+      {
+        "Bolum_No": 71,
+        "sure": "1:17:29",
+        "url": "https://www.youtube.com/watch?v=snVFKWCEnKQ"
+      },
+      {
+        "Bolum_No": 72,
+        "sure": "1:14:27",
+        "url": "https://www.youtube.com/watch?v=FQ7Kt7gk1UA"
+      },
+      {
+        "Bolum_No": 73,
+        "sure": "1:21:11",
+        "url": "https://www.youtube.com/watch?v=XzNHO94hxRY"
+      },
+      {
+        "Bolum_No": 74,
+        "sure": "1:24:21",
+        "url": "https://www.youtube.com/watch?v=0znpWXs-LtQ"
+      },
+      {
+        "Bolum_No": 75,
+        "sure": "1:15:41",
+        "url": "https://www.youtube.com/watch?v=iTfet04XndA"
+      },
+      {
+        "Bolum_No": 76,
+        "sure": "1:25:56",
+        "url": "https://www.youtube.com/watch?v=DWnZr8ZYmMI"
+      },
+      {
+        "Bolum_No": 77,
+        "sure": "1:20:37",
+        "url": "https://www.youtube.com/watch?v=cAc4qhW5GEU"
+      }
+    ]
+  },
+  "ozetler": {
+    "69": "Mecnun, Ismail ve Yavuz, Muharrem Ayhan'in Leyla ile evlilik planladigini sanip ortaligi karistirir; ancak adamin esinin 20. yil nikah tazelemesi icin hazirlik yaptigi ortaya cikar. Yavuz ise Eylul ile gizli bir yakinlasma kurmaya calisir.",
+    "70": "Erdal, Iskender ve dedeleri evden cikarirken Mecnun'a Leyla'ya yaklasmamasi icin elektronik kelepce takilir. Hirsizlarin pirlanta kolyesini Hidayet yanlislikla Leyla'ya hediye edince ekip kolyeyi geri almak icin seferber olur.",
+    "71": "Istanbul'da kaynagi belirsiz 'hist' sesleri dunyayi sarsar ve yabanci bilim insanlari Kirecburnu'na akin eder; Erdal bakkalini turistik pansiyona cevirir. Mecnun'un vicdaninin sesinin bu gizemli ses oldugu ortaya cikar.",
+    "72": "Mecnun, Leyla'nin gunlugunu calip denize attigi icin vicdan azabi cekerken Ismail Abi gizemli bir saatcide tum saatleri ayni ana ayarlayarak zamani sabitler. Erdal ise yaslanma korkusuyla doktora basvurur.",
+    "73": "Aksakalli Dede'nin komada sanilmasi uzerine mahalleli sandigini sahibine ulastirir ve icinden cikan haritayla ekip 'Dilek Tasi'ni bulmak icin ormana yola cikar. Orman yolculugu sirasinda yuzuk ve kaybolma temalari one cikar.",
+    "74": "Mahallede televizyonlar calinirken Mecnun kendini ispatlamak icin bir insaat sirketinde mudur olur ve Ismail Abi Mimar Sinan'in torunu oldugunu iddia eder. Hidayet'in aldigi akilli ev sistemi Leyla'yi iceride kilitler.",
+    "75": "Mecnun, Nadya ile Ivan adli bir Rus donem dizisi parodisinin icine duserek nikahi bozup Leyla'nin gelinligini almaya calisir; Ismail Abi ise resim ogretmeni olur. Bolum sonunda Iskender ve Omer barisir, Leyla ile Mecnun evlenme karari alir.",
+    "76": "Ulkede arabesk muzik yasaklanip Arabeskle Mucadele Timi kurulurken Karabasan mutlu ani haplariyla insanlari kontrol etmeye calisir. Erdal Bakkal'a borclu senarist Dostoyevski Rusca altyaziyla dizinin kendisini anlatir; finalde Mecnun sahilde arabesk soyleyerek yasagi kirar.",
+    "77": "Leyla'nin zengin universite arkadasi Sena, cifti sosyete kulubune davet edip aile yadigari yuzugun calinmasindan onlari sorumlu tutar. Erdal ve Nurten bebek bakimi kursunda yumurtaya bakarken Mecnun ve ekip yuzugu bulup itibarlarini kurtarir."
+  },
+  "kayitlar": [
+    {
+      "Bolum_No": 69,
+      "Zaman_Damgasi": "02:20",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Yesilcam / Turku sozu ('Ya benimsin ya topragin')",
+      "Medya_Turu": "Diyalog / Kelime Oyunu",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Leyla ya benimsin ya oynaya...\"",
+      "Kisa_Aciklama": "Klasik 'Ya benimsin ya kara topragin' melodram kalibiyla yapilan kelime oyunu.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 69,
+      "Zaman_Damgasi": "52:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Osmanli Sarayi / Tarihi Soyluluk Motifi",
+      "Medya_Turu": "Diyalog",
+      "Temas_Turu": "Tarihsel Gondermeler",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Ismail Abi: \"Benim dedelerim Osmanli saraylarindan geliyor.\" (1:12:00 tekrar)",
+      "Kisa_Aciklama": "Belirli bir dizi/film yerine genel tarihsel soyluluk ve Osmanli sarayi abartisi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 70,
+      "Zaman_Damgasi": "19:00",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Isvecli Bilim Adamlari (Reklam Klisesi)",
+      "Medya_Turu": "Diyalog",
+      "Temas_Turu": "Reklam Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Isvecli bilim adamlari dis macunuyla ugrasirken...\"",
+      "Kisa_Aciklama": "Televizyon dis macunu reklamlarindaki klasik 'Isvecli bilim adamlari' klisesine gonderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 70,
+      "Zaman_Damgasi": "1:04:50",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Justin Bieber",
+      "Medya_Turu": "Diyalog / Pop Kultur",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Bir Justin Bieber degilsin... Justin Bieber'i bile tanimiyorsun.\"",
+      "Kisa_Aciklama": "Pop yildizi Justin Bieber uzerinden guncel populer kultur referansi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 71,
+      "Zaman_Damgasi": "08:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Sait Faik Abasiyanik - 'Hist Hist!' (Alemdag'da Var Bir Yilan)",
+      "Medya_Turu": "Edebiyat / Gorsel Kitap + Diyalog",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Gorsel (08:46-09:04): Yavuz sahil kafesinde Eylul'un yaninda siyah kapakli 'Alemdag'da Var Bir Yilan' kitabini tutarak okur: \"Nereden gelirse gelsin daglardan kuslardan denizden insandan hayvandan ottan bocekten cicekten gelsin de nereden gelirse gelsin bir 'hist' sesi gelmedi mi fena!\" (33:40 tekrar motifi).",
+      "Kisa_Aciklama": "Gorsel ve sesli olarak dogrulanan edebiyat gondermesi; bolumun ana gizem motifi olan 'hist' sesi Sait Faik'in oykusune baglanir.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 71,
+      "Zaman_Damgasi": "30:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Alex de Souza (Fenerbahce)",
+      "Medya_Turu": "Diyalog / Spor Kultur",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Bugun bir Fenerli icin Alex neyse sen de benim icin osun Leyla.\"",
+      "Kisa_Aciklama": "Fenerbahce'nin Brezilyali futbolcusu Alex de Souza uzerinden ask benzetmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 71,
+      "Zaman_Damgasi": "34:44",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Fyodor Dostoyevski - Suc ve Ceza",
+      "Medya_Turu": "Edebiyat / Diyalog",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Dostoyevski okuyan okumayan bir degil.\"",
+      "Kisa_Aciklama": "Rus edebiyatinin klasik yazari Dostoyevski uzerinden kulturel siniflandirma sakasi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 71,
+      "Zaman_Damgasi": "44:00",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Ludwig van Beethoven - 9. Senfoni",
+      "Medya_Turu": "Muzik / Diyalog",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"9. Senfoni olsun... gurbeti mesken mi tuttun nazli yarim bir gel gayri.\"",
+      "Kisa_Aciklama": "Beethoven'in 9. Senfonisi ile turku sozlerinin absurt bicimde yan yana getirilmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 71,
+      "Zaman_Damgasi": "45:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Pop/Arabesk sarki ('Yanayim yanayim ateslerde yanayim')",
+      "Medya_Turu": "Muzik / Diyalog",
+      "Temas_Turu": "Muzik Alintisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Yanayim yanayim ateslerde yanayim\"",
+      "Kisa_Aciklama": "Kesin icraci belirtilmeden kullanilan yaygin sarki dizesi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 71,
+      "Zaman_Damgasi": "46:25",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Fyodor Dostoyevski - Beyaz Geceler",
+      "Medya_Turu": "Edebiyat / Diyalog",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Beyaz Geceler'i okumadim dedi.\" (50:50'de \"Dostoyevski oldu, 100 yil gecti\" devami)",
+      "Kisa_Aciklama": "Dostoyevski'nin 'Beyaz Geceler' uzun oykusune dogrudan atif.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 71,
+      "Zaman_Damgasi": "47:00",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Victor Hugo - Sefiller (Les Miserables)",
+      "Medya_Turu": "Edebiyat / Diyalog",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Victor Hugo ve 'Sefiller' referansi.",
+      "Kisa_Aciklama": "Edebiyat sohbeti icinde dunya klasigi 'Sefiller'e gonderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 71,
+      "Zaman_Damgasi": "56:10",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Turku/Sarki ('Duvardaki Resminle')",
+      "Medya_Turu": "Muzik",
+      "Temas_Turu": "Muzik Montaji",
+      "Somut_Alinti_veya_Gorsel_Sahne": "56:10-58:40 arasi 'Duvardaki Resminle' sarki montaji.",
+      "Kisa_Aciklama": "Duygusal sahne fonunda kullanilan sarki; resmi jenerik/icraci teyidi transkriptte yok.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 72,
+      "Zaman_Damgasi": "15:25",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Ahmet Hamdi Tanpinar - Saatleri Ayarlama Enstitusu",
+      "Medya_Turu": "Edebiyat / Diyalog",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Biz sadece saatleri ayarlama...\"",
+      "Kisa_Aciklama": "Ismail Abi'nin saatci dukkani hikaye hattinda Tanpinar'in unlu romanina dogrudan selam.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 72,
+      "Zaman_Damgasi": "30:12",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Kaptan Tsubasa (Anime/Video Oyunu)",
+      "Medya_Turu": "Diyalog / Pop Kultur",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Japonca'yi soktun... ben Tsubasa'da oyun bitirmis adamim.\"",
+      "Kisa_Aciklama": "Japon futbol animesi/oyunu Kaptan Tsubasa uzerinden nostaljik gonderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 72,
+      "Zaman_Damgasi": "37:02",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Turku/Deyim ('Uskudar'da sabah olmus')",
+      "Medya_Turu": "Diyalog",
+      "Temas_Turu": "Kulturel Deyim",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Uskudar'da sabah olmus\"",
+      "Kisa_Aciklama": "Yaygin deyim/turku cagrisimi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 72,
+      "Zaman_Damgasi": "48:23",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Cizgi Film / Sitcom Melek-Seytan Ic Ses Klisesi",
+      "Medya_Turu": "Gorsel / Diyalog",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "48:23-49:20 arasi iyi/kotu ic ses (melek-seytan) carpismasi.",
+      "Kisa_Aciklama": "Tek bir esere degil klasik cizgi film/sitcom gorsel mecazina yaslanan sahne.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 73,
+      "Zaman_Damgasi": "02:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Kayahan",
+      "Medya_Turu": "Muzik / Diyalog",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ve en onemlisi Kayahan muzigi birakti.\"",
+      "Kisa_Aciklama": "Genel takip listesinde yer alan Kayahan'a dogrudan gonderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 73,
+      "Zaman_Damgasi": "03:52",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Lost (TV Dizisi)",
+      "Medya_Turu": "Dizi / Diyalog",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Kutup ayisi gorsem daha iyiydi.\"",
+      "Kisa_Aciklama": "Dizinin daha onceki adalar/Lost gondermelerine baglanan kutup ayisi referansi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 73,
+      "Zaman_Damgasi": "07:30",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Ali Sami (Spor/Pop Kultur Unlemi)",
+      "Medya_Turu": "Diyalog",
+      "Temas_Turu": "Kulturel Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Yok artik Ali Sami\"",
+      "Kisa_Aciklama": "Galatasaray kurucusu Ali Sami Yen'den tureyen guncel Turkce saskinlik kalibi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 73,
+      "Zaman_Damgasi": "10:45",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Fyodor Dostoyevski - Budala",
+      "Medya_Turu": "Edebiyat / Diyalog",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Olum cezasina carptirilmis birisi... dunyayi guzellik kurtaracak... Dostoyevski'nin Budala romaninda.\"",
+      "Kisa_Aciklama": "10:45-11:50 arasinda Dostoyevski'nin 'Budala' romanina ve unlu sozune dogrudan atif.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 73,
+      "Zaman_Damgasi": "12:12",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Ibrahim Tatlises - 'Yalnizim Dostlarim'",
+      "Medya_Turu": "Muzik",
+      "Temas_Turu": "Muzik Montaji",
+      "Somut_Alinti_veya_Gorsel_Sahne": "12:12-14:05 arasi 'Yalnizim Dostlarim' sarki montaji.",
+      "Kisa_Aciklama": "Ibrahim Tatlises ile ozdeslesen arabesk parcanin fon muzigi olarak kullanimi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 73,
+      "Zaman_Damgasi": "21:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT / Dizi Sektoru",
+      "Medya_Turu": "Diyalog / Ustkurmaca",
+      "Temas_Turu": "Dorduncu Duvar / Ustkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"TRT'de cok tanidiklarim var, iyi bir proje olursa hemen geciririz kanalda.\"",
+      "Kisa_Aciklama": "Dizinin yayinlandigi kanal olan TRT'ye dogrudan ozyinelemeli (meta) gonderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 73,
+      "Zaman_Damgasi": "38:45",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Kristof Kolomb / Amerika'nin Kesfi",
+      "Medya_Turu": "Tarih / Diyalog",
+      "Temas_Turu": "Tarihsel Parodi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "38:45-39:30 arasi Hindistan sanarak Amerika'yi kesfetme parodisi.",
+      "Kisa_Aciklama": "Dilek Tasi arayisindaki yon kaybetme sahnesinde Kolomb kesif anlatisinin mizahi taklidi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 73,
+      "Zaman_Damgasi": "1:09:21",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Yuzuklerin Efendisi (The Lord of the Rings - Gollum)",
+      "Medya_Turu": "Sinema / Edebiyat",
+      "Temas_Turu": "Karakter Transferi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Efendim diyor, kiymetlim Erdal, bunun gozu senin yuzukte!\"",
+      "Kisa_Aciklama": "Genel takip listesindeki The Lord of the Rings (Gollum'un 'kiymetlim' / 'my precious' repliigi) gondermesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 73,
+      "Zaman_Damgasi": "1:10:30",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Hansel ile Gretel (Masal)",
+      "Medya_Turu": "Edebiyat / Masal",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ben zaten yola cali cirpi da biraktim, tipki Hansel ve Gretel'deki gibi.\" (ASR: 'Tansel ve kraterdeki')",
+      "Kisa_Aciklama": "Ormanda donus yolunu isaretleme sahnesinde klasik masal gondermesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 74,
+      "Zaman_Damgasi": "04:00",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Terminator 2: Judgment Day",
+      "Medya_Turu": "Sinema / Diyalog",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Terminator 2 vardi da...\"",
+      "Kisa_Aciklama": "Terminator 2 filmine dogrudan isim verilerek yapilan gonderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 74,
+      "Zaman_Damgasi": "05:51",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Dizi Senaryosu / Yapim Ekibi (Ustkurmaca)",
+      "Medya_Turu": "Diyalog / Ustkurmaca",
+      "Temas_Turu": "Dorduncu Duvar / Ustkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Sabaha bolumu teslim etmem lazim... fazla dis mekan yazma, perisan oluyor cocuklar.\"",
+      "Kisa_Aciklama": "Dizinin kendi senaryo ve cekim kosullarina acikca isaret eden dorduncu duvar kirilmasi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 74,
+      "Zaman_Damgasi": "13:10",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Mimar Sinan / Kanuni Sultan Suleyman (Muhtesem Yuzyil)",
+      "Medya_Turu": "Tarih / Dizi",
+      "Temas_Turu": "Tarihsel Gondermeler",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Mimar Sinan'in torunuyum.\" / \"Muhtesem Suleyman mi diyorlar?\"",
+      "Kisa_Aciklama": "Insaat sirketi sahnesinde Mimar Sinan ve donemin populer dizisi Muhtesem Yuzyil'i cagristiran 'Muhtesem Suleyman' vurgusu.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 74,
+      "Zaman_Damgasi": "22:46",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "RTUK Ortmecesi aday kelimesi ('sakiz')",
+      "Medya_Turu": "Diyalog",
+      "Temas_Turu": "RTUK Ortmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Diyalogda 'sakiz' sozcugu gecisi.",
+      "Kisa_Aciklama": "Gundelik kullanim baglaminda kaldigi icin dogrudan RTUK ortmecesi sayilmadi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 74,
+      "Zaman_Damgasi": "36:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "'Erik Dali' (Oyun Havasi / Turku)",
+      "Medya_Turu": "Muzik / Diyalog",
+      "Temas_Turu": "Muzik Alintisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Muduru gordugunden hemen Erik Dali...\"",
+      "Kisa_Aciklama": "ASR ciktisinda baglam tam net olmadigi icin supheli olarak isaretlendi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 74,
+      "Zaman_Damgasi": "1:03:24",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT / RTUK Ortmecesi ('uzum')",
+      "Medya_Turu": "Diyalog",
+      "Temas_Turu": "RTUK Ortmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Biraz daha uzum ister misin?\" (1:10:50: \"Yazdan kalma bir uzum tanesi kadar buzdolabinda yalniz kalirsin.\")",
+      "Kisa_Aciklama": "Dizide alkol/sarap yerine kullanilan klasik 'uzum' ortmecesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 74,
+      "Zaman_Damgasi": "1:22:00",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Terminator 2: Judgment Day",
+      "Medya_Turu": "Sinema / Diyalog",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Hasta la vista baby diye bagirdin.\" (ASR: 'hastalar iste Baby')",
+      "Kisa_Aciklama": "Terminator 2'nin ikonik vedalasma repliigine dogrudan atif.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 75,
+      "Zaman_Damgasi": "13:50",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Pablo Picasso",
+      "Medya_Turu": "Sanat / Diyalog",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Yaziklar olsun be kandirmayin insanlari Picasso.\"",
+      "Kisa_Aciklama": "Resim dersi sahnesinde unlu ressam Pablo Picasso'ya dogrudan atif.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 75,
+      "Zaman_Damgasi": "14:20",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Bob Ross - The Joy of Painting (Resim Sevinci)",
+      "Medya_Turu": "TV Programi / Gorsel + Diyalog",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Gorsel (14:20-14:52): Sepya tavan arasi odasinda eski televizyonda Bob Ross manzara resmi yaparken gozluklu-atkili bir adam tuvalde onu taklit eder. Diyalog: \"Belki surada mutlu bir ev vardir... mutlu agaclar vardir... unutmayin hata yoktur mutlu kazalari vardir.\"",
+      "Kisa_Aciklama": "Gorsel ve sesli olarak dogrulanan net Bob Ross parodisi ve klasik 'mutlu kazalar/agaclar' alintisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 75,
+      "Zaman_Damgasi": "17:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Dizi Sektoru / Set Krizi (Ustkurmaca)",
+      "Medya_Turu": "Diyalog / Ustkurmaca",
+      "Temas_Turu": "Dorduncu Duvar / Ustkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Sette olaylar ciktigi icin is biraz uzadi ama yeni oyuncular bulunsun yayin baslayacak.\"",
+      "Kisa_Aciklama": "Dizi setindeki kriz ve oyuncu degisikliklerine yonelik ozyinelemeli (meta) gonderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 75,
+      "Zaman_Damgasi": "25:10",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Neset Ertas / Halk Muzigi ('Yazimi Kisa Cevirdin')",
+      "Medya_Turu": "Muzik / Diyalog",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Yazimi kisa cevirdin bak gozumde yasa Leylam viran eyledin hanemi.\"",
+      "Kisa_Aciklama": "Klasik bozlak sozlerinin Leyla'ya uyarlanarak okunmasi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 75,
+      "Zaman_Damgasi": "42:25",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Rus Donem Dizisi / Klasik Edebiyat Parodisi ('Nadya ile Ivan')",
+      "Medya_Turu": "Dizi / Edebiyat",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Gunumuzde gecen bir ask hikayesi Nadya ile Ivan...\" (44:20: \"Ivan Diday Didayovic\", 50:40: \"Rus salatasi\", 1:02:30 duello sahnesi).",
+      "Kisa_Aciklama": "Rus donem roman ve dizilerinin 'Nadya ile Ivan' isimlendirmesi, abartili telaffuz ve duello kliseleriyle parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 75,
+      "Zaman_Damgasi": "54:14",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Senaryo / Ustkurmaca",
+      "Medya_Turu": "Diyalog / Ustkurmaca",
+      "Temas_Turu": "Dorduncu Duvar / Ustkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ben ne yapacagim burada butun senaryonun disindayim... kendimi bir senaryonun icine sokamadim.\"",
+      "Kisa_Aciklama": "Mecnun'un baska bir hikaye evreninin disinda kalmasini 'senaryo' kavramiyla ifade etmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 75,
+      "Zaman_Damgasi": "56:49",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Sarki ('Sevdigim Biri Var Diyemedin mi')",
+      "Medya_Turu": "Muzik",
+      "Temas_Turu": "Muzik Montaji",
+      "Somut_Alinti_veya_Gorsel_Sahne": "56:49-59:00 arasi \"Seni benden baska isteyen olmus... sevdigim biri var diyemedin mi\" sarki montaji.",
+      "Kisa_Aciklama": "Duygusal montaj sarkisi; kesin icraci/jenerik bilgisi transkriptte gecmedigi icin supheli isaretlendi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 75,
+      "Zaman_Damgasi": "1:03:08",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Yesilcam / Turk Filmi Klisesi ('Ben bu oyunu bozarim')",
+      "Medya_Turu": "Sinema / Diyalog",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ben Iskenderoglu, ben bu oyunu bozarim Ivan, seni doverim!\"",
+      "Kisa_Aciklama": "Klasik Turk melodram/kahramanlik kalibinin duello sahnesinde absurt kullanimi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 75,
+      "Zaman_Damgasi": "1:07:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Ustkurmaca ('Kendi hikayemin figurani')",
+      "Medya_Turu": "Diyalog / Ustkurmaca",
+      "Temas_Turu": "Dorduncu Duvar / Ustkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Olmasaniz yemin ediyorum kendi hikayemin figurani olacaktim.\"",
+      "Kisa_Aciklama": "Karakterin kendi yasamini 'hikaye' ve 'figuranlik' terimleriyle kurmaca olarak okumasi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 76,
+      "Zaman_Damgasi": "01:47",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "1980'ler TRT Arabesk Yasagi / Sansur Tarihi",
+      "Medya_Turu": "TV Haber Parodisi",
+      "Temas_Turu": "Tarihsel Parodi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Alinan ani bir kararla arabesk muzik yasaklandi... olusturulan arabeskle mucadele timi...\" (33:43 ve 51:23 devami).",
+      "Kisa_Aciklama": "1980'lerde TRT ekranlarinda uygulanan arabesk yasaginin distopik bir polis timine donusturulmus parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 76,
+      "Zaman_Damgasi": "02:50",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "RTUK Ortmecesi aday kelimesi ('sakiz')",
+      "Medya_Turu": "Diyalog",
+      "Temas_Turu": "RTUK Ortmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Vereyim mi bir sakiz sana da cignersin.\"",
+      "Kisa_Aciklama": "Alayci bir karsilik olarak kullanilmis; dogrudan madde/icki ortmecesi oldugu kesin olmadigindan supheli isaretlendi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 76,
+      "Zaman_Damgasi": "20:54",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Fyodor Dostoyevski / Leyla ile Mecnun Oz-Referansi",
+      "Medya_Turu": "Edebiyat / Gorsel Altyazi + Ustkurmaca",
+      "Temas_Turu": "Dorduncu Duvar / Ustkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Gorsel (20:54-21:51): Erdal Bakkal'in evinde dizustu bilgisayar basinda Rusca altyaziyla konusan uzun sakalli Dostoyevski. Turkce replik: \"Bir bolum uzaya cikiyorlar, obur bolum dunyayi kurtariyorlar. Sezar'a kafa tutup Cengiz Han'dan kaciyorlar. Oyle bir dizi iste.\" Rusca ekran altyazisi (21:31-21:37): \"- В одной серии они выходят в космос, в другой спасают мир, -и убегают к Цезарю от Чингизхана. Вот такой ыют сериал.\"",
+      "Kisa_Aciklama": "Gorsel ve Rusca altyaziyla dogrulanan en belirgin ustkurmaca sahnesi; Dostoyevski dizinin absurt formatini bizzat Erdal Bakkal'a pazarlar.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 76,
+      "Zaman_Damgasi": "28:42",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Arabesk Sarki ('Ask Yarasidir Bu Ilac Kapatmaz')",
+      "Medya_Turu": "Muzik / Diyalog",
+      "Temas_Turu": "Muzik Alintisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ask yarasidir bu ilac kapatmaz... bosuna benimle ugrasma doktor dermanin yok.\"",
+      "Kisa_Aciklama": "Arabesk yasagi sirasinda soylenen ve karakola goturulmeye sebep olan klasik sarki sozleri.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 76,
+      "Zaman_Damgasi": "30:40",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Wright Kardesler (Ucagin Icadi)",
+      "Medya_Turu": "Tarih / Diyalog",
+      "Temas_Turu": "Tarihsel Parodi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Ismail Abi'nin ucagi bulan 'Kardesler' olarak ismini yazdirmaya calismasi.",
+      "Kisa_Aciklama": "Havalimani apron gorevlisi sahnesinde Wright Kardesler'in icat hikayesinin parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 76,
+      "Zaman_Damgasi": "32:40",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Star Wars",
+      "Medya_Turu": "Sinema / Diyalog",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Star Wars... yanip sonmeli...\"",
+      "Kisa_Aciklama": "Apron gorevlisi isikli yonlendirme cubuklari uzerinden Star Wars gondermesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 76,
+      "Zaman_Damgasi": "52:01",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Arabesk Sarki ('Sikayetim Yaradana')",
+      "Medya_Turu": "Muzik",
+      "Temas_Turu": "Muzik Montaji",
+      "Somut_Alinti_veya_Gorsel_Sahne": "52:01-52:50 arasi \"Ne yaptin kader sana mahkum ettin beni... sikayetim yaradana\" sarki montaji.",
+      "Kisa_Aciklama": "Arabeskle mucadele sahnelerinde kullanilan arabesk sarki montaji.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 76,
+      "Zaman_Damgasi": "1:02:51",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "The Third Man (Ucuncu Adam, 1949 - Orson Welles)",
+      "Medya_Turu": "Sinema / Gorsel + Diyalog",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Gorsel (1:02:40-1:03:06): Arkada buyuk 'ARABESK' pankarti asili yeralti siginaginda Aksakalli Dede: \"500 sene boyle kardeslik, baris, demokrasi ama ne... Ucuncu Adam 1949.\"",
+      "Kisa_Aciklama": "Orson Welles'in 'The Third Man' filmindeki unlu guguklu saat tiradina yapilan dogrudan sinema gondermesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 76,
+      "Zaman_Damgasi": "1:16:12",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Pop/Arabesk sarki ('Yanayim yanayim ateslerde yanayim')",
+      "Medya_Turu": "Muzik",
+      "Temas_Turu": "Muzik Alintisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Yanayim yanayim ateslerde yanayim, o kirmizi dudagindan bir opucuk alayim.\"",
+      "Kisa_Aciklama": "Sarki sozu alintisi; kesin icraci bilgisi transkriptte yer almiyor.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 76,
+      "Zaman_Damgasi": "1:17:50",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Turgut Ozal & Semra Ozal (1990'lar Taklit Kulturu)",
+      "Medya_Turu": "Pop Kultur / Diyalog",
+      "Temas_Turu": "Tarihsel Gondermeler",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"O zamanlar cok acayip modaydi ya herkesin taklidi vardi, ben bir Ozal taklidi yapiyordum... ben bir tane Semra.\"",
+      "Kisa_Aciklama": "Kaset uzerine kaydedilmis eski sesler uzerinden 1980-90'lar Turkiye siyaseti ve taklit kulturu nostaljisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 76,
+      "Zaman_Damgasi": "1:18:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Ferdi Tayfur",
+      "Medya_Turu": "Muzik / Diyalog",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Elimizde kalan tek Ferdi Tayfur kasedi...\"",
+      "Kisa_Aciklama": "Arabesk yasagina karsi tek kurtulus umudu olarak Ferdi Tayfur kasedinin anilmasi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 76,
+      "Zaman_Damgasi": "1:19:54",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Ferdi Tayfur - 'Sen de mi Leyla'",
+      "Medya_Turu": "Muzik",
+      "Temas_Turu": "Muzik Montaji",
+      "Somut_Alinti_veya_Gorsel_Sahne": "1:19:54-1:25:30 arasi Kirecburnu sahilinde kalabalikla 'Sen de mi Leyla' sarkisinin soylenmesi.",
+      "Kisa_Aciklama": "Ferdi Tayfur'un klasik parcasinin dizinin kendi Leyla temasina baglanarak final protestosuna donusturulmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 77,
+      "Zaman_Damgasi": "02:00",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Adem ile Havva / Yasak Elma Mitolojisi",
+      "Medya_Turu": "Din / Mitoloji / Diyalog",
+      "Temas_Turu": "Sahne Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Kaburgam yerinde kalaydi da hic gormeseydim bugunleri... ne geldiyse basimiza o elmadan geldi zaten.\"",
+      "Kisa_Aciklama": "Yaratilis ve yasak elma anlatisinin gundelik evlilik sikayeti biciminde acilis parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 77,
+      "Zaman_Damgasi": "07:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Kayahan / Haluk Levent - 'Akdeniz Aksamlari'",
+      "Medya_Turu": "Muzik / Diyalog",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Gitarla calabildigim tek sarki da Akdeniz Aksamlari'ydi.\"",
+      "Kisa_Aciklama": "Genclik yillari gitar klisesi olarak klasik Turk pop-rock parcasina atif.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 77,
+      "Zaman_Damgasi": "37:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT / RTUK Ortmecesi ('uzum')",
+      "Medya_Turu": "Diyalog",
+      "Temas_Turu": "RTUK Ortmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Bu gece pek cok konugumuz yuksek dozda uzum tuketeceginden...\"",
+      "Kisa_Aciklama": "Davet gecesinde yuksek dozda alkol tuketimi anlaminda kullanilan acik 'uzum' ortmecesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 77,
+      "Zaman_Damgasi": "41:28",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Facebook",
+      "Medya_Turu": "Dijital Kultur / Diyalog",
+      "Temas_Turu": "Marka Referansi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Vallahi Facebook...\"",
+      "Kisa_Aciklama": "Sosyal medya platformu Facebook'un gundelik diyalog icinde gecisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 77,
+      "Zaman_Damgasi": "44:53",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Cengiz Han",
+      "Medya_Turu": "Tarih / Diyalog",
+      "Temas_Turu": "Tarihsel Parodi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Alp'e baktigimiz zaman hop Cengiz Han'a kadar dayaniyor... Gungoren'de donerci dukkani vardi.\"",
+      "Kisa_Aciklama": "Sosyete kulubunun soyagaci ovunmesini siradanlastiran Cengiz Han esprisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 77,
+      "Zaman_Damgasi": "47:41",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Hayat Agaci / Soyagaci Mitolojisi",
+      "Medya_Turu": "Diyalog / Gorsel",
+      "Temas_Turu": "Mitolojik Cagrisim",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Iste Hayat Agaci, burasi da soy agaclari.\"",
+      "Kisa_Aciklama": "Soyut mitolojik hayat agaci kavrami; tek bir esere baglanmadigindan supheli isaretlendi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 77,
+      "Zaman_Damgasi": "1:03:10",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Buyuk Iskender",
+      "Medya_Turu": "Tarih / Diyalog",
+      "Temas_Turu": "Tarihsel Gondermeler",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Hallederim sunu Buyuk Iskender degilmis sen.\"",
+      "Kisa_Aciklama": "Mecnun'un babasi Iskender'e hitaben yaptigi tarihi kelime oyunu.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 77,
+      "Zaman_Damgasi": "1:03:43",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Cocuk Sarkisi ('Ari Viz Viz')",
+      "Medya_Turu": "Muzik / Diyalog",
+      "Temas_Turu": "Dogrudan Alinti",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ari viz viz onlerinden ucup giderken diyorlardi ne kadar da mesgul bir ari...\"",
+      "Kisa_Aciklama": "Bilinen Turkce cocuk sarkisi 'Ari Viz Viz' dizesinin komik sahne icinde okunmasi.",
+      "supheli": false
+    }
+  ],
+  "ozel_sorular_yok": [
+    {
+      "madde": "Ep 73: The Ring / Halka (Samara'nin TV'den cikmasi)",
+      "durum": "YOK",
+      "not": "Ep 73 tam Turkce transkriptinde The Ring, Halka veya Samara'ya ait hicbir diyalog veya sahne gecmemektedir."
+    },
+    {
+      "madde": "Ep 75: Lale Devri ('Bu nasil aile bee')",
+      "durum": "YOK",
+      "not": "Ep 75 tam Turkce transkripti (01:47-1:14:33) ve acilis jenerigi (00:00-01:45) incelendiginde Lale Devri veya 'Bu nasil aile bee' repliigine rastlanmamistir."
+    },
+    {
+      "madde": "Ep 69-77: Martin Luther King Jr. ('I Have a Dream' / Metonya / Erdali)",
+      "durum": "YOK",
+      "not": "69-77. bolum transkriptlerinde Martin Luther King Jr. veya 'I Have a Dream' gondermesi gecmemektedir."
+    },
+    {
+      "madde": "Ep 69-77: Cocuklar Duymasin (Havuc), Karate Kid, Cicek Abbas, Zeki Muren, The Truman Show, Behzat C., Telatabi (Sadi Celil Cengiz)",
+      "durum": "YOK",
+      "not": "Bu 9 bolumluk araligin transkript taramasinda bu basliklara ait herhangi bir eslesme bulunmamistir."
+    },
+    {
+      "madde": "Ep 69-77: TRT/RTUK ortmeceleri ('incir', 'meyve suyu', 'erik', 'misir', 'leblebi', 'tuvalet terligi', 'at/kunduz')",
+      "durum": "YOK",
+      "not": "Bu aralikta yalnizca 'uzum' (Ep 74, Ep 77) acik RTUK ortmecesi olarak yakalanmis; 'sakiz' (Ep 74, Ep 76) supheli olarak isaretlenmistir."
+    }
+  ]
+}

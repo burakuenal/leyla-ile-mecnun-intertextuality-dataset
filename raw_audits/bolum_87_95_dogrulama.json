@@ -1,0 +1,680 @@
+{
+  "metadata": {
+    "proje": "Leyla ile Mecnun Metinlerarası Tarama",
+    "tarama_tarihi": "2026-12-24",
+    "bolum_araligi": "87-95",
+    "yontem": "YouTube tam transkript taraması ve seçili zaman damgalarında görsel kare doğrulaması",
+    "videolar": [
+      {
+        "bolum_no": 87,
+        "youtube_id": "5rPnE4OM6tc",
+        "url": "https://www.youtube.com/watch?v=5rPnE4OM6tc",
+        "baslik": "Leyla ile Mecnun 87. Bölüm",
+        "sure": "1:19:17"
+      },
+      {
+        "bolum_no": 88,
+        "youtube_id": "i7IhYw9PJfM",
+        "url": "https://www.youtube.com/watch?v=i7IhYw9PJfM",
+        "baslik": "Leyla ile Mecnun 88. Bölüm",
+        "sure": "1:21:09"
+      },
+      {
+        "bolum_no": 89,
+        "youtube_id": "PF0FK4bvAXI",
+        "url": "https://www.youtube.com/watch?v=PF0FK4bvAXI",
+        "baslik": "Leyla ile Mecnun 89. Bölüm",
+        "sure": "1:19:58"
+      },
+      {
+        "bolum_no": 90,
+        "youtube_id": "SUH7M6Q-au4",
+        "url": "https://www.youtube.com/watch?v=SUH7M6Q-au4",
+        "baslik": "Leyla ile Mecnun 90. Bölüm",
+        "sure": "1:24:02"
+      },
+      {
+        "bolum_no": 91,
+        "youtube_id": "buIkKSw5oOU",
+        "url": "https://www.youtube.com/watch?v=buIkKSw5oOU",
+        "baslik": "Leyla ile Mecnun 91. Bölüm",
+        "sure": "1:25:19"
+      },
+      {
+        "bolum_no": 92,
+        "youtube_id": "dYZrd9UXx1o",
+        "url": "https://www.youtube.com/watch?v=dYZrd9UXx1o",
+        "baslik": "Leyla ile Mecnun 92. Bölüm",
+        "sure": "1:24:07"
+      },
+      {
+        "bolum_no": 93,
+        "youtube_id": "lkIO8gp4zEc",
+        "url": "https://www.youtube.com/watch?v=lkIO8gp4zEc",
+        "baslik": "Leyla ile Mecnun 93. Bölüm",
+        "sure": "1:19:25"
+      },
+      {
+        "bolum_no": 94,
+        "youtube_id": "Hqr0UaGJy1A",
+        "url": "https://www.youtube.com/watch?v=Hqr0UaGJy1A",
+        "baslik": "Leyla ile Mecnun 94. Bölüm",
+        "sure": "1:29:00"
+      },
+      {
+        "bolum_no": 95,
+        "youtube_id": "M2UqB6IVXbs",
+        "url": "https://www.youtube.com/watch?v=M2UqB6IVXbs",
+        "baslik": "Leyla ile Mecnun 95. Bölüm",
+        "sure": "1:30:27"
+      }
+    ]
+  },
+  "ozetler": {
+    "87": "Erdal Bakkal iki dükkânını satıp Metonya'yı satın almaya kalkışır ancak dolandırılır. Benjamin/Karabasan'ın tarihî savaşçılardan oluşan ordusu kızları kaçırınca ekip kaleye sızıp savaşır ve finalde Yavuz okla vurulur.",
+    "88": "Kalbine ok saplanan Yavuz hastanede ölümle pençeleşir. Mecnun ve İsmail Abi onu kurtaracak doktoru hapisten çıkarmaya çalışırken Lokman Hekim/uzman \"dolunay tozu, küçük adam kanı ve yürüyen ağaç yaprağı\" ister.",
+    "89": "Kafasında elma ağacı çıkan Ömer doktora ve şifacı televizyon programına giderken Leyla \"Yeşilim\" adlı sahte bir çevre derneğinin organizasyonunu alır. Ekip Yavuz için Eylül'ü Erdal Bakkal'dan isterken derneğin aslında Ömer'i bilim adamlarına satmaya çalıştığı ortaya çıkar.",
+    "90": "Leyla'nın doğum gününü unutan Mecnun müzik hediyesi ararken kulağına \"Kayahan\" kaçar ve sesleri karıştırmaya başlar. Derya hapishanede kalmaya devam ederken Hidayet Erdal'a dükkânını geri alır.",
+    "91": "Leyla ile Mecnun ve Eylül ile Yavuz ayrılır; Erdal Bakkal'ın bodrumunda dünyanın son kullanma tarihini gösteren 24 saatlik bir geri sayım makinesi bulunur. İsmail Abi bir gemi/sandal hazırlayıp mahalleliyi toplamaya başlar.",
+    "92": "Dünyanın sonu gelmeyince mahalleli iner ancak makinenin kablolarını kurcalayan Mecnun ile Leyla, Gölge'nin yönettiği 4000 yılının distopik geleceğine ışınlanır. İskender, İsmail, Erdal ve Ömer peşlerinden gidip Gölge'nin aslında Hidayet olduğunu keşfeder.",
+    "93": "Mecnun, Leyla'nın Ankara'dan gelen arkadaşı Mete'yi kıskanarak ilişkiyi boğar; Yavuz Eylül'ü Nisan'a kaptırdığını düşünürken İsmail çağrı merkezinde çalışır. İskender ve ekip 17.000 TL'lik elektrik faturası ve veli toplantısıyla uğraşır.",
+    "94": "Leyla'nın evinde Leyla The Band klip çekerken İsmail gerilim filmi yönetmenliğine soyunur ve Hidayet'in annesi Suna Turna dükkâna taşınır. Mecnun kadınları anlamaya çalışır, Yavuz ile Eylül yeniden yakınlaşır.",
+    "95": "Kredi borcu yüzünden evinden atılan İskender ve ekip parkta ve Erdal'ın evinde kalırken Leyla evi kurtarmak için şirketini gizlice devreder. Dosto (Dostoyevski) \"Kubat\" adlı dizisini TRT'ye satmaya çalışır."
+  },
+  "kayitlar": [
+    {
+      "Bolum_No": 87,
+      "Zaman_Damgasi": "06:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Dizi yapım süreci / senaryo yetiştirme (üstkurmaca)",
+      "Medya_Turu": "TV / Yapım Süreci",
+      "Temas_Turu": "Dördüncü Duvar / Üstkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"bölümü yetiştiremedim ben bu hafta\"",
+      "Kisa_Aciklama": "Haftalık dizi çekim ve yazım baskısının karakter repliğine doğrudan yansıtılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 87,
+      "Zaman_Damgasi": "44:45 / 1:10:20-1:11:45 / 1:12:20",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Spartaküs, Büyük İskender, Aslan Yürekli Richard, Aşil & Uluç Reis",
+      "Medya_Turu": "Tarih / Mitoloji",
+      "Temas_Turu": "Doğrudan Alıntı / Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Spartaküs, Büyük İskender, Aslan Yürekli Richard...\" (44:45); \"Aşil misin nesin\", \"Hadi Spartaküs\" (1:10:20-1:11:45); \"Büyük İskender\" vs. \"Baba İskender\" (1:12:20).",
+      "Kisa_Aciklama": "Tarihî savaşçıların ve mitolojik kahramanların kale baskını sırasında bir araya getirilmesi ve İskender üzerinden kelime oyunu.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 87,
+      "Zaman_Damgasi": "47:50",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Avatar (film)",
+      "Medya_Turu": "Film",
+      "Temas_Turu": "Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Avatar Büyük Ada'dan\"",
+      "Kisa_Aciklama": "Avatar film adı üzerinden yapılan kısa yerli kelime oyunu.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 87,
+      "Zaman_Damgasi": "48:25",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT/RTÜK örtmecesi (\"incir\") / deyim",
+      "Medya_Turu": "Dil / TV Sansür",
+      "Temas_Turu": "Sözcük Kullanımı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ocağıma incir ağacı diken sensin\"",
+      "Kisa_Aciklama": "Takip listesindeki \"incir\" sözcüğü burada geleneksel deyim bağlamında geçer.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 87,
+      "Zaman_Damgasi": "1:02:00 / 1:05:40-1:06:10 / 1:06:40",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Battal Gazi, Malkoçoğlu, Braveheart (Cesur Yürek), Nene Hatun, Kara Murat & Bizans Prensesi Elenor",
+      "Medya_Turu": "Sinema / Tarih / Yeşilçam",
+      "Temas_Turu": "Sahne Parodisi / Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"birer Battal Gazi, birer Malkoçoğlu, bir Cesur Yürek, birer Nene Hatun'sunuz\" (1:02:00); \"hanginiz Kara Murat\" (1:05:40-1:06:10); \"Bizans Prensesi Elenor\" (1:06:40).",
+      "Kisa_Aciklama": "Yeşilçam tarihî kahramanlık filmlerinin (Battal Gazi/Kara Murat) ve Braveheart'ın kale baskını parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 87,
+      "Zaman_Damgasi": "1:16:06",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Dizi içi final gerilimi (Aksakallı Dede vs. Karabasan)",
+      "Medya_Turu": "TV / Üstkurmaca",
+      "Temas_Turu": "Üstkurmaca / Epik Çerçeve",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"büyük son için kendinizi hazırlayın\"",
+      "Kisa_Aciklama": "Aksakallı Dede ile Karabasan yüzleşmesi üzerinden sezon sonu geriliminin üstkurmaca vurgusu.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 88,
+      "Zaman_Damgasi": "19:40",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "\"Kafesteki Kuş\" operasyon adı",
+      "Medya_Turu": "Popüler Kültür / Polisiye Klişesi",
+      "Temas_Turu": "Parodi / Kod Adı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"operasyonun adı Kafesteki Kuş\"",
+      "Kisa_Aciklama": "Hapishaneden adam kaçırma planına verilen klişe kod adı.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 88,
+      "Zaman_Damgasi": "21:10-21:40",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Prison Break (Büyük Kaçış)",
+      "Medya_Turu": "Dizi",
+      "Temas_Turu": "Doğrudan Parodi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"bütün hapishanenin planlarını vücuduma çizdirttim\"",
+      "Kisa_Aciklama": "Michael Scofield'ın vücuduna hapishane planı dövmesi yaptırması motifinin parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 88,
+      "Zaman_Damgasi": "26:50 / 38:21-39:30",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Lokman Hekim",
+      "Medya_Turu": "Halk Kültürü / Tarih",
+      "Temas_Turu": "Karakter Transferi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Yavuz'un kalbindeki oku çıkarabilecek uzman karakterin \"Lokman\" olarak anılması.",
+      "Kisa_Aciklama": "Efsanevi hekim Lokman Hekim'in mahalle/fantastik evrene uyarlanması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 88,
+      "Zaman_Damgasi": "44:11-44:25 / 49:50-50:20",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Battal Gazi, Fatih Sultan Mehmet, Yavuz Sultan Selim & İstanbul'un Fethi",
+      "Medya_Turu": "Tarih / Yeşilçam",
+      "Temas_Turu": "Doğrudan Alıntı / Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Battal mı?\", \"Osmanlı gemileri karadan geliyorlar\" (44:11-44:25); Fatih Sultan Mehmet ve Yavuz Sultan Selim'in anılması (49:50-50:20).",
+      "Kisa_Aciklama": "İstanbul'un fethindeki gemilerin karadan yürütülmesi ve Osmanlı padişahlarına yapılan tarihî göndermeler.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 88,
+      "Zaman_Damgasi": "1:12:50",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Kamu spotu / el yıkama yönergesi",
+      "Medya_Turu": "TV / Kamu Spotu",
+      "Temas_Turu": "Tür Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Televizyon/hastane el yıkama kamu spotu dilinin taklidi.",
+      "Kisa_Aciklama": "Kısa biçimsel kamu spotu parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 89,
+      "Zaman_Damgasi": "03:50",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Mesut Yar (Burada Laf Çok)",
+      "Medya_Turu": "TV / Talk Show",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Mesut Yar mı? Ona da çıkmayan bir Mecnun kaldı herhalde\"",
+      "Kisa_Aciklama": "Televizyon sunucusu Mesut Yar'ın programına konuk olma yaygınlığının espriye dönüştürülmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 89,
+      "Zaman_Damgasi": "07:27-08:50",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Edip Cansever – \"Masa da Masaymış Ha\"",
+      "Medya_Turu": "Edebiyat / Şiir",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"3 kere 3 dokuz ederdi, adam koydu masaya dokuzu, pencere yanındaydı gökyüzü yanında, uzandı masaya sonsuzu koydu...\"",
+      "Kisa_Aciklama": "İkinci Yeni şairi Edip Cansever'in ünlü şiirinin doğrudan seslendirilmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 89,
+      "Zaman_Damgasi": "27:22 / 1:13:33",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Nadya ile İvan (üstkurmaca dizi)",
+      "Medya_Turu": "TV / Üstkurmaca",
+      "Temas_Turu": "Üstkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Dosto'nun senaristliğini yaptığı \"Nadya ile İvan\" dizisine yapılan göndermeler.",
+      "Kisa_Aciklama": "Dizi içi kurmaca yapım evreni üzerinden Türk dizi sektörüne öz-düşünümsel gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 89,
+      "Zaman_Damgasi": "32:01-33:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Bitkisel şifacı / sabah kuşağı TV programı",
+      "Medya_Turu": "TV",
+      "Temas_Turu": "Tür Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"ekranları başında bizleri izleyen milyonlar için... sarı kantaron otu, kedi otu, at yelesi yağı ve maydanoz\"",
+      "Kisa_Aciklama": "Yerli TV'deki alternatif tıp/şifacı programlarının dil ve reçete parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 89,
+      "Zaman_Damgasi": "38:17-39:25",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "\"Varlığının Tiryakisi / Sevgim Yüce Dağlar Kadar\" şarkı montajı",
+      "Medya_Turu": "Müzik",
+      "Temas_Turu": "Müzik Montajı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Varlığının tiryakisi / Sevgim yüce dağlar kadar\" dizeli müzik montajı.",
+      "Kisa_Aciklama": "Transkriptte icracı bilgisi doğrulanamadığından şüpheli işaretlendi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 89,
+      "Zaman_Damgasi": "54:00-57:05",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Evrim / Doğa Belgeseli Parodisi",
+      "Medya_Turu": "TV / Belgesel",
+      "Temas_Turu": "Tür Parodisi / Görsel Paratext",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Karanlık bir odada takım elbiseli gözlemciler, dev ekranda dijital zaman koduyla (+01:11:49:19, +02:12:50:07, +04:49:14:11) odasında izlenen Mecnun'u inceler (54:00-54:35 görsel doğrulama); dış ses: \"Mecnun insanı...\", \"Yavuz insanı...\", \"İsmail insanı antik çağlara kadar uzanan bir gen haritasının mirasçısıdır...\", \"Erdal insanı bu tür Kireçburnu'nun en ilkel yaratığıdır...\".",
+      "Kisa_Aciklama": "Doğa/evrim belgeseli dış ses üslubunun ve bilimsel gözlem ekranı estetiğinin mahalle karakterlerine uyarlanması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 89,
+      "Zaman_Damgasi": "1:03:30",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Bor madeni komplo teorisi",
+      "Medya_Turu": "İnternet / Popüler Kültür",
+      "Temas_Turu": "Doğrudan Alıntı / Hiciv",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Türkiye'deki bor madeni üzerine popüler söylem/komplo teorisi esprisi.",
+      "Kisa_Aciklama": "Yerli popüler kültürdeki bor madeni klişesine gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 90,
+      "Zaman_Damgasi": "17:40",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Amerikan polisiye dublaj klişesi",
+      "Medya_Turu": "Film / Dizi",
+      "Temas_Turu": "Dil Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Lanet olsun federaller\"",
+      "Kisa_Aciklama": "Türkçeye dublajlanmış Amerikan polisiye filmlerindeki klasik repliğin taklidi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 90,
+      "Zaman_Damgasi": "34:50",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Michael Jackson & Sibel Can",
+      "Medya_Turu": "Müzik / Popüler Kültür",
+      "Temas_Turu": "Doğrudan Alıntı / Taklit",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"karşınızda Michael Jackson taklidi yapan Sibel Can taklidi yapan Mecnun Çınar\"",
+      "Kisa_Aciklama": "Küresel ve yerli pop ikonlarının katmanlı taklit parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 90,
+      "Zaman_Damgasi": "39:10",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Ümit Besen – \"Nikah Masası\"",
+      "Medya_Turu": "Müzik / Taverna",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"nikah masası mı?\"",
+      "Kisa_Aciklama": "Ümit Besen'in ünlü şarkısına diyalog içi gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 90,
+      "Zaman_Damgasi": "47:10 / 48:53",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Mozart & FIFA (video oyunu)",
+      "Medya_Turu": "Müzik / Video Oyunu",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Mozart vereyim en iyisi\" (47:10); FIFA oyunu antrenmanı esprisi (48:53).",
+      "Kisa_Aciklama": "Klasik müzik ve popüler futbol video oyununa yapılan kısa göndermeler.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 90,
+      "Zaman_Damgasi": "1:14:05-1:14:55",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Kayahan",
+      "Medya_Turu": "Müzik / Pop",
+      "Temas_Turu": "Doğrudan Alıntı / Absürt Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Anlaşıldı kulağına Kayahan kaçmış! Evet içeride şarkı söylediği için sesleri algılayamıyorsun\"",
+      "Kisa_Aciklama": "Genel takip listesindeki Kayahan'ın \"kulağına su kaçması\" deyimi üzerinden somutlaştırılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 90,
+      "Zaman_Damgasi": "1:19:29-1:22:55",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Leyla The Band – \"Yokluğunda\"",
+      "Medya_Turu": "Müzik",
+      "Temas_Turu": "Müzik Montajı / Öz-Gönderme",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Bölüm sonu \"Yokluğunda\" şarkı montajı.",
+      "Kisa_Aciklama": "Dizi oyuncularının kurduğu Leyla The Band grubunun şarkısının bölüm kapanışında kullanılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 91,
+      "Zaman_Damgasi": "02:27-05:45",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "\"Hasret Rüzgarları (Doymadım Sana)\"",
+      "Medya_Turu": "Müzik",
+      "Temas_Turu": "Müzik Montajı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Açılış montajında \"Hasret Rüzgarları\" şarkısı.",
+      "Kisa_Aciklama": "Ayrılık temalı bölüm açılış şarkı montajı.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 91,
+      "Zaman_Damgasi": "09:00-09:15",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Coco Chanel / \"Emel abla\" (Kokoş Emel parodisi)",
+      "Medya_Turu": "Moda / Popüler Kültür",
+      "Temas_Turu": "Kelime Oyunu / Yerlileştirme",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"benim halam ilk olarak konfeksiyonda işe başlayıp dünyada modaya yön veren ilk kadındır... benim halam Emel abla\"",
+      "Kisa_Aciklama": "Coco Chanel biyografisinin \"Emel abla\" adı üzerinden yerlileştirilmesi (transkriptte \"Kokoş Emel\" ifadesi doğrudan yer almamaktadır).",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 91,
+      "Zaman_Damgasi": "14:01",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Yalan Dünya (dizi / gündelik deyiş)",
+      "Medya_Turu": "Dizi / Deyiş",
+      "Temas_Turu": "Sözcük Kullanımı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"yalan dünya\"",
+      "Kisa_Aciklama": "Gündelik deyiş olarak geçmekte; doğrudan dizi göndermesi olduğu net olmadığından şüpheli işaretlendi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 91,
+      "Zaman_Damgasi": "17:10",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Murphy Kanunları",
+      "Medya_Turu": "Popüler Kültür / Bilim",
+      "Temas_Turu": "Doğrudan Alıntı / Kelime Oyunu",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Murphy'den ölen var mıydı\"",
+      "Kisa_Aciklama": "Murphy Kanunları'nın gündelik aksilik esprisine dâhil edilmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 91,
+      "Zaman_Damgasi": "32:30 / 34:50 / 1:01:21 / 1:08:30",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT/RTÜK örtmeceleri (\"üzüm\", \"erik\", \"incir\")",
+      "Medya_Turu": "TV / Sansür",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"vuralım kendimizi üzüme... üzüm de erikmiş\" (32:30); \"Üzümleri yedin\" (34:50); \"üzümler benden\" (1:01:21); \"incire düşmüşler\" (1:08:30).",
+      "Kisa_Aciklama": "Bölüm boyunca içki/keyif verici madde karşılığı kullanılan \"üzüm\", \"erik\" ve \"incir\" örtmeceleri.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 91,
+      "Zaman_Damgasi": "1:14:22-1:23:50",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Nuh'un Gemisi (Noah's Ark)",
+      "Medya_Turu": "Mitoloji / Kutsal Anlatı",
+      "Temas_Turu": "Sahne Parodisi / Anlatı Yapısı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Dünyanın sonu geri sayımı sürerken İsmail Abi'nin bir gemi/sandal hazırlayıp mahalleliyi ve hayvanları bindirmesi.",
+      "Kisa_Aciklama": "Tufan ve Nuh'un Gemisi motifinin mahalle ölçeğinde parodileştirilmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 92,
+      "Zaman_Damgasi": "20:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Takoz Recep (Recep Çetin – Beşiktaş)",
+      "Medya_Turu": "Spor / Futbol Tarihi",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Takoz Recep'in ünlü kendi kalesine rövaşata golüne gönderme.",
+      "Kisa_Aciklama": "Türk futbol hafızasındaki ikonik ana yapılan espri.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 92,
+      "Zaman_Damgasi": "1:03:16",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Melül heykeli (dizi içi mitoloji)",
+      "Medya_Turu": "TV / Üstkurmaca",
+      "Temas_Turu": "Dizi İçi Anıt",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Sessiz halkın sesi, seni asla unutmayacağız Melül\"",
+      "Kisa_Aciklama": "4000 yılı distopyasında eski bölüm karakterinin anıta dönüştürülmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 92,
+      "Zaman_Damgasi": "1:11:04",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Şapkalı Beşiktaş kalecisi",
+      "Medya_Turu": "Spor / Futbol Tarihi",
+      "Temas_Turu": "Dolaylı Gönderme",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Şapkalı Beşiktaş kalecisi göndermesi.",
+      "Kisa_Aciklama": "İsim doğrudan verilmediği için şüpheli olarak işaretlendi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 92,
+      "Zaman_Damgasi": "1:17:30",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT/RTÜK örtmecesi (\"incir\")",
+      "Medya_Turu": "TV / Sansür",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"incir koyuyor\"",
+      "Kisa_Aciklama": "Takip listesindeki \"incir\" örtmecesinin kullanımı.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 93,
+      "Zaman_Damgasi": "05:06",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "The Jetsons (Jetgiller) & The Flintstones (Taş Devri)",
+      "Medya_Turu": "Çizgi Film / Dizi",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Jetgiller mi Taş Devri mi?\"",
+      "Kisa_Aciklama": "İki klasik Hanna-Barbera çizgi dizisinin aynı replikte karşılaştırılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 93,
+      "Zaman_Damgasi": "1:11:20-1:11:30",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Ankara gazozu & leblebi tozu (nostalji / takip sözcüğü \"leblebi\")",
+      "Medya_Turu": "Popüler Kültür / Nostalji",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Ankara gazozu\" ve \"leblebi tozu\" anmaları.",
+      "Kisa_Aciklama": "Yazlık sinema nostaljisi bağlamında \"leblebi\" sözcüğünün geçişi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 93,
+      "Zaman_Damgasi": "1:17:50",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT/RTÜK örtmeceleri (\"incir\", \"üzüm\")",
+      "Medya_Turu": "TV / Sansür",
+      "Temas_Turu": "RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"incire düşer üzüme düşer\"",
+      "Kisa_Aciklama": "Klasik RTÜK içki örtmeceleri \"incir\" ve \"üzüm\"ün birlikte kullanımı.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 94,
+      "Zaman_Damgasi": "02:01-03:35 / 04:50-06:15",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Leyla The Band – \"Yokluğunda\" klip çekimi",
+      "Medya_Turu": "Müzik / TV",
+      "Temas_Turu": "Öz-Gönderme / Üstkurmaca / Görsel Paratext",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Dumanlı, spot ışıklı ve kameralı ev salonunda Ali Atay (akustik gitar), Serkan Keskin, Ahmet Mümtaz Taylan, Osman Sonant ve diğer grup üyeleri canlı müzik icra eder (05:00-05:35 görsel doğrulama); diyalogda: \"Evde klip çekiliyor... dostunun dizisi var ya oradaki oyuncu çocuklar\".",
+      "Kisa_Aciklama": "Dizi ekibinin kurduğu gerçek müzik grubunun klip çekiminin bizzat bölüm içine yerleştirilmesiyle yüksek düzeyde üstkurmaca.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 94,
+      "Zaman_Damgasi": "08:51",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Fatih Terim",
+      "Medya_Turu": "Spor",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"bıyıklarını Fatih Terim'e havale ediyorum\"",
+      "Kisa_Aciklama": "Teknik direktör Fatih Terim üzerinden yapılan kısa espri.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 94,
+      "Zaman_Damgasi": "12:30-16:15 / 53:53-54:15 / 1:10:17-1:11:15",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Yeşilçam / gerilim filmi yönetmenliği parodisi",
+      "Medya_Turu": "Sinema",
+      "Temas_Turu": "Tür Parodisi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Türk sineması, Yeşilçam benim babamdır... gerilim filmi çekiyoruz\"",
+      "Kisa_Aciklama": "İsmail Abi'nin gerilim filmi çekme çabası üzerinden Yeşilçam ve gerilim sineması parodisi (transkriptte Alfred Hitchcock adı geçmemektedir).",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 94,
+      "Zaman_Damgasi": "26:50",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Neşeli Günler (Yeşilçam filmi)",
+      "Medya_Turu": "Film",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"sabaha kadar Neşeli Günler\"",
+      "Kisa_Aciklama": "Ünlü Yeşilçam aile komedisinin doğrudan adıyla anılması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 94,
+      "Zaman_Damgasi": "32:40 / 37:30-37:55",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Selami Şahin & The Phantom of the Opera (Operadaki Hayalet)",
+      "Medya_Turu": "Müzik / Müzikal",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Selami Şahin anması (32:40); Operadaki Hayalet göndermesi (37:30-37:55).",
+      "Kisa_Aciklama": "Yerli müzik ve klasik batı müzikali/romanına kısa göndermeler.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 94,
+      "Zaman_Damgasi": "45:30-47:25",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "Alo 171 Kamu Spotu & TRT/RTÜK örtmeceleri (\"sakız\", \"üzüm\", \"incir\")",
+      "Medya_Turu": "TV / Sansür / Kamu Spotu",
+      "Temas_Turu": "Tür Parodisi / RTÜK Örtmecesi",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"sakıza, üzüme, incire verdiğin paralarla bina dikerdim... Alo 71 eski sevgilinin peşini bırakma hattı\"",
+      "Kisa_Aciklama": "Sigara bırakma hattı Alo 171 kamu spotunun \"eski sevgiliyi bırakma hattı\"na çevrilmesiyle üçlü RTÜK örtmecesi parodisi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 94,
+      "Zaman_Damgasi": "1:15:20 / 1:15:30",
+      "Makale_Hatti": "Ortak",
+      "Kaynak_Evren": "Bruce Lee & Emek Sineması",
+      "Medya_Turu": "Sinema / Kent Kültürü",
+      "Temas_Turu": "Doğrudan Alıntı / Metafor",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Bruce Lee anması (1:15:20); \"sen sanki tarihi Emek Sineması gibisin, ben de onun yerine yapılacak olan AVM'deki sıradan sinemanın reklamı gibiyim\" (1:15:30).",
+      "Kisa_Aciklama": "Dönemin güncel İstanbul kent belleği tartışması (Emek Sineması yıkımı/AVM dönüşümü) üzerinden kurulan duygusal metafor.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 95,
+      "Zaman_Damgasi": "02:00-04:10 / 29:57-31:25",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "\"Sevgilim Bak Yine Şafak Söküyor\" & \"Çiçekler Açsın Böcekler Ötsün\"",
+      "Medya_Turu": "Müzik",
+      "Temas_Turu": "Müzik Montajı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "Bölüm içi iki şarkı montajı (02:00-04:10; 29:57-31:25).",
+      "Kisa_Aciklama": "İcracı bilgisi transkriptte yer almadığından şüpheli işaretlendi.",
+      "supheli": true
+    },
+    {
+      "Bolum_No": 95,
+      "Zaman_Damgasi": "15:04-16:50",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "William Shakespeare – Macbeth (Lady Macbeth)",
+      "Medya_Turu": "Edebiyat / Tiyatro",
+      "Temas_Turu": "Doğrudan Alıntı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Lady Macbeth, işte gene bir leke... çık ellerimden korkunç leke\"",
+      "Kisa_Aciklama": "Yavuz'un Eylül'e Macbeth'in ünlü el yıkama/leke tiradını okutması.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 95,
+      "Zaman_Damgasi": "28:10-29:10",
+      "Makale_Hatti": "EN",
+      "Kaynak_Evren": "Fyodor Dostoyevski",
+      "Medya_Turu": "Edebiyat / TV Üstkurmaca",
+      "Temas_Turu": "Karakter Transferi / Üstkurmaca",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"Dostoyevski'nin evini arıyorum... Kubat diye... 3 bölüm hazır\"",
+      "Kisa_Aciklama": "Dostoyevski'nin (\"Dosto\") TRT'ye dizi satmaya çalışan senarist olarak kurmaca evrene dâhil edilmesi.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 95,
+      "Zaman_Damgasi": "1:02:55-1:03:50",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "TRT Nostaljisi (Halit Kıvanç, Erkan Yolaç, Edi ile Büdü, Pazar Kovboy Filmleri)",
+      "Medya_Turu": "TV / Kanal Kültürü",
+      "Temas_Turu": "Doğrudan Alıntı / Öz-Gönderme",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"TRT'de kime istersen sor: Halit Kıvanç'a, Erkan Yolaç'a sor... Edi ile Büdü'ye sor... zaten bir pazar günü kovboy filmleri seyrediyordum, onu da seyretmiyorum\"",
+      "Kisa_Aciklama": "Dizinin yayımlandığı TRT kanalının tarihî sunucu ve kuşak hafızasına doğrudan gönderme.",
+      "supheli": false
+    },
+    {
+      "Bolum_No": 95,
+      "Zaman_Damgasi": "1:06:00 / 1:19:00",
+      "Makale_Hatti": "TR",
+      "Kaynak_Evren": "\"leblebi\" (takip sözcüğü) & \"Mavi Kuş\"",
+      "Medya_Turu": "Dil / Edebiyat",
+      "Temas_Turu": "Sözcük Kullanımı",
+      "Somut_Alinti_veya_Gorsel_Sahne": "\"leblebi mi yazdın?\" (1:06:00); \"sanatçıya hakaret ederek... Mavi Kuş\" (1:19:00).",
+      "Kisa_Aciklama": "Kısa bağlamsal sözcük kullanımları; açık metinlerarası eşleşme net olmadığından şüpheli işaretlendi.",
+      "supheli": true
+    }
+  ],
+  "ozel_sorular_yok": [
+    {
+      "madde": "Ep 90 – Pisagor / Pis Agor ve Alexander Graham Bell",
+      "durum": "YOK",
+      "not": "90. bölüm tam transkriptinde Pisagor, Pis Agor veya Alexander Graham Bell adı geçmemektedir."
+    },
+    {
+      "madde": "Ep 94 – Alfred Hitchcock (doğrudan adıyla)",
+      "durum": "YOK",
+      "not": "Bölümde İsmail Abi'nin gerilim filmi yönetmenliği ve Yeşilçam parodisi mevcuttur ancak transkriptte doğrudan Alfred Hitchcock adı geçmemektedir."
+    },
+    {
+      "madde": "Martin Luther King Jr. (\"I Have a Dream\" / Erdali)",
+      "durum": "YOK",
+      "not": "Ep 87'de Metonya satın alma girişimi vardır ancak Martin Luther King Jr. konuşması geçmemektedir."
+    },
+    {
+      "madde": "Çocuklar Duymasın (Havuç)",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Karate Kid",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Çiçek Abbas",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Zeki Müren",
+      "durum": "YOK"
+    },
+    {
+      "madde": "The Truman Show",
+      "durum": "YOK"
+    },
+    {
+      "madde": "The Lord of the Rings (Yüzüklerin Efendisi)",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Behzat Ç.",
+      "durum": "YOK"
+    },
+    {
+      "madde": "Cemal Süreya / Sezai Karakoç",
+      "durum": "YOK",
+      "not": "Bu aralıkta Edip Cansever'in \"Masa da Masaymış Ha\" şiiri (Ep 89 07:27-08:50) tespit edilmiştir."
+    },
+    {
+      "madde": "TRT/RTÜK örtmeceleri (meyve suyu, mısır, tuvalet terliği, at/kunduz)",
+      "durum": "YOK",
+      "not": "Bu aralıkta \"üzüm\", \"erik\", \"incir\", \"sakız\" (Ep 91, 92, 93, 94) ve gündelik \"leblebi\" (Ep 93, 95) tespit edilmiştir."
+    }
+  ]
+}
