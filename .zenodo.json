@@ -1,0 +1,28 @@
+{
+  "title": "Leyla ile Mecnun Intertextuality and Multiverse Open Dataset (2011–2026)",
+  "upload_type": "dataset",
+  "description": "A bilingual (English / Turkish), timestamp-verified open research dataset documenting intertextuality, ontological metalepsis, canonical crossovers, actor ghosting, and cross-media references across all 104 public-broadcast TRT 1 episodes (2011–2014; 711 coded records: 644 confirmed, 67 tentative), 9 official external crossover and Exxen compilation videos (24 coded records: 22 confirmed, 2 tentative), and the complete 40-episode Exxen revival paratext catalog (Seasons 4–7 / Episodes 105–144, 2021–2023) of the Turkish television series Leyla ile Mecnun.",
+  "creators": [
+    {
+      "name": "Ünal, Burak",
+      "affiliation": "Sakarya University, Institute of Social Sciences",
+      "orcid": "0000-0002-8661-9300"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.0.1",
+  "publication_date": "2026-12-26",
+  "keywords": [
+    "Leyla ile Mecnun",
+    "Turkish television",
+    "intertextuality",
+    "metalepsis",
+    "narrative ecosystems",
+    "crossover",
+    "ghosting",
+    "metinlerarasılık",
+    "Türk dizileri",
+    "açık veri seti"
+  ]
+}
