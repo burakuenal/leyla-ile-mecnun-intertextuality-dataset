@@ -4,6 +4,7 @@
 
 [![Lisans: CC BY 4.0](https://img.shields.io/badge/Lisans-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--8661--9300-A6CE39.svg)](https://orcid.org/0000-0002-8661-9300)
+[![DOI](https://zenodo.org/badge/github/1512507700.svg)](https://doi.org/10.5281/zenodo.25662304)
 [![Taranan Bölüm](https://img.shields.io/badge/TRT%201%20B%C3%B6l%C3%BCmleri-104%2F104%20(%25100)-blue.svg)](data/bolum_01_104_master_korpus.csv)
 [![Doğrulanmış Kayıt](https://img.shields.io/badge/Toplam%20Kay%C4%B1t-735%20(666%20Kesin)-brightgreen.svg)](data/bolum_01_104_master_korpus.csv)
 
@@ -63,6 +64,6 @@ Depo, biri Türkçe (yerli çoklu evren) diğeri İngilizce (küresel/yabancı e
 GitHub, [`CITATION.cff`](CITATION.cff) dosyası üzerinden otomatik atıf bloğu üretmektedir.
 
 **APA 7 (Türkçe):**
-> Ünal, B. (2026). *Leyla ile Mecnun Intertextuality and Multiverse Open Dataset (2011–2026)* (Sürüm 1.0.1) [Veri seti]. GitHub. https://github.com/burakuenal/leyla-ile-mecnun-intertextuality-dataset
+> Ünal, B. (2026). *Leyla ile Mecnun Intertextuality and Multiverse Open Dataset (2011–2026)* (Sürüm 1.0.1) [Veri seti]. Zenodo. https://doi.org/10.5281/zenodo.25662304 (GitHub: https://github.com/burakuenal/leyla-ile-mecnun-intertextuality-dataset)
 
 **Yazar:** Burak Ünal — Sakarya Üniversitesi, Sosyal Bilimler Enstitüsü | ORCID: [0000-0002-8661-9300](https://orcid.org/0000-0002-8661-9300)
