@@ -80,6 +80,6 @@ print(confirmed.groupby(["Ana_Kategori", "Makale_Hatti"]).size().unstack(fill_va
 GitHub renders citation buttons automatically from [`CITATION.cff`](CITATION.cff).
 
 **APA 7:**
-> Ünal, B. (2026). *Leyla ile Mecnun Intertextuality and Multiverse Open Dataset (2011–2026)* (Version 1.0.0) [Data set]. GitHub. https://github.com/brknl28/leyla-ile-mecnun-intertextuality-dataset
+> Ünal, B. (2026). *Leyla ile Mecnun Intertextuality and Multiverse Open Dataset (2011–2026)* (Version 1.0.1) [Data set]. GitHub. https://github.com/burakuenal/leyla-ile-mecnun-intertextuality-dataset
 
 **Author:** Burak Ünal — Sakarya University, Institute of Social Sciences | ORCID: [0000-0002-8661-9300](https://orcid.org/0000-0002-8661-9300)
