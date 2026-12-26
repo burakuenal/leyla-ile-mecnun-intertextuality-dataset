@@ -63,6 +63,6 @@ Depo, biri Türkçe (yerli çoklu evren) diğeri İngilizce (küresel/yabancı e
 GitHub, [`CITATION.cff`](CITATION.cff) dosyası üzerinden otomatik atıf bloğu üretmektedir.
 
 **APA 7 (Türkçe):**
-> Ünal, B. (2026). *Leyla ile Mecnun Intertextuality and Multiverse Open Dataset (2011–2026)* (Sürüm 1.0.0) [Veri seti]. GitHub. https://github.com/brknl28/leyla-ile-mecnun-intertextuality-dataset
+> Ünal, B. (2026). *Leyla ile Mecnun Intertextuality and Multiverse Open Dataset (2011–2026)* (Sürüm 1.0.1) [Veri seti]. GitHub. https://github.com/burakuenal/leyla-ile-mecnun-intertextuality-dataset
 
 **Yazar:** Burak Ünal — Sakarya Üniversitesi, Sosyal Bilimler Enstitüsü | ORCID: [0000-0002-8661-9300](https://orcid.org/0000-0002-8661-9300)
