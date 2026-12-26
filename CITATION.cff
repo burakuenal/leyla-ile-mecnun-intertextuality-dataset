@@ -7,10 +7,10 @@ authors:
     given-names: "Burak"
     orcid: "https://orcid.org/0000-0002-8661-9300"
     affiliation: "Sakarya University, Institute of Social Sciences"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-26"
 license: "CC-BY-4.0"
-repository-code: "https://github.com/brknl28/leyla-ile-mecnun-intertextuality-dataset"
+repository-code: "https://github.com/burakuenal/leyla-ile-mecnun-intertextuality-dataset"
 abstract: >-
   A bilingual (English / Turkish), timestamp-verified open research dataset documenting
   intertextuality, ontological metalepsis, canonical crossovers, actor ghosting, and
