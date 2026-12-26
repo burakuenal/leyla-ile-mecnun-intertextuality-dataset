@@ -4,6 +4,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--8661--9300-A6CE39.svg)](https://orcid.org/0000-0002-8661-9300)
+[![DOI](https://zenodo.org/badge/github/1512507700.svg)](https://doi.org/10.5281/zenodo.25662304)
 [![Episodes Verified](https://img.shields.io/badge/TRT%201%20Episodes-104%2F104%20(100%25)-blue.svg)](data/bolum_01_104_master_korpus.csv)
 [![Coded Records](https://img.shields.io/badge/Verified%20Records-735%20(666%20Confirmed)-brightgreen.svg)](data/bolum_01_104_master_korpus.csv)
 
@@ -80,6 +81,6 @@ print(confirmed.groupby(["Ana_Kategori", "Makale_Hatti"]).size().unstack(fill_va
 GitHub renders citation buttons automatically from [`CITATION.cff`](CITATION.cff).
 
 **APA 7:**
-> Ünal, B. (2026). *Leyla ile Mecnun Intertextuality and Multiverse Open Dataset (2011–2026)* (Version 1.0.1) [Data set]. GitHub. https://github.com/burakuenal/leyla-ile-mecnun-intertextuality-dataset
+> Ünal, B. (2026). *Leyla ile Mecnun Intertextuality and Multiverse Open Dataset (2011–2026)* (Version 1.0.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25662304 (GitHub: https://github.com/burakuenal/leyla-ile-mecnun-intertextuality-dataset)
 
 **Author:** Burak Ünal — Sakarya University, Institute of Social Sciences | ORCID: [0000-0002-8661-9300](https://orcid.org/0000-0002-8661-9300)
